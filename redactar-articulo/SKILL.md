@@ -1,30 +1,48 @@
 ---
 name: redactar-articulo
-description: Estructura, proceso y control para redactar o corregir un artículo científico (resumen, introducción, trabajo relacionado, método, resultados, conclusión) con las indicaciones de Gabriel Bibbó, para cualquier tema y lugar de publicación. Cargar antes de escribir o reescribir cualquier parte del artículo, al recibir comentarios de coautores o revisores sobre la presentación (también anotaciones en un PDF) y antes de entregar un PDF. Incluye la ficha del artículo, el ejemplo trabajado que fija el nivel, la lectura incremental que detecta dónde un lector vuelve atrás o encuentra un salto, el ajuste al límite de páginas, plantillas y scripts para leer anotaciones de un PDF y controlar páginas y glosario.
+description: Estructura, proceso y control para escribir desde cero o corregir un artículo científico (resumen, introducción, trabajo relacionado, método, resultados, conclusión) con las indicaciones de Gabriel Bibbó, para cualquier tema y lugar de publicación. Cargar antes de escribir o reescribir cualquier parte del artículo, al empezar un artículo a partir de resultados, al recibir comentarios de coautores o revisores sobre la presentación (también anotaciones en un PDF) y antes de entregar un PDF. Incluye la auditoría del material antes de escribir, la ficha del artículo, el ejemplo trabajado que fija el nivel, la verificación de citas, la lectura incremental que detecta dónde un lector vuelve atrás o encuentra un salto, el ajuste al límite de páginas, un esqueleto LaTeX y un workflow que compila sin LaTeX local, y scripts para leer anotaciones de un PDF y controlar páginas, glosario y prosa.
 ---
 
 # Redactar un artículo científico
 
-Creada el 26 de octubre de 2026 para el artículo de ERC-LM (workshop de ICASSP 2027) y generalizada el 27 de octubre, después de que el v7 de ese artículo resolviera los 19 comentarios de Gabriel sobre el v6 y Gabriel lo aprobara. Gabriel pidió que sirva para otro artículo, de otro tema, con el mismo nivel. Sale de sus indicaciones, de la lectura incremental de tres artículos de ICASSP muy citados (`referencias/lecturas_icassp.md`), de Mensh y Kording («Ten simple rules for structuring papers», PLOS Comput Biol 2017) y de la skill `ml-paper-writing` de Orchestra Research.
+Creada el 26 de octubre de 2026 para el artículo de ERC-LM (workshop de ICASSP 2027) y generalizada el 27 de octubre, después de que el v7 de ese artículo resolviera los 19 comentarios de Gabriel sobre el v6 y Gabriel lo aprobara. Gabriel pidió que sirva para otro artículo, de otro tema, con el mismo nivel. Ese mismo día se probó escribiendo desde cero, con una sesión sin contexto, un artículo sobre un benchmark de detección de voz en casas, y lo que faltó para empezar desde los resultados se sumó a la skill. Sale de sus indicaciones, de la lectura incremental de tres artículos de ICASSP muy citados (`referencias/lecturas_icassp.md`), de Mensh y Kording («Ten simple rules for structuring papers», PLOS Comput Biol 2017) y de la skill `ml-paper-writing` de Orchestra Research.
 
 **Gabriel tiene experiencia redactando artículos y sus indicaciones mandan** sobre las guías externas, las skills de terceros y los hábitos del modelo. Cada indicación nueva suya se asienta en esta skill en el mismo turno, en la sección que corresponde y en el registro del final, con su fecha y su porqué. La copia canónica está en el repo privado `gbibbo/claude-skills`, carpeta `redactar-articulo`. Si esta copia vive dentro de un proyecto, el cambio se hace en las dos en el mismo turno (ver `README.md` del repo).
 
 ## Qué hay en esta carpeta
 
-- `plantillas/` tiene la ficha del artículo, el esquema, la tabla de comentarios y el registro de la lectura de control.
+- `plantillas/` tiene la ficha del artículo, el esquema, la tabla de comentarios, el registro de la lectura de control, un esqueleto LaTeX en formato ICASSP (`articulo_icassp.tex`) y un workflow de GitHub Actions que compila sin LaTeX local (`paper.yml`).
 - `scripts/` tiene tres ayudas en Python con `pypdf`, que se corren con `python -I`.
   - `anotaciones_pdf.py` lista las anotaciones de un PDF comentado con el texto marcado, y ubica por posición las que no lo traen.
   - `paginas_pdf.py` dice en qué página empieza cada sección del PDF compilado y avisa si pasa del límite.
-  - `control_tex.py` cuenta las palabras del resumen y los términos del glosario en el cuerpo del `.tex`, y avisa si aparece uno prohibido.
+  - `control_tex.py` cuenta las palabras del resumen y los términos del glosario en el cuerpo del `.tex` y avisa si aparece uno prohibido. Con `--prosa` lista los punto y coma, dos puntos y guiones largos del cuerpo, y con `--permitidos` admite un término prohibido dentro de una frase exacta.
 - `referencias/ejemplo_erclm_v6_v7.md` muestra el nivel que hay que alcanzar, con cada comentario de Gabriel, el texto antes y después, y por qué funciona el después.
 - `referencias/lecturas_icassp.md` tiene la lectura incremental de los tres artículos de ICASSP.
 
 ## Antes de empezar
 
-1. **La ficha del artículo.** Todo lo propio del artículo vive en `docs/FICHA_articulo.md` del proyecto y no en esta skill. Ahí van el lugar de publicación y sus límites, las partes, las preguntas, el glosario vigente, el vocabulario congelado, cómo se compila y se controla y dónde se deja el PDF para Gabriel. Si no existe, se crea desde `plantillas/FICHA.md` y lo que falte se le pregunta a Gabriel antes de escribir.
-2. **El ejemplo trabajado.** Antes del primer borrador de un artículo nuevo se lee `referencias/ejemplo_erclm_v6_v7.md`. Es la vara.
-3. **El lugar de publicación.** Si es nuevo, se estudian tres o cuatro artículos muy citados de ese lugar (sección «Cómo estudiar artículos de ejemplo»).
-4. **Las reglas del proyecto** (su `CLAUDE.md`) se suman a las de acá.
+1. **La ficha del artículo.** Todo lo propio del artículo vive en `docs/FICHA_articulo.md` del proyecto y no en esta skill. Ahí van el lugar de publicación y sus límites, la relación con trabajos propios previos, las partes, las preguntas, el glosario vigente, el vocabulario congelado, cómo se compila y se controla y dónde se deja el PDF para Gabriel. Si no existe, se crea desde `plantillas/FICHA.md` y lo que falte se le pregunta a Gabriel antes de escribir. Si Gabriel no está, cada pregunta va a `docs/PREGUNTAS.md` con el valor elegido mientras tanto y dónde pesa, el valor se marca **[provisorio]** en la ficha y se sigue. La primera pregunta es siempre si estos resultados ya se publicaron o se enviaron a otro lugar, porque la respuesta puede invalidar el artículo entero.
+2. **La compilación.** El artículo se lee y se controla en PDF, nunca en el `.tex`. Si el repo no compila, se copian `plantillas/articulo_icassp.tex` (o el esqueleto del lugar) a `paper/` y `plantillas/paper.yml` a `.github/workflows/`, que compila en GitHub sin LaTeX local. El estilo oficial del lugar (para ICASSP, `spconf.sty` e `IEEEbib.bst` del kit de autores) va en `paper/`. Sin él el esqueleto da una aproximación que sirve para trabajar, y el límite se confirma con el kit antes de enviar.
+3. **El ejemplo trabajado.** Antes del primer borrador de un artículo nuevo se lee `referencias/ejemplo_erclm_v6_v7.md`. Es la vara del nivel, no una plantilla de partes ni de encuadre. Muestra una corrección, y el camino desde los resultados está en «Del material al argumento».
+4. **El lugar de publicación.** Si es nuevo, se estudian tres o cuatro artículos muy citados de ese lugar (sección «Cómo estudiar artículos de ejemplo»).
+5. **Las reglas del proyecto** (su `CLAUDE.md`) se suman a las de acá.
+6. **Si el repo no tiene esta skill,** se copia la carpeta desde `gbibbo/claude-skills` como dice su `README.md`.
+
+## Del material al argumento
+
+Agregado el 27 de octubre, después de la prueba desde cero. Por qué. La skill nació corrigiendo un artículo cuyos resultados ya estaban auditados, y en un artículo nuevo la mitad del trabajo es entender el material. En la prueba, sin esta auditoría el artículo habría presentado como hallazgo un F1 de 0,97 que era el de responder siempre «speech», porque el 94,5 % de los clips eran positivos.
+
+Antes del esquema, en un artículo que empieza desde resultados, se hace esto y se deja por escrito en `docs/MATERIAL.md`.
+
+1. **Cada cifra que va a citarse se recalcula** desde los datos más crudos disponibles con un script propio en `tools/`, y se anota qué script y qué salida la producen. Un número del cuerpo sin fuente no entra.
+2. **Cada métrica se compara con la regla trivial y con el azar.** La regla trivial responde siempre la clase mayoritaria. Si una cifra no supera a la regla trivial, no es un resultado sino una propiedad de la métrica o de los datos, y eso puede ser el hallazgo.
+3. **Se lee cómo se produjo cada número** (código, configuración, etiquetas), sin ejecutar lo que no es confiable. Se buscan respaldos silenciosos (un modelo que no cargó y devuelve una constante), transformaciones que cambian la escala (una sigmoide sobre una probabilidad, un softmax sobre clases que no son excluyentes) y metadatos que no coinciden con lo que se corrió.
+4. **Cada resultado lleva sus explicaciones posibles** y la prueba que separa cada una (punto 7 de «La línea de razonamiento»).
+5. **Se distingue lo que se fijó antes de ver los datos de lo exploratorio.** Si todo es exploratorio, el artículo lo dice y lo defiende como pide «Método».
+6. **Se busca el hallazgo central** y el camino de la entrada a la medida, y de ahí salen las partes («Las partes y los términos», punto 2).
+7. **Se controla el cierre.** Cada pregunta tiene un resultado que la contesta y cada resultado del cuerpo contesta una pregunta. Lo que no contesta ninguna va al apéndice o sale. Lo que el material no puede contestar se dice como límite o como pregunta a Gabriel (por ejemplo, si se puede volver a correr algo).
+
+Si la auditoría encuentra fallas en el código o en los datos de un trabajo ya publicado, se le avisan a Gabriel aparte, con la evidencia, porque pueden importar más que el artículo nuevo.
 
 ## El criterio
 
@@ -34,7 +52,7 @@ Un humano lee de a un párrafo y solo sabe lo que ya leyó. Un modelo lee todo e
 
 Reglas de Gabriel para todo lo que escribe, el artículo en inglés y los documentos de trabajo.
 
-- Prosa sobria y directa. Sin guiones largos, sin punto y coma, sin dos puntos en prosa expositiva y sin frases de relleno. Cada palabra tiene que sobrevivir a la prueba de borrarla. En el `.tex` los rangos con `--` se mantienen.
+- Prosa sobria y directa. Sin guiones largos, sin punto y coma, sin dos puntos en prosa expositiva y sin frases de relleno. Cada palabra tiene que sobrevivir a la prueba de borrarla. En el `.tex` los rangos con `--` se mantienen. Se controla con `scripts/control_tex.py --prosa`, porque un `grep` a mano se saltea líneas.
 - **Rigor terminológico antes que brevedad.** Cada término científico se usa con su sentido exacto y se define por su mecanismo, qué entra, qué sale, qué cambia y qué no. Si hacen falta un par de líneas más para que un enunciado sea exacto y claro, se usan. Resumir hasta no decir nada es peor que ocupar espacio. Indicación del 27 de octubre.
 - Sujeto y verbo juntos y la acción en el verbo.
 - Lo conocido antes que lo nuevo y lo importante al final de la frase.
@@ -49,7 +67,7 @@ Indicación de Gabriel del 26 de octubre, después de que una introducción dije
 1. **Cada afirmación se sostiene en el momento en que aparece,** con lo ya dicho o con su evidencia en la misma frase. Si una clasificación («tres lugares», «dos causas») se deriva de algo, primero va la derivación y después la clasificación.
 2. **Cada concepto nuevo llega con su porqué.** Antes de presentarlo, el texto muestra el problema que resuelve o la pregunta que lo pide. Después dice qué es.
 3. **Cada cambio de foco nombra el resultado que lo provoca.** «Since the bias is a letter preference, …». Sin esa bisagra el lector siente un salto.
-4. **Lo que nació de un resultado se presenta después de ese resultado.** Un análisis exploratorio motivado por un hallazgo se define en resultados, justo después del hallazgo, y no en el método antes de que el lector sepa para qué sirve.
+4. **Lo que nació de un resultado se presenta después de ese resultado.** Un análisis exploratorio motivado por un hallazgo se define en resultados, justo después del hallazgo, y no en el método antes de que el lector sepa para qué sirve. Un hecho del montaje que se descubrió explicando un resultado (por ejemplo, qué escala tiene el puntaje de un sistema) es otra cosa, porque describe lo que se midió. Va al método, y su efecto va a resultados como causa del número.
 5. **Las ramas laterales salen del cuerpo.** Si un resultado no es un paso de la línea, va al apéndice o se elimina.
 6. **El cuerpo se entiende sin el apéndice.** El artículo es autocontenido en las páginas del cuerpo. El apéndice solo agrega detalle, y ningún paso del argumento, ninguna definición ni ningún número necesario vive solo allí. El cuerpo no remite al apéndice.
 7. **Ningún resultado va solo como número.** Regla de Gabriel del 25 de octubre para todo el trabajo, porque un número sin su causa no mejora ni el sistema ni el artículo. Va con su causa y con la etiqueta de cuánto se sabe de ella (evidencia, inferencia o hipótesis). Antes de afirmar una causa se listan las explicaciones que el sistema admite y la prueba que separa cada una.
@@ -63,13 +81,15 @@ Indicación de Gabriel del 26 de octubre, después de que un borrador usara como
 3. **Un trabajo propio que no está aceptado vale menos que uno publicado.** Sus resultados no se dan por universales ni por conocidos. Si nuestro diseño viene de él, se describe el diseño entero en nuestro texto, y se dice qué se reprodujo y qué no.
 4. **Los corpus, modelos y herramientas citados llevan una glosa de una cláusula** la primera vez («VoxConverse, multi-speaker recordings with diarisation labels»), y si importa, por qué se eligieron («a widely used open model»).
 5. **Una cita como apoyo de una interpretación** dice qué mostró el trabajo citado y en qué se parece a lo nuestro, o remite con glosa a la sección donde se contó.
+6. **Cada afirmación atribuida a un trabajo se verifica contra su fuente primaria** (el artículo, su repositorio o su página oficial) antes de escribirla, con la cita textual o el lugar exacto, en `docs/CITAS_v<N>.md`. El bibtex sale de la fuente (DOI, arXiv, DBLP), nunca de memoria. Lo que no se verifica no se escribe y queda como `\todo{}`. Nunca se inventa una cita. Un subagente puede juntar la evidencia, pero no cuenta como revisión. Agregado el 27 de octubre. Por qué. En la prueba desde cero, verificar corrigió cuatro afirmaciones y sacó dos que no tenían respaldo.
+7. **Doble ciego.** Un trabajo propio o de coautores se cita en tercera persona como cualquier otro, y la ficha dice cuáles son. El código propio se ofrece con un enlace anónimo.
 
 ## Las partes y los términos
 
 Indicación de Gabriel del 26 de octubre, después de que un borrador planteara tres lugares en la introducción y siguiera con seis subsecciones de resultados, cinco lecciones y una conclusión que no volvía a los tres. Un lector sigue mejor un artículo que se puede dividir en pocas partes reconocibles que reaparecen siempre en el mismo orden.
 
 1. **Un número de partes, tres o cuatro como mucho, de punta a punta.** Se problematizan X cosas, el trabajo relacionado se ordena en X, se hacen X preguntas, el método tiene X pruebas, las hipótesis se agrupan en X, los resultados tienen X secciones y la conclusión X respuestas y X controles. Siempre en el mismo orden y con los mismos nombres. Lo común a todas (datos, modelo, estadística) va aparte y no cuenta como parte.
-2. **Las partes salen del mecanismo, no de la lista de experimentos.** Se describe el camino que recorre la entrada hasta la salida que se mide (los pasos de una decisión, las etapas de un sistema, los lugares donde puede nacer el efecto) y se elige la partición en la que cada pieza se puede intervenir por separado. Para cada parte se escribe **la huella que deja en las medidas un error en ella**. En ERC-LM las partes eran criterio, lectura y representación. Un criterio mal puesto baja la exactitud y deja intacto el ordenamiento (AUROC), una lectura pobre baja el ordenamiento aunque los estados tengan la evidencia, y una representación sin evidencia limita toda lectura. Esa huella es lo que vuelve contestables las preguntas y lo que permite contar los resultados como historia («si fallara X veríamos Y»). Si no se puede escribir la huella de una parte, los datos no van a poder contestar su pregunta.
+2. **Las partes salen del mecanismo, no de la lista de experimentos.** Se describe el camino que recorre la entrada hasta la salida que se mide (los pasos de una decisión, las etapas de un sistema, los lugares donde puede nacer el efecto) y se elige la partición en la que cada pieza se puede intervenir por separado. Para cada parte se escribe **la huella que deja en las medidas un error en ella**. En ERC-LM las partes eran criterio, lectura y representación. Un criterio mal puesto baja la exactitud y deja intacto el ordenamiento (AUROC), una lectura pobre baja el ordenamiento aunque los estados tengan la evidencia, y una representación sin evidencia limita toda lectura. Esa huella es lo que vuelve contestables las preguntas y lo que permite contar los resultados como historia («si fallara X veríamos Y»). Si no se puede escribir la huella de una parte, los datos no van a poder contestar su pregunta. Las partes de ERC-LM no son una plantilla. En la prueba desde cero, sobre un benchmark de detectores de voz en una casa, salieron del mismo modo ordenamiento, regla de decisión y definición de voz de la etiqueta. En un estudio comparativo sin un mecanismo único, las partes pueden ser las preguntas que el lector necesita contestar (Hershey ordena su artículo por tres), cada una con la medida que la contesta. Las métricas que no son un paso del mecanismo (velocidad, tamaño) van como lo común o salen del cuerpo si no mueven el argumento.
 3. **Las preguntas de investigación llevan rótulo y el rótulo reaparece** (RQ1, RQ2…) en el trabajo relacionado, el método, las hipótesis, los encabezados de resultados y la conclusión, para que el lector sepa en cada momento de qué pregunta se está hablando. Indicación de Gabriel del 26 de octubre.
 4. **Un término por concepto en todo el texto, también en tablas, figuras y leyendas.** Antes de redactar se escribe el glosario con el término elegido y los que quedan prohibidos. Un término no puede nombrar dos cosas. La jerga de un subcampo («Task LoRAs», «the LoRA» como nombre de un modelo) no es un término, y se reemplaza por lo que la cosa es o hace («fine-tuned model»). Después de cada edición se cuenta con `scripts/control_tex.py`. Si el glosario cambia, las figuras se regeneran con los términos nuevos.
 5. **Si un término choca con el vocabulario congelado del diseño,** se elige el término del artículo, se mantienen los nombres preregistrados y se le avisa a Gabriel, porque cambiar lo congelado es decisión suya.
@@ -90,7 +110,11 @@ Indicaciones de Gabriel del 27 de octubre. Por qué. Gabriel no entendía «Task
 7. **Cada objeto se nombra con lo que es y por qué se eligió.** «Qwen2-Audio, a widely used open model», no el nombre suelto. Una técnica se nombra por lo que hace («fine-tuning with low-rank adaptation (LoRA)»), no por una etiqueta de la jerga.
 8. **Ningún número va solo.** Cada cifra dice qué compara y qué significa para el lector («85%, the fine-tuned model's balanced accuracy on clean clips», «50%, chance level»). Una diferencia con intervalo y sin referente no le dice nada. Una sola cifra bien leída vale más que cuatro sueltas.
 9. **La conclusión es una instrucción que otro investigador puede seguir,** con su momento y sus pasos («Before crediting fine-tuning, recalibrate both models and compare how well each ranks clips»). Un lema amplio («Audits should calibrate both models alike») no se puede aplicar.
-10. Se cuentan las palabras contra el límite del lugar con `scripts/control_tex.py`.
+10. Se cuentan las palabras contra el límite del lugar con `scripts/control_tex.py`. Si el lugar limita el resumen por altura y no por palabras (la plantilla de ICASSP), el control se hace en el PDF y el tope en palabras que resulte se anota en la ficha. El resumen del v7 de ERC-LM tenía 150 palabras.
+
+## Título
+
+El título nombra la pregunta o las partes, para que el lector sepa qué se mide antes de leer el resumen. El de ERC-LM fue «Criterion, readout or representation? Auditing speech detection in an audio-language model as acoustic evidence weakens», que nombra las tres partes, el objeto y la condición. Se escribe al final, junto con el resumen, y se revisa con el glosario.
 
 ## Introducción
 
@@ -131,7 +155,7 @@ Indicación de Gabriel del 27 de octubre. **El método empieza por el abordaje, 
 - Después las pruebas y las hipótesis, un párrafo o una frase por parte, en el orden de las partes y cada hipótesis con la pregunta que contesta. Si falta espacio, pruebas e hipótesis van juntas.
 - Cada símbolo se define en la frase que sigue a la ecuación. La notación compartida se declara una vez, antes de usarla.
 - Se dice qué comparten la propuesta y la comparación, para aislar la diferencia. Lo nuevo se separa de lo previo con una frase explícita.
-- Lo que se fijó antes de ver los datos se dice, y lo exploratorio se rotula como tal.
+- Lo que se fijó antes de ver los datos se dice, y lo exploratorio se rotula como tal. Si todo es exploratorio, el abordaje lo dice en una frase, y cada elección ajustada con los mismos datos que se informan (un umbral, un subconjunto, una métrica) va con una versión que no la ajusta sobre esos datos, por ejemplo un umbral elegido en otras sesiones, y con intervalos que repiten la elección en cada réplica. El mejor umbral elegido sobre los datos de prueba es un techo, no un resultado.
 - Lo exploratorio que nació de un resultado no va acá sino en resultados.
 
 ## Resultados
@@ -141,11 +165,13 @@ Indicación de Gabriel del 27 de octubre. **Los resultados cuentan una historia.
 - Una subsección por parte, con el nombre de la parte y el rótulo de su pregunta como encabezado («Criterion (RQ1)»).
 - Cada subsección sigue el razonamiento. Qué esperaríamos ver si una explicación fuera cierta, qué vimos, qué explicación cae, qué intervención lo confirma y qué queda abierto, que es la bisagra hacia lo siguiente («Why is the threshold so far off?»).
 - Cada número entra porque mueve el argumento, y la frase dice qué significa («its BA stays at 50.1 to 50.3%, chance level»). Los números que no mueven el argumento salen del cuerpo.
+- Antes de interpretar una cifra se la compara con la regla trivial y con el azar, y la frase dice cuál es su referente. Una métrica que la regla trivial alcanza (F1 cuando casi todo es positivo) se reemplaza o se acompaña por una que no (BA, AUROC).
 - El rótulo de una hipótesis acompaña al resultado, no lo reemplaza. Primero va qué se encontró en palabras y después el rótulo y el intervalo («(H1, +31.0 [29.3, 32.5] points)»).
 - Lo inesperado lleva su conjetura rotulada como tal, y el límite va en la frase del resultado que limita.
 - Si un resultado de una parte depende de otra, se dice con una bisagra y una glosa («where that decision fails (Sec. 4.1)»).
 - Cada subsección cierra con la respuesta a su pregunta en una frase («So, for RQ1, …») y con lo que esa respuesta dice sobre cómo funciona el sistema.
 - **Tablas y figuras.** Antes de cada una, cómo leerla. Su título dice la conclusión y se entiende sin el texto. La leyenda define cada término que usa, porque LaTeX puede imprimir el flotante antes del párrafo que lo presenta. En el `.tex` el flotante va después de ese párrafo.
+- **Qué merece una figura.** En las cuatro páginas del v7 de ERC-LM entraron una tabla y una figura. La figura muestra el giro del argumento, lo que una media esconde (en ERC-LM, el cruce por duración que explicaba un empate). La tabla junta los números que el texto compara. Antes de dibujar se carga la skill `dataviz`, y cada serie se distingue también por la forma del marcador, para la impresión en gris.
 
 ## Conclusión
 
@@ -163,7 +189,7 @@ Si hay material suplementario, abre con una sección de resultados adicionales o
 
 ## Proceso
 
-El mismo ciclo sirve para el primer borrador y para cada ronda de comentarios.
+Un artículo nuevo empieza por «Antes de empezar» y «Del material al argumento», y sigue en el paso 3 con el v1. Una ronda de comentarios empieza en el paso 1.
 
 1. **Recibir los comentarios.** Si vienen en un PDF anotado, se extraen con `scripts/anotaciones_pdf.py` y las marcas sin texto se ubican por posición. Se guardan textuales en `docs/COMENTARIOS_<autor>_v<N>.md` (`plantillas/COMENTARIOS.md`) con su alcance.
    - **Puntual** se arregla en el lugar.
@@ -171,12 +197,12 @@ El mismo ciclo sirve para el primer borrador y para cada ronda de comentarios.
    - **Párrafo** o **sección entera** se rehace desde el esquema, no se parchean frases.
    - Cada indicación general se asienta en esta skill en el mismo turno.
 2. **Versión nueva en un archivo nuevo.** El borrador comentado queda intacto para que Gabriel compare (`_v<N>` pasa a `_v<N+1>`). El archivo nuevo se suma a la compilación, al control de páginas y a los archivos que se descargan.
-3. **Esquema antes de redactar** (`docs/ESQUEMA_v<N>.md`, `plantillas/ESQUEMA.md`). La tabla de partes con su mecanismo y su huella, una frase por párrafo con qué afirma, qué lo justifica ahí y la bisagra con lo anterior, qué sale del cuerpo y el glosario con los términos prohibidos.
-4. **Redacción** siguiendo el esquema. Los cambios largos del `.tex` se escriben con la herramienta de archivos o con un script de Python, nunca con heredocs del shell, que se comen las barras invertidas de LaTeX.
-5. **Compilación y control.** `scripts/paginas_pdf.py` dice dónde terminan el cuerpo y los agradecimientos, y `scripts/control_tex.py` cuenta el resumen y el glosario.
+3. **Esquema antes de redactar** (`docs/ESQUEMA_v<N>.md`, `plantillas/ESQUEMA.md`). La tabla de partes con su mecanismo y su huella, una frase por párrafo con qué afirma, qué lo justifica ahí y la bisagra con lo anterior, las cifras del cuerpo con su fuente, el espacio de cada sección, qué sale del cuerpo y el glosario con los términos prohibidos. El espacio se reparte antes de escribir. En el v7 de ERC-LM, de las ocho columnas de un artículo de ICASSP, el título y el resumen ocuparon cerca de 0,6, la introducción 1,4, el trabajo relacionado 0,75, el método 1,8, los resultados con su tabla y su figura 2,7 y la conclusión 0,5.
+4. **Redacción** siguiendo el esquema, en este orden. Primero la figura y la tabla, que anclan los resultados. Después resultados y método, introducción y trabajo relacionado, y conclusión. Al final el resumen y el título, que resumen lo que ya está escrito. Los cambios del `.tex` se escriben con la herramienta de archivos o con un script de Python guardado en un archivo, con cadenas crudas (`r"\ref"`). Nunca con comandos del shell (heredoc, `sed`, `echo`), que se comen las barras invertidas de LaTeX.
+5. **Compilación y control.** Sin PDF no hay control. `scripts/paginas_pdf.py` dice dónde terminan el cuerpo y los agradecimientos, y `scripts/control_tex.py --prosa` cuenta el resumen y el glosario y controla la prosa. Si no hay LaTeX local, compila el workflow de `plantillas/paper.yml` y el PDF se baja con `gh run download`.
 6. **Ajuste al límite de páginas** (sección siguiente).
 7. **Lectura incremental de control** sobre el PDF compilado, no sobre el `.tex`, con su registro en `docs/LECTURA_v<N>.md` (`plantillas/LECTURA.md`). Cada marca se corrige y se vuelve a compilar.
-8. **Entrega a Gabriel.** El PDF compilado va a la carpeta que dice la ficha. El mensaje dice dónde está el PDF y que la versión anterior quedó intacta, qué cambió en cada sección, dónde está la tabla de comentarios resueltos, qué salió del cuerpo y adónde fue, y qué decisiones son suyas (términos nuevos, vocabulario congelado, lo que se recortó).
+8. **Entrega a Gabriel.** El PDF compilado va a la carpeta que dice la ficha. El mensaje dice dónde está el PDF y que la versión anterior quedó intacta, qué cambió en cada sección, dónde está la tabla de comentarios resueltos, qué salió del cuerpo y adónde fue, y qué decisiones son suyas (términos nuevos, vocabulario congelado, lo que se recortó). En un v1 dice además qué encontró la auditoría del material y cuáles son las preguntas de `docs/PREGUNTAS.md`, empezando por las que pueden cambiar el artículo entero.
 9. Tiempo parecido para el resumen, la introducción, las figuras y todo lo demás junto, porque es lo que leen casi todos los revisores.
 
 ## Ajustar al límite de páginas
@@ -246,7 +272,10 @@ Cada uno costó una vuelta y tiene su control.
 - **Un término prohibido que vuelve.** «unadapted» quedó en el v7 aunque el glosario lo prohibía. Se controla con `scripts/control_tex.py` después de cada edición.
 - **Un resumen de cuatro cifras sin referente** y **una definición recortada hasta no decir nada** (v6). Se controla con las reglas del resumen y la de rigor antes que brevedad.
 - **Una versión nueva que no se compila ni se descarga.** El v7 no estaba en la lista de archivos del workflow. Al crear la versión se suma a la compilación.
-- **Las barras invertidas que se pierden** al escribir LaTeX con heredocs del shell.
+- **Las barras invertidas que se pierden** al escribir LaTeX con heredocs del shell. En la prueba desde cero pasó también con `sed` (`\ref` quedó como `ef`) y con cadenas comunes de Python. Se escribe con la herramienta de archivos o con cadenas crudas.
+- **Un hallazgo que era la regla trivial** (prueba desde cero). El mejor F1 de cinco detectores era el de responder siempre «speech». Se controla con «Del material al argumento», punto 2.
+- **Un preámbulo que no compila sin el kit del lugar** (prueba desde cero). `\usepackage{spconf}` sin `spconf.sty` corta la compilación. El esqueleto de `plantillas/` cae a una aproximación cuando falta.
+- **Un control de prosa a mano que se saltea líneas** (prueba desde cero). Un `grep` que filtraba las líneas con `\cite` no vio unos dos puntos. Se controla con `scripts/control_tex.py --prosa`.
 - **Un artículo propio sin aceptar usado como premisa** (v6). Se controla con «Las citas no le enseñan nada al lector».
 
 ## Qué se descartó y por qué
@@ -257,7 +286,8 @@ Cada uno costó una vuelta y tiene su control.
 
 ## Lista de control
 
-- [ ] La ficha del artículo existe y está al día.
+- [ ] La ficha del artículo existe y está al día, y lo provisorio está en `docs/PREGUNTAS.md`.
+- [ ] En un artículo nuevo, `docs/MATERIAL.md` dice de dónde sale cada cifra, contra qué regla trivial se compara y qué fallas tiene el material.
 - [ ] El resumen se entiende sin el artículo. Abre con el problema, nombra cada objeto con lo que es, lee cada cifra y cierra con una instrucción que otro investigador puede seguir. Está dentro del límite de palabras.
 - [ ] Las partes se derivan del mecanismo antes de nombrarse, cada una con su huella en las medidas, y son las mismas, en el mismo orden, en introducción, trabajo relacionado, preguntas, método, hipótesis, resultados y conclusión.
 - [ ] La introducción termina con las preguntas rotuladas y explicadas, y no contiene el trabajo relacionado.
@@ -265,11 +295,12 @@ Cada uno costó una vuelta y tiene su control.
 - [ ] El método abre con el abordaje motivado desde las preguntas.
 - [ ] Cada subsección de resultados razona de lo esperado a lo visto y cierra con «So, for RQx».
 - [ ] Cada trabajo citado que sirve de insumo dice qué hizo o qué encontró, y ningún resultado ajeno, en especial uno propio sin aceptar, se presenta como hecho general.
+- [ ] Cada afirmación atribuida a una cita está verificada contra su fuente en `docs/CITAS_v<N>.md`, y ninguna cita es inventada.
 - [ ] El glosario se cumple en el texto, las tablas y las figuras, y `scripts/control_tex.py` no encuentra términos prohibidos.
 - [ ] Cada afirmación se sostiene donde aparece, cada concepto llega con su porqué y cada resultado con su causa.
 - [ ] La lectura incremental del PDF no deja vueltas atrás, saltos ni desorden sin corregir.
 - [ ] El cuerpo se entiende sin el apéndice y no remite a él, y `scripts/paginas_pdf.py` confirma el límite.
-- [ ] Se cumplen las reglas de prosa y las del proyecto.
+- [ ] `scripts/control_tex.py --prosa` no encuentra punto y coma, dos puntos ni guiones largos, y se cumplen las reglas del proyecto.
 - [ ] El PDF está donde dice la ficha, y el mensaje a Gabriel dice qué cambió, qué salió del cuerpo y qué decide él.
 
 ## Registro de indicaciones de Gabriel
@@ -297,3 +328,4 @@ Cada indicación con su fecha, su motivo y dónde quedó en esta skill. La más 
 | 2026-10-27 | Los resultados cuentan una historia que lleva de cada valor a una conclusión sobre las preguntas y sobre cómo funciona el sistema | Mismos comentarios. Se leían como estadística con rótulos y números | Resultados |
 | 2026-10-27 | Distinguir los señalamientos puntuales de los que piden reescribir una sección entera. Los segundos se rehacen desde el esquema, no con parches | Gabriel lo aclaró al entregar los comentarios | Proceso, paso 1 |
 | 2026-10-27 | Que la skill refleje el trabajo que llevó al v7 y sirva para otro artículo, de otro tema, con el mismo nivel, guardada en GitHub en un lugar seguro. Eligió un repo privado propio | Gabriel aprobó el v7 y quiere reutilizar el método | Toda la skill. Lo propio de ERC-LM pasó a la ficha del proyecto. Se sumaron el ejemplo trabajado, las plantillas, los scripts, las partes derivadas del mecanismo con su huella, la conclusión del v7, el ajuste al límite y los errores que ya pasaron. Copia canónica en `gbibbo/claude-skills` |
+| 2026-10-27 | Probar si la skill funciona cuando se pide el artículo desde cero | La skill salió de una corrección y nunca se había usado para empezar de cero. Una sesión sin contexto escribió con ella un artículo sobre otro material, y el informe mostró qué faltaba | Antes de empezar (preguntas provisorias, compilación), Del material al argumento, Las citas (puntos 6 y 7), Las partes (punto 2), Título, Método, Resultados, Proceso (orden, espacio, compilación), Errores que ya pasaron, Lista de control, `plantillas/articulo_icassp.tex`, `plantillas/paper.yml`, `control_tex.py --prosa` |

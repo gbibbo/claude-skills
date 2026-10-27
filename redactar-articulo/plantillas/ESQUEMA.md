@@ -4,9 +4,21 @@ Escrito el <fecha> antes de redactar, a partir de <qué comentarios o qué resul
 
 ## Partes
 
-| Parte | Mecanismo del que sale | Huella de un error en las medidas | Pregunta | Prueba | Hipótesis | Subsección de resultados |
+| Parte | Mecanismo del que sale | Huella de un error en las medidas | Pregunta | Prueba | Hipótesis o expectativa (preregistrada o exploratoria) | Subsección de resultados |
 | --- | --- | --- | --- | --- | --- | --- |
 | | | | RQ1 | | | |
+
+## Espacio
+
+| Sección | Columnas previstas | Columnas reales en el PDF |
+| --- | --- | --- |
+| Título y resumen | | |
+
+## Cifras del cuerpo
+
+| Cifra | Dónde va | Script y salida que la producen | Referente (regla trivial, azar, otra cifra) |
+| --- | --- | --- | --- |
+| | | | |
 
 ## Párrafos
 

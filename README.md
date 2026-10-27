@@ -4,7 +4,7 @@ Copia canónica de las skills que Gabriel reutiliza entre proyectos. Es privado 
 
 | Skill | Para qué |
 | --- | --- |
-| `redactar-articulo` | Redactar o corregir un artículo científico con las indicaciones de Gabriel, de cualquier tema y lugar de publicación. Nació con el artículo de ERC-LM (ICASSP 2027) y se generalizó el 27 de octubre de 2026, después de que el v7 resolviera los 19 comentarios de Gabriel sobre el v6. |
+| `redactar-articulo` | Escribir desde cero o corregir un artículo científico con las indicaciones de Gabriel, de cualquier tema y lugar de publicación. Nació con el artículo de ERC-LM (ICASSP 2027) y se generalizó el 27 de octubre de 2026, después de que el v7 resolviera los 19 comentarios de Gabriel sobre el v6. Ese día se probó escribiendo desde cero otro artículo, y la rama `prueba-desde-cero-vad` guarda esa prueba (borrador, informe y preguntas). |
 
 ## Usarla en un artículo nuevo
 
@@ -15,6 +15,7 @@ Copia canónica de las skills que Gabriel reutiliza entre proyectos. Es privado 
    ```
 2. Abrir Claude Code en ese repo y pedirle que cargue `redactar-articulo`. La skill pide primero la ficha del artículo (`docs/FICHA_articulo.md`, desde `plantillas/FICHA.md`) y la completa con Gabriel.
 3. Los scripts necesitan Python con `pypdf` (`pip install pypdf`).
+4. Si la máquina no tiene LaTeX, se copia `redactar-articulo/plantillas/paper.yml` a `.github/workflows/` del repo del artículo y GitHub compila el PDF en cada push.
 
 Para tenerla en todos los proyectos de una máquina se copia en `~/.claude/skills/` en lugar de `.claude/skills/`. Si un proyecto ya tiene su propia copia con el mismo nombre, conviene dejar una sola de las dos.
 

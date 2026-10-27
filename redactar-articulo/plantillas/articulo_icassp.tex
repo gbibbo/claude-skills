@@ -1,0 +1,84 @@
+% Esqueleto de la skill redactar-articulo para un artículo en formato ICASSP.
+% Copiar a paper/<nombre>_v1.tex. Con spconf.sty e IEEEbib.bst del kit de autores del congreso
+% en paper/ sale el formato oficial. Sin ellos sale una aproximación a dos columnas que sirve para
+% medir el largo, pero el límite se confirma con el kit oficial antes de enviar.
+% Marcas: \todo{} texto por escribir, \res{} número por calcular, \chk{} dato por confirmar.
+\documentclass{article}
+\newif\ifspconf
+\IfFileExists{spconf.sty}{\spconftrue}{\spconffalse}
+\ifspconf
+  \usepackage{spconf}
+\else
+  \usepackage[letterpaper,textwidth=7.12in,textheight=9.4in,columnsep=0.24in]{geometry}
+  \AtBeginDocument{\twocolumn}
+  \providecommand{\name}[1]{\author{#1}}
+  \providecommand{\address}[1]{}
+  \newenvironment{keywords}{\noindent\textbf{Index Terms.}}{}
+  \date{}
+\fi
+\usepackage{amsmath,amssymb,graphicx,booktabs,url,xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\res}[1]{\textcolor{blue}{[RES: #1]}}
+\newcommand{\chk}[1]{\textcolor{orange}{[CHECK: #1]}}
+
+\title{\todo{Title that names the question or the parts}}
+\name{Anonymous authors}
+\address{Anonymous institution}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\todo{Context. Gap. What we did. Findings by part, each with its cause. A conclusion another
+researcher can act on.}
+\end{abstract}
+
+\begin{keywords}
+\todo{keywords}
+\end{keywords}
+
+\section{Introduction}
+\label{sec:intro}
+\todo{The problem in transferable terms and the open question with its two branches.}
+
+\todo{The parts, derived from the mechanism, each with the trace it leaves in the measures.}
+
+\todo{How the answer is located, and why the decisive control.}
+
+\noindent\textbf{RQ1 (\todo{part}).} \todo{What is changed, under which conditions, against what.}
+
+\section{Related work}
+\label{sec:related}
+\textbf{\todo{Part} (RQ1).} \todo{Problem studied, what each work found, what we take, what it
+suggests for RQ1.}
+
+\section{Method}
+\label{sec:method}
+\subsection{Approach}
+\todo{The decisions that the questions require, each opened by its need.}
+
+\subsection{Data and model}
+\label{sec:data}
+
+\subsection{Tests and hypotheses}
+\label{sec:tests}
+
+\section{Results}
+\label{sec:results}
+\subsection{\todo{Part} (RQ1)}
+\todo{What we would expect if an explanation held, what we saw, what falls, what remains. So, for
+RQ1, ...}
+
+\section{Conclusion}
+\label{sec:conclusion}
+\todo{One answer per question. One check per answer. Limitations not stated before.}
+
+\section{Acknowledgments}
+\todo{Funding and, if the venue asks, the disclosure of generative AI use.}
+
+\IfFileExists{IEEEbib.bst}{\bibliographystyle{IEEEbib}}{\bibliographystyle{ieeetr}}
+\bibliography{refs}
+
+\end{document}
