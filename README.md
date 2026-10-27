@@ -1,0 +1,23 @@
+# Skills de Claude Code de Gabriel
+
+Copia canónica de las skills que Gabriel reutiliza entre proyectos. Es privado porque las skills traen fragmentos de artículos sin publicar.
+
+| Skill | Para qué |
+| --- | --- |
+| `redactar-articulo` | Redactar o corregir un artículo científico con las indicaciones de Gabriel, de cualquier tema y lugar de publicación. Nació con el artículo de ERC-LM (ICASSP 2027) y se generalizó el 27 de octubre de 2026, después de que el v7 resolviera los 19 comentarios de Gabriel sobre el v6. |
+
+## Usarla en un artículo nuevo
+
+1. Copiar la carpeta de la skill dentro del repo del artículo, en `.claude/skills/`.
+   ```bash
+   gh repo clone gbibbo/claude-skills /tmp/claude-skills
+   mkdir -p .claude/skills && cp -r /tmp/claude-skills/redactar-articulo .claude/skills/
+   ```
+2. Abrir Claude Code en ese repo y pedirle que cargue `redactar-articulo`. La skill pide primero la ficha del artículo (`docs/FICHA_articulo.md`, desde `plantillas/FICHA.md`) y la completa con Gabriel.
+3. Los scripts necesitan Python con `pypdf` (`pip install pypdf`).
+
+Para tenerla en todos los proyectos de una máquina se copia en `~/.claude/skills/` en lugar de `.claude/skills/`. Si un proyecto ya tiene su propia copia con el mismo nombre, conviene dejar una sola de las dos.
+
+## Mantenerla al día
+
+Cada indicación nueva de Gabriel se asienta en la skill en el mismo turno, en su sección y en el registro del final, con fecha y porqué. Si se trabajó sobre la copia de un proyecto, el mismo cambio se trae acá en el mismo turno, con un commit que diga de qué artículo salió. Los commits llevan solo la autoría de Gabriel, sin firma de IA.
