@@ -1,0 +1,13 @@
+Resumen: 180 palabras
+    10  ranking
+     7  decision rule
+    14  definition
+     8  live-speech label
+     6  live-or-TV label
+     7  live-speech clips
+    13  TV-only clips
+    13  background clips
+    15  best threshold
+     3  transferred threshold
+     8  default threshold
+Ningún término prohibido en el cuerpo

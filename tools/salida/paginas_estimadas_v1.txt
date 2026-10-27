@@ -1,0 +1,29 @@
+Palabras de texto corrido (resumen y párrafos): 3356
+
+Escenario 10 pt: cuerpo en 8.67 columnas de 8 (4.33 páginas)
+  Introduction                 empieza en la columna 1 (página 1), línea 38
+  Related work                 empieza en la columna 3 (página 2), línea 16
+  Method                       empieza en la columna 4 (página 2), línea 26
+  Approach                     empieza en la columna 4 (página 2), línea 28
+  Data and detectors           empieza en la columna 4 (página 2), línea 52
+  Results                      empieza en la columna 5 (página 3), línea 42
+  Ranking (RQ1)                empieza en la columna 5 (página 3), línea 45
+  Decision rule (RQ2)          empieza en la columna 7 (página 4), línea 15
+  Definition (RQ3)             empieza en la columna 8 (página 4), línea 17
+  Conclusion                   empieza en la columna 8 (página 4), línea 51
+  table (20 líneas) aparece en el .tex en la columna 6. Con [t] LaTeX puede ponerlo arriba de esa columna, antes del párrafo que lo presenta, o arriba de la siguiente
+  figure (20 líneas) aparece en el .tex en la columna 6. Con [t] LaTeX puede ponerlo arriba de esa columna, antes del párrafo que lo presenta, o arriba de la siguiente
+
+Escenario 9 pt: cuerpo en 7.19 columnas de 8 (3.60 páginas)
+  Introduction                 empieza en la columna 1 (página 1), línea 36
+  Related work                 empieza en la columna 2 (página 1), línea 56
+  Method                       empieza en la columna 3 (página 2), línea 54
+  Approach                     empieza en la columna 3 (página 2), línea 56
+  Data and detectors           empieza en la columna 4 (página 2), línea 18
+  Results                      empieza en la columna 4 (página 2), línea 58
+  Ranking (RQ1)                empieza en la columna 5 (página 3), línea 1
+  Decision rule (RQ2)          empieza en la columna 6 (página 3), línea 14
+  Definition (RQ3)             empieza en la columna 7 (página 4), línea 5
+  Conclusion                   empieza en la columna 7 (página 4), línea 36
+  table (19 líneas) aparece en el .tex en la columna 5. Con [t] LaTeX puede ponerlo arriba de esa columna, antes del párrafo que lo presenta, o arriba de la siguiente
+  figure (20 líneas) aparece en el .tex en la columna 5. Con [t] LaTeX puede ponerlo arriba de esa columna, antes del párrafo que lo presenta, o arriba de la siguiente
