@@ -17,6 +17,7 @@ Creada el 26 de octubre de 2026 para el artículo de ERC-LM (workshop de ICASSP 
   - `paginas_pdf.py` dice en qué página empieza cada sección del PDF compilado y avisa si pasa del límite.
   - `control_tex.py` cuenta las palabras del resumen y los términos del glosario en el cuerpo del `.tex` y avisa si aparece uno prohibido. Con `--prosa` lista los punto y coma, dos puntos y guiones largos del cuerpo, y con `--permitidos` admite un término prohibido dentro de una frase exacta.
 - `referencias/ejemplo_erclm_v6_v7.md` muestra el nivel que hay que alcanzar, con cada comentario de Gabriel, el texto antes y después, y por qué funciona el después.
+- `referencias/ejemplo_registro.md` pone oraciones del borrador de la prueba desde cero, que Gabriel juzgó ingenuo, al lado de cómo las diría un par.
 - `referencias/lecturas_icassp.md` tiene la lectura incremental de los tres artículos de ICASSP.
 
 ## Antes de empezar
@@ -60,6 +61,21 @@ Reglas de Gabriel para todo lo que escribe, el artículo en inglés y los docume
 - La palabra precisa en vez de la general.
 - Las palabras que el sistema estudiado responde o produce van entre comillas («'yes' or 'no'», «'speech'»).
 
+## El registro, el lector es un par
+
+Indicación de Gabriel del 27 de octubre sobre el borrador de la prueba desde cero. «Suena a tonto, cuando el que escribimos juntos sobre ERC-LM no suena a tonto.» Ya lo había dicho sobre el v6. «La gente a la que le estamos hablando no es estúpida y necesita que seas exacto en el uso de la terminología científica.» Por qué. Contra el v7, el borrador definía nueve cosas que cualquier lector de ICASSP sabe (el v7, dos), usaba 31 palabras llanas donde había un término técnico (el v7, 12, casi todas «hear», que el v7 define), ponía seis etiquetas «(hypothesis)» o «(evidence)» en el texto (el v7, ninguna) y copiaba tres oraciones enteras del v7. El largo de las oraciones era casi el mismo (23,5 y 25 palabras), así que el problema no era el ritmo.
+
+El lector es un investigador del área del lugar de publicación, y el texto le habla como a un par.
+
+1. **No se explica lo que el lector sabe.** En ICASSP no se definen F1, AUROC, precisión, umbral, VAD, AudioSet ni Whisper, ni se explica que un puntaje necesita un umbral para volverse decisión. Se define solo lo que el lector no puede saber. Eso es lo que el artículo inventa (sus partes, sus reglas, su notación), un objeto de un subcampo vecino, con una cláusula, y la jerga de una comunidad chica, que se reemplaza. La sigla de una métrica conocida se expande una vez y sin definición. Las indicaciones sobre «Task LoRAs» y Qwen2-Audio pedían glosar lo que el lector no conoce, nunca lo que conoce.
+2. **Nada de verdades obvias.** Una oración que el lector ya sabía («Devices that listen in homes must know when a person speaks», «A score becomes a decision only through a threshold») no informa y hace sonar ingenuo al texto. Cada oración afirma algo específico de este trabajo o prepara una afirmación específica.
+3. **Términos técnicos, no imágenes cotidianas.** «A television that also talks», «telling a person in the room from a loudspeaker», «a hearing problem» y «almost perfectly» dicen con palabras de la calle lo que tiene nombre técnico o número («television audio that contains speech», «separating live from reproduced speech», «AUROC 0.985»). Un verbo que humaniza al sistema («hear») va solo si el artículo lo define, como el v7, que lo ata a la evidencia en la representación.
+4. **La fuerza de una afirmación la dice el verbo.** «shows», «is consistent with», «suggests», «we conjecture», «remains untested». Las etiquetas «(evidence)», «(inference)» y «(hypothesis)» son de los documentos de trabajo y nunca van en el artículo.
+5. **El ejemplo fija el nivel, no las palabras.** No se copian oraciones del v7 («The three questions dictate four choices», «This leads to three research questions, one per step»). Cada artículo encuentra sus propias oraciones, y una estructura repetida de memoria suena a formulario.
+6. **Un defecto de nuestro propio montaje no es un hallazgo.** Si la auditoría encuentra un error en el código que produjo los números (una sigmoide de más, un softmax donde va una sigmoide), se corrige y se vuelve a medir antes de escribir, o se le pregunta a Gabriel. Presentar como resultado sobre los sistemas un error de nuestro envoltorio hace que el artículo entero suene ingenuo.
+
+`referencias/ejemplo_registro.md` muestra oraciones del borrador de prueba al lado de cómo las diría un par.
+
 ## La línea de razonamiento
 
 Indicación de Gabriel del 26 de octubre, después de que una introducción dijera «A fine-tuned gain can come from three places» sin haber mostrado antes por qué son tres. Una explicación que llega después no alcanza, porque el lector no puede seguir avanzando con una afirmación que no se sostiene.
@@ -70,7 +86,7 @@ Indicación de Gabriel del 26 de octubre, después de que una introducción dije
 4. **Lo que nació de un resultado se presenta después de ese resultado.** Un análisis exploratorio motivado por un hallazgo se define en resultados, justo después del hallazgo, y no en el método antes de que el lector sepa para qué sirve. Un hecho del montaje que se descubrió explicando un resultado (por ejemplo, qué escala tiene el puntaje de un sistema) es otra cosa, porque describe lo que se midió. Va al método, y su efecto va a resultados como causa del número.
 5. **Las ramas laterales salen del cuerpo.** Si un resultado no es un paso de la línea, va al apéndice o se elimina.
 6. **El cuerpo se entiende sin el apéndice.** El artículo es autocontenido en las páginas del cuerpo. El apéndice solo agrega detalle, y ningún paso del argumento, ninguna definición ni ningún número necesario vive solo allí. El cuerpo no remite al apéndice.
-7. **Ningún resultado va solo como número.** Regla de Gabriel del 25 de octubre para todo el trabajo, porque un número sin su causa no mejora ni el sistema ni el artículo. Va con su causa y con la etiqueta de cuánto se sabe de ella (evidencia, inferencia o hipótesis). Antes de afirmar una causa se listan las explicaciones que el sistema admite y la prueba que separa cada una.
+7. **Ningún resultado va solo como número.** Regla de Gabriel del 25 de octubre para todo el trabajo, porque un número sin su causa no mejora ni el sistema ni el artículo. Va con su causa y con cuánto se sabe de ella (evidencia, inferencia o hipótesis), que en el artículo se dice con el verbo y no con una etiqueta («El registro», punto 4). Antes de afirmar una causa se listan las explicaciones que el sistema admite y la prueba que separa cada una.
 
 ## Las citas no le enseñan nada al lector
 
@@ -79,7 +95,7 @@ Indicación de Gabriel del 26 de octubre, después de que un borrador usara como
 1. **La narrativa se construye desde cero.** Cada vez que un trabajo citado sirve de insumo, en ese mismo lugar se dice qué hizo o qué encontró y qué tomamos de él. La forma es «X found that…, so we use Y» o «X reported…, and we…». Nunca «as shown in [5]» ni un número o un diseño que solo está en la cita.
 2. **Lo que dice otro trabajo es una afirmación de ese trabajo,** no un hecho general. Se escribe «reported», «found in its benchmark», con su alcance (qué modelo, qué datos). Si el artículo necesita la premisa como hecho, la muestra con sus propios datos.
 3. **Un trabajo propio que no está aceptado vale menos que uno publicado.** Sus resultados no se dan por universales ni por conocidos. Si nuestro diseño viene de él, se describe el diseño entero en nuestro texto, y se dice qué se reprodujo y qué no.
-4. **Los corpus, modelos y herramientas citados llevan una glosa de una cláusula** la primera vez («VoxConverse, multi-speaker recordings with diarisation labels»), y si importa, por qué se eligieron («a widely used open model»).
+4. **Los corpus, modelos y herramientas citados llevan una glosa de una cláusula** la primera vez («VoxConverse, multi-speaker recordings with diarisation labels»), y si importa, por qué se eligieron («a widely used open model»). Salvo los que cualquier lector del lugar conoce, como AudioSet o Whisper en ICASSP («El registro», punto 1).
 5. **Una cita como apoyo de una interpretación** dice qué mostró el trabajo citado y en qué se parece a lo nuestro, o remite con glosa a la sección donde se contó.
 6. **Cada afirmación atribuida a un trabajo se verifica contra su fuente primaria** (el artículo, su repositorio o su página oficial) antes de escribirla, con la cita textual o el lugar exacto, en `docs/CITAS_v<N>.md`. El bibtex sale de la fuente (DOI, arXiv, DBLP), nunca de memoria. Lo que no se verifica no se escribe y queda como `\todo{}`. Nunca se inventa una cita. Un subagente puede juntar la evidencia, pero no cuenta como revisión. Agregado el 27 de octubre. Por qué. En la prueba desde cero, verificar corrigió cuatro afirmaciones y sacó dos que no tenían respaldo.
 7. **Doble ciego.** Un trabajo propio o de coautores se cita en tercera persona como cualquier otro, y la ficha dice cuáles son. El código propio se ofrece con un enlace anónimo.
@@ -106,7 +122,7 @@ Indicación de Gabriel del 26 de octubre. La primera frase es una introducción 
 
 Indicaciones de Gabriel del 27 de octubre. Por qué. Gabriel no entendía «Task LoRAs», se perdía con un nombre de modelo sin glosa y con «pre-registered calibration», y el tramo central solo se entendía después de leer el artículo entero.
 
-6. **El resumen es autocontenido, siempre.** Un lector que no leyó nada más lo entiende entero. No usa términos que solo define el cuerpo. Dice con palabras comunes qué hace cada cosa («re-estimating the threshold on unlabelled clips»).
+6. **El resumen es autocontenido, siempre.** Un lector que no leyó nada más lo entiende entero. No usa términos que solo define el cuerpo. Dice qué hace cada cosa con términos que cualquier investigador del área conoce («re-estimating the threshold on unlabelled clips»), sin bajar al lenguaje de la calle («El registro»).
 7. **Cada objeto se nombra con lo que es y por qué se eligió.** «Qwen2-Audio, a widely used open model», no el nombre suelto. Una técnica se nombra por lo que hace («fine-tuning with low-rank adaptation (LoRA)»), no por una etiqueta de la jerga.
 8. **Ningún número va solo.** Cada cifra dice qué compara y qué significa para el lector («85%, the fine-tuned model's balanced accuracy on clean clips», «50%, chance level»). Una diferencia con intervalo y sin referente no le dice nada. Una sola cifra bien leída vale más que cuatro sueltas.
 9. **La conclusión es una instrucción que otro investigador puede seguir,** con su momento y sus pasos («Before crediting fine-tuning, recalibrate both models and compare how well each ranks clips»). Un lema amplio («Audits should calibrate both models alike») no se puede aplicar.
@@ -261,8 +277,9 @@ Antes de dar un borrador por terminado se lee el PDF como lo leería un humano, 
    - un paso del argumento que solo está en el apéndice,
    - una cita usada como insumo sin decir qué hizo o qué encontró el trabajo citado, o un resultado ajeno presentado como hecho general.
 4. Se marca como **desorden** una parte que aparece fuera de su orden, una sección que trata dos partes sin decirlo, un concepto con más de un término y una idea dicha dos veces.
-5. Al final de cada sección se escribe en una frase la imagen del problema que tiene el lector hasta ahí. Si no sale, la sección no armó la imagen.
-6. Cada marca se corrige en el lugar. Una vuelta atrás con una glosa, moviendo la presentación antes del uso o sacando la sigla. Un salto con la derivación, el porqué o la bisagra que falta. Un desorden reordenando, unificando el término o borrando la repetición.
+5. Se marca como **registro**, leyendo como un revisor del área, cada oración que explica algo que ese revisor sabe, dice una verdad obvia, usa una palabra de la calle donde hay un término técnico o un adjetivo donde hay un número, lleva una etiqueta de fuerza o repite una oración del ejemplo («El registro»).
+6. Al final de cada sección se escribe en una frase la imagen del problema que tiene el lector hasta ahí. Si no sale, la sección no armó la imagen.
+7. Cada marca se corrige en el lugar. Una vuelta atrás con una glosa, moviendo la presentación antes del uso o sacando la sigla. Un salto con la derivación, el porqué o la bisagra que falta. Un desorden reordenando, unificando el término o borrando la repetición. Una marca de registro borrando la explicación o la verdad obvia, o poniendo el término, el número o el verbo que corresponde.
 
 ## Errores que ya pasaron
 
@@ -275,6 +292,7 @@ Cada uno costó una vuelta y tiene su control.
 - **Las barras invertidas que se pierden** al escribir LaTeX con heredocs del shell. En la prueba desde cero pasó también con `sed` (`\ref` quedó como `ef`) y con cadenas comunes de Python. Se escribe con la herramienta de archivos o con cadenas crudas.
 - **Un hallazgo que era la regla trivial** (prueba desde cero). El mejor F1 de cinco detectores era el de responder siempre «speech». Se controla con «Del material al argumento», punto 2.
 - **Un preámbulo que no compila sin el kit del lugar** (prueba desde cero). `\usepackage{spconf}` sin `spconf.sty` corta la compilación. El esqueleto de `plantillas/` cae a una aproximación cuando falta.
+- **Un borrador que suena ingenuo** (prueba desde cero). Seguía las reglas de estructura, pero le explicaba al lector lo que sabe y copiaba oraciones del ejemplo. Gabriel dijo que sonaba «a tonto». Se controla con «El registro» y con la marca de registro de la lectura de control.
 - **Un control de prosa a mano que se saltea líneas** (prueba desde cero). Un `grep` que filtraba las líneas con `\cite` no vio unos dos puntos. Se controla con `scripts/control_tex.py --prosa`.
 - **Un artículo propio sin aceptar usado como premisa** (v6). Se controla con «Las citas no le enseñan nada al lector».
 
@@ -298,7 +316,7 @@ Cada uno costó una vuelta y tiene su control.
 - [ ] Cada afirmación atribuida a una cita está verificada contra su fuente en `docs/CITAS_v<N>.md`, y ninguna cita es inventada.
 - [ ] El glosario se cumple en el texto, las tablas y las figuras, y `scripts/control_tex.py` no encuentra términos prohibidos.
 - [ ] Cada afirmación se sostiene donde aparece, cada concepto llega con su porqué y cada resultado con su causa.
-- [ ] La lectura incremental del PDF no deja vueltas atrás, saltos ni desorden sin corregir.
+- [ ] La lectura incremental del PDF no deja vueltas atrás, saltos, desorden ni marcas de registro sin corregir. Un revisor del área no encuentra una oración que le explique lo que sabe.
 - [ ] El cuerpo se entiende sin el apéndice y no remite a él, y `scripts/paginas_pdf.py` confirma el límite.
 - [ ] `scripts/control_tex.py --prosa` no encuentra punto y coma, dos puntos ni guiones largos, y se cumplen las reglas del proyecto.
 - [ ] El PDF está donde dice la ficha, y el mensaje a Gabriel dice qué cambió, qué salió del cuerpo y qué decide él.
@@ -329,3 +347,4 @@ Cada indicación con su fecha, su motivo y dónde quedó en esta skill. La más 
 | 2026-10-27 | Distinguir los señalamientos puntuales de los que piden reescribir una sección entera. Los segundos se rehacen desde el esquema, no con parches | Gabriel lo aclaró al entregar los comentarios | Proceso, paso 1 |
 | 2026-10-27 | Que la skill refleje el trabajo que llevó al v7 y sirva para otro artículo, de otro tema, con el mismo nivel, guardada en GitHub en un lugar seguro. Eligió un repo privado propio | Gabriel aprobó el v7 y quiere reutilizar el método | Toda la skill. Lo propio de ERC-LM pasó a la ficha del proyecto. Se sumaron el ejemplo trabajado, las plantillas, los scripts, las partes derivadas del mecanismo con su huella, la conclusión del v7, el ajuste al límite y los errores que ya pasaron. Copia canónica en `gbibbo/claude-skills` |
 | 2026-10-27 | Probar si la skill funciona cuando se pide el artículo desde cero | La skill salió de una corrección y nunca se había usado para empezar de cero. Una sesión sin contexto escribió con ella un artículo sobre otro material, y el informe mostró qué faltaba | Antes de empezar (preguntas provisorias, compilación), Del material al argumento, Las citas (puntos 6 y 7), Las partes (punto 2), Título, Método, Resultados, Proceso (orden, espacio, compilación), Errores que ya pasaron, Lista de control, `plantillas/articulo_icassp.tex`, `plantillas/paper.yml`, `control_tex.py --prosa` |
+| 2026-10-27 | El estilo del borrador de prueba «suena a tonto», cuando el de ERC-LM no | Contra el v7, el borrador definía lo que el lector sabe, decía verdades obvias, usaba palabras de la calle y etiquetas de fuerza, copiaba oraciones del v7 y presentaba como hallazgo un error de su propio montaje. Generaliza lo que Gabriel dijo sobre el v6, «la gente a la que le estamos hablando no es estúpida» | El registro, La línea de razonamiento (punto 7), Las citas (punto 4), Resumen (punto 6), Lectura incremental (registro), Errores que ya pasaron, Lista de control, `referencias/ejemplo_registro.md` |
