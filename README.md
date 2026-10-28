@@ -4,7 +4,7 @@ Copia canónica de las skills que Gabriel reutiliza entre proyectos. Es privado 
 
 | Skill | Para qué |
 | --- | --- |
-| `redactar-articulo` | Escribir desde cero o corregir un artículo científico con las indicaciones de Gabriel, de cualquier tema y lugar de publicación. Nació con el artículo de ERC-LM (ICASSP 2027) y se generalizó el 27 de octubre de 2026, después de que el v7 resolviera los 19 comentarios de Gabriel sobre el v6. Ese día se probó escribiendo desde cero otro artículo, y la rama `prueba-desde-cero-vad` guarda esa prueba (borrador, informe y preguntas). |
+| `redactar-articulo` | Plan iterativo para escribir desde cero o corregir un artículo científico con Gabriel, de cualquier tema y lugar de publicación. Desde el 28 de octubre de 2026 es un plan de lectura y reflexión, no una lista de reglas. Nació con el artículo de ERC-LM (ICASSP 2027) y se generalizó el 27 de octubre de 2026, después de que el v7 resolviera los 19 comentarios de Gabriel sobre el v6. Ese día se probó escribiendo desde cero otro artículo, y la rama `prueba-desde-cero-vad` guarda esa prueba (borrador, informe y preguntas). |
 
 ## Usarla en un artículo nuevo
 
