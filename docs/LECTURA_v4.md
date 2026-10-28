@@ -85,3 +85,26 @@ PDF `pdf_v4_b/paper/paper_v4.pdf`, corrida [40773366131](https://github.com/gbib
 Nada se le explica al lector de ICASSP que ya sepa, salvo la cláusula de que BA da 50 % a responder siempre «speech», que queda porque justifica cambiar de métrica.
 
 **Reflexión.** Los dos choques de nombres («best threshold», «segment» y «recording») salen de palabras comunes que el artículo convirtió en términos. Un término reservado no se puede usar en su sentido corriente en otro lugar. Los sinónimos de RQ3 salen de querer distinguir la voz de la TV del resto del audio de la TV, y se resuelven con el par «TV speech» y «TV audio without speech».
+
+## Pasada 3. Cada oración en serio
+
+PDF `pdf_v4_c/paper/paper_v4.pdf`, corrida [40773992410](https://github.com/gbibbo/claude-skills/actions/runs/40773992410). Cada oración leída sola y al pie de la letra, como un experto que no le perdona nada al texto. Van solo las que fallan.
+
+| Lugar | Oración (comienzo) | Qué le pasa al experto | Por qué | Qué se hace |
+| --- | --- | --- | --- | --- |
+| Resumen, 1 | «…and speech from a television (TV), which some applications must ignore» | «which» puede ser la televisión | Pronombre ambiguo | «and some applications must respond only to the former» |
+| Resumen, 2 | «the best F1 of eight off-the-shelf speech detectors» | ¿El mejor de los ocho o el mejor de cada uno? | Cuantificador ambiguo | «the highest F1 among eight…» |
+| Resumen, 6 | «one because the benchmark rescaled its scores» | Tiene que releer para ver que «one» es uno de los dos etiquetadores | Elipsis | «for one of them because…» |
+| Resumen, 8 y Conclusión 2 | «clips whose label does not depend on what counts as speech» | Leído al pie de la letra, la voz siempre cuenta como voz | Casi tautología, la misma que la skill registra para el v2 | «on which sources of speech count as positive» |
+| Intro 1, 2 | «…comes from a television (TV), which some applications must ignore» | El mismo «which» ambiguo | Pronombre ambiguo | «and some applications must ignore that part while others need not» |
+| Intro 1, 3 | «A public benchmark ran eight such detectors, two VADs, … and scored them twice, once with TV counted as speech and once without» | Una oración con el benchmark, la composición, el corpus con su glosa y las dos convenciones. «TV counted as speech» dice que la fuente TV cuenta como voz, cuando lo que cambia es si cuenta como positiva | Demasiadas ideas y una tautología | Dos oraciones. «It scored them under two conventions, counting TV as positive in one and as negative in the other» |
+| Intro 1, 6 | «…and 0.972 is also the highest F1 that each detector that outputs a score reaches» | «that … that» obliga a releer | Armado | «which is also the highest F1 of each detector that outputs a score» |
+| Intro 1, 7 | «Without TV, the best detector reaches 0.861» | «Without TV» puede leerse como fragmentos sin TV | Atajo | «With TV counted as negative» |
+| Intro 3, 1 | «CHiME-Home makes the three causes separable» | Promete más de lo que el artículo hace con Silero VAD, cuyo ordenamiento no se puede medir con precisión | Afirmación más fuerte que el resultado | «lets the three causes be measured apart» |
+| RQ2 | «how much BA does each detector lose at the default threshold» | Tres detectores no tienen umbral | Cuantificador | «each detector that outputs a score» |
+| Trabajo relacionado, RQ1, 1 | «How well the scores … separate speech … in a home has been measured only indirectly» | Falso tal como está, el benchmark lo midió en una casa por etiqueta | Falta el alcance | «Outside the benchmark, … is known only indirectly» |
+| Resultados RQ1, 1 | «Fig. 1 shows, for each group, the share of clips that each detector answers "speech"» | ¿En qué umbral? | Falta la condición | «at its best threshold» |
+| Resultados RQ1, 3 | «so little of their error comes from ranking» | Los etiquetadores todavía pierden de 10 a 17 % de la voz en vivo en su mejor umbral. Que eso no venga del ordenamiento es una inferencia más fuerte que el dato | Afirmación más fuerte que el dato | «so missing evidence of live speech explains little of their errors», la fuerza del v3 |
+| Resultados RQ2, 1 | «A misplaced threshold … lowers BA at the default threshold below BA at the best threshold» | Siempre es así, porque el mejor umbral maximiza la BA | Tautología. La huella es «muy por debajo, con el AUROC alto» | «shows as a BA at the default threshold well below that at the best threshold, with a high AUROC» |
+
+**Reflexión.** Ningún problema de esta pasada está en el orden. Son pronombres, cuantificadores y alcances, que la pasada 1 no podía ver porque leía la línea y no la letra. Dos de ellos (el «which» de la TV y el «what counts as speech») estaban en el resumen y en la introducción a la vez, porque se escribieron con la misma frase en la cabeza.
