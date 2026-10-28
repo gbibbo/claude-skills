@@ -108,3 +108,19 @@ Todas las del v4, que salen de `tools/salida/informe_partes.txt` y `tools/salida
 | Transformaciones del pipeline | score transformations | rescaling, rescaled |
 | Subconjuntos | the taggers, score-based detectors, decision-only detectors | detectors with scores |
 | Decisión de un detector | classifies as speech, misses | answers "speech", answers "no speech" |
+
+## Lo que cambió en el esquema durante las pasadas
+
+Ninguna pasada pidió reordenar párrafos. Cambiaron el glosario y el título.
+- **Pasada 2.** Las tres fuentes de error se definen en paralelo («The first concerns discrimination. If …»), porque la aposición «threshold calibration, a decision threshold that does not match…» le ponía al concepto el nombre de su falla.
+- **Pasada 4.** El glosario suma las cantidades con que el área lee cada cifra, que faltaban porque el glosario se armó desde los nombres del v4 y no desde las medidas.
+
+| Concepto | Término | Prohibidos en el cuerpo |
+| --- | --- | --- |
+| Proporción de positivos en los fragmentos con voz en vivo | hit rate | share of live-speech clips classified as speech |
+| Proporción de positivos en fragmentos negativos | false-alarm rate | share of background clips classified as speech |
+| Proporción de la clase positiva | prevalence | % of the clips are positive |
+| Errores que quedan en el umbral oráculo | residual errors, residual false alarms | remaining |
+
+- **Pasada 5.** El título pasa a «Error Sources of Off-the-Shelf Speech Detectors in Domestic Audio». Nombra la pregunta con el término del área y entra en una línea. La TV queda para la primera oración del resumen.
+- **Lectura de control.** «Source» quedó reservado para la fuente de la voz (en vivo o TV) y «source of error» para las partes. El recorte había dejado «the candidate sources» y «one research question per source», y la intro 3 decía «as separate sources» y «the three sources of error» en la misma oración.
