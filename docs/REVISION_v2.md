@@ -4,7 +4,7 @@ Hecha el 28 de octubre de 2026, leyendo entero el PDF compilado como lo leería 
 
 ## Veredicto
 
-La skill hizo bien lo que controla y no controla lo que más pesa. La estructura y el registro están al nivel de un artículo competente. El artículo, en cambio, no se sostiene como aporte, y la skill lo dejó escribir entero sin preguntar si había artículo. Un revisor lo rechazaría por la sustancia, no por la prosa.
+«La skill hizo bien lo que controla y no controla lo que más pesa. [...] El artículo, en cambio, no se sostiene como aporte.» [REFUTADO 2026-10-28 por Gabriel como criterio de esta prueba. La skill se ocupa de la prosa y el contenido está fijo. Lo que esta revisión no vio es que el comienzo, leído al pie de la letra, no resiste (`referencias/ejemplo_lectura_literal.md` de la skill).] La skill hizo bien lo que controla y no controla lo que más pesa. La estructura y el registro están al nivel de un artículo competente. El artículo, en cambio, no se sostiene como aporte, y la skill lo dejó escribir entero sin preguntar si había artículo. Un revisor lo rechazaría por la sustancia, no por la prosa.
 
 ## Lo que funciona
 
