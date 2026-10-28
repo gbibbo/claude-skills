@@ -179,4 +179,8 @@ PDF `pdf_v5_k/paper/paper_v5.pdf`, corrida [40788439517](https://github.com/gbib
 | Método, abordaje | «in which both thresholds are re-selected», después de nombrar tres umbrales | El recorte | «the oracle and cross-validated thresholds» |
 | Resultados RQ1, 3 y conclusión | «so they require another detector», «recovers the taggers' loss» (¿los cuatro?) | El recorte | «so their remedy is another detector», «recovers both taggers' loss» |
 
-La compensación dejó una línea en la página 5, que se recuperó en el abordaje («are ours, defined after…»).
+La compensación dejó una línea en la página 5, que se recuperó en el abordaje («are ours, defined after…»), corrida [40789281688](https://github.com/gbibbo/claude-skills/actions/runs/40789281688).
+
+## Lectura final, de quien entrega
+
+PDF `pdf_v5_m/paper/paper_v5.pdf`. Leído entero de corrido como un revisor exigente. Encontró una sola cosa. En 4.3, «…is 46 to 48% (Fig. 1), and these clips account for 99 to 100% of their false alarms, and their AUROC between TV-only and background clips … shows…» encadenaba tres cláusulas con «and», y se partió en dos oraciones. Con eso, la corrida [40789646426](https://github.com/gbibbo/claude-skills/actions/runs/40789646426) (`pdf_v5_n`) es el v5 que se entrega. El cuerpo termina en la página 4 y las referencias empiezan en la 5. Las cifras y las citas son las del v4 (comparación automática del `.tex`), y `control_tex.py --prosa` no marca punto y coma, dos puntos ni guiones largos. El veredicto está en `docs/REVISION_v5.md`.
