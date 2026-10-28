@@ -1,0 +1,66 @@
+# Lecturas del v4
+
+Hechas el 28 de octubre de 2026 sobre el PDF compilado por Actions en la rama `prueba-desde-cero-vad` de `gbibbo/claude-skills`, de a un párrafo y sin mirar lo que sigue, como un lector de ICASSP que no conoce el trabajo. Se leyeron las imágenes de página y el texto que `pdftotext` saca del PDF, nunca el `.tex`. Las tablas y figuras se leen donde LaTeX las imprime. Cada pasada tiene una pregunta, anota por párrafo qué sabe el lector y dónde se pierde, y escribe la causa antes de reescribir.
+
+La pasada 0 lee el PDF del v3 con la pregunta de Gabriel y es la que mandó a rehacer el esquema. Las pasadas 1 a 5 leen los PDF sucesivos del v4.
+
+## Pasada 0. El v3 leído de corrido, con «poco claro, poco lineal»
+
+PDF del v3 en `pdf_prueba_v3b/paper/paper_v3.pdf` del scratchpad.
+
+| Lugar | Qué sabe el lector ahora | Dónde se perdió | Por qué pasó |
+| --- | --- | --- | --- |
+| Resumen, 1 | Que los errores de un detector en una casa pueden venir de tres lugares | No sabe todavía que los detectores fallan ni cuánto. «a label that counts TV speech as non-speech» como fuente de error de un detector lo desconcierta, porque la etiqueta no es del detector | El concepto llega antes que la observación que lo pide. El resumen abre con una taxonomía |
+| Resumen, 3 a 6 | Cuatro hechos sueltos | Cada oración habla de un grupo distinto (cuatro etiquetadores, dos etiquetadores y Silero VAD, «two losses», los etiquetadores, ningún detector). «Two losses come from a rescaling» no dice cuáles y suena a que los resultados son un artefacto | El sujeto cambia sin aviso, y el reescalado del pipeline, que es una rama lateral, entra al resumen |
+| Resumen, al final | | No puede decir en una oración qué se encontró | Falta la línea, son cifras en fila |
+| Intro 1 | Detectores, TV, corpus, dos etiquetas, benchmark, F1 trivial, tres causas, remedios | Lee cinco oraciones sin saber adónde van. El problema llega en la sexta de nueve | El párrafo hace tres cosas (el marco, la observación y las causas con sus remedios) |
+| Intro 2 | Tres partes con nombre y sus huellas | Las tres causas del párrafo anterior vuelven con otro nombre (ranking, decision rule, definition) y tiene que emparejarlas. Las huellas hablan de «clips whose label does not depend on how TV is counted» y de «clips with TV but no live speech» antes de que el párrafo siguiente defina los grupos, así que vuelve atrás al leerlo | Un concepto con dos nombres y una referencia hacia adelante |
+| Intro 3 y RQ | Los grupos y las preguntas | Las preguntas repiten las huellas por tercera vez | La huella se dice en el párrafo de las partes, en el de los grupos y en las preguntas, y en resultados una cuarta vez |
+| Trabajo relacionado | Lo que se sabía, por pregunta | «Three lines of work bear on how well…, each only indirectly» no dice nada. «better than the VADs do» compara con algo que el párrafo no trató | Apertura vacía y comparación sin referente |
+| Método, abordaje | | Empieza por «For RQ2». RQ1 no tiene medida en el abordaje | El orden de las preguntas no se respeta |
+| Método, datos | | Los grupos se definen otra vez | Repetición |
+| Resultados RQ1 | Los etiquetadores ordenan bien | La respuesta a RQ1 tiene tres sujetos (etiquetadores, WebRTC y reconocedores, Silero VAD) y no dice a quién sigue el resto | Falta decir que la línea sigue a los que tienen umbral |
+| Resultados RQ2 y RQ3 | | Cada oración repite «under the live-speech label» y «at the best threshold». El último párrafo de RQ3 cambia de etiqueta sin decir por qué | La convención no se fijó una vez, y falta la bisagra del cambio de etiqueta |
+
+**Imagen al final del v3.** «Hay tres causas y cada una se mide distinto», sin una respuesta de conjunto. El lector entiende cada párrafo y no la historia.
+
+**Reflexión.** Las pasadas del v3 leyeron cada oración sola y cada una resistía. Lo que falla no está en las oraciones sino entre ellas.
+- El orden pone el marco antes de la observación.
+- Los nombres se duplican.
+- Las huellas se adelantan a los grupos y se repiten.
+- El sujeto cambia sin aviso.
+- La rama lateral del pipeline reaparece en cinco lugares.
+
+Como varias causas están en el orden de la introducción y en a quién sigue la línea, se volvió al esquema (`docs/ESQUEMA_v4.md`) y el v4 se escribió entero desde ahí.
+
+## Pasada 1. La línea, sobre el primer PDF del v4
+
+PDF `pdf_v4_a/paper/paper_v4.pdf`, corrida [40772514563](https://github.com/gbibbo/claude-skills/actions/runs/40772514563).
+
+| Lugar | Qué sabe el lector y qué espera | Dónde se perdió | Por qué pasó | Qué se hace |
+| --- | --- | --- | --- | --- |
+| Resumen, 1 | Que en un benchmark en una casa los detectores apenas superan a responder siempre «speech». Espera saber por qué | «whether or not TV speech counts as speech» lo frena. La voz de la TV es voz, y todavía no sabe por qué alguien no la contaría | El porqué (algunas aplicaciones la ignoran) llega en la oración siguiente. Además «counts as speech» dice una tautología, lo que cambia es si cuenta como positiva | Una primera oración con el contexto (en una casa parte de la voz es de la TV y algunas aplicaciones la ignoran), y la observación después, con «counts as positive» |
+| Resumen, 5 | Que los etiquetadores tienen AUROC alto | Tiene que deducir solo que eso descarta la primera causa | Falta el paso que une la cifra con la causa | «The scores of the four AudioSet taggers carry the evidence, ranking…» |
+| Resumen, 6 | Que el umbral por defecto cuesta 18 y 19 puntos | ¿Contra qué? | Falta el referente de la pérdida | «below their best threshold» |
+| Intro 1 | La observación y sus cifras | «It reported … AUROC» queda colgado, porque nada dice qué mostró el AUROC. «each detector with scores» supone que sabe cuáles tienen puntaje | Una cifra presentada sin uso, y una referencia hacia adelante | El párrafo 2 dice que un AUROC con la TV como negativa sigue mezclando la primera y la tercera causa. «each detector that outputs a score» |
+| Intro 2 | Tres causas y sus remedios. Espera cómo separarlas | Nada | | |
+| Intro 3 | Los grupos y las etiquetas | La primera oración promete que el corpus separa las tres causas y el párrafo muestra solo cómo aísla la primera | Falta el paso para la tercera | Agregar que las dos etiquetas difieren solo en los fragmentos solo TV, así que ahí está todo error que dependa de cómo se cuenta la TV |
+| RQ1 a RQ3 | Las tres preguntas con su huella | Nada | | |
+| Trabajo relacionado, RQ1 | Que los etiquetadores podrían ordenar mejor | El «therefore» de la última oración no se sigue de Koenecke ni del mAP | Conector que no es una inferencia | Sale el «therefore» |
+| Trabajo relacionado, RQ2 | | «A threshold that suits one set of recordings need not suit another» no le dice nada a un lector de ICASSP | Verdad obvia como apertura | Abrir con el mecanismo que estudió Saerens (las probabilidades a priori mueven el mejor umbral) |
+| Método, abordaje | | «Each question has its own measure» es una apertura vacía | Oración que no afirma nada | Sale, el párrafo abre con la primera necesidad |
+| Método, datos | | «split into the 58 recording segments» remite hacia atrás con un artículo definido raro | Redacción | «split into 58 continuous recording segments» |
+| Resultados RQ1 | La línea se sigue. El final dice a quién sigue RQ2 | Nada | | |
+| Resultados RQ2, 2 | | Salta de las pérdidas a sus causas sin aviso | Falta la bisagra | «The three losses have different causes.» |
+| Resultados RQ3, 3 | | No sabe por qué ahora se mira la otra etiqueta | Falta la bisagra del cambio de etiqueta | Abrir con la objeción que contesta, que una aplicación que pueda contar la TV como voz use la otra etiqueta |
+| Conclusión 1 | | «put all eight detectors near the answer "speech"» es impreciso. Los que dan decisiones quedan por debajo | Oración inexacta | «No detector's F1 exceeded by more than 0.055…» |
+
+**Imagen al final de cada sección.**
+- **Resumen.** Los detectores apenas superan a la respuesta trivial, los etiquetadores tienen la evidencia y lo que les cuesta es el umbral y la TV. Sale, pero con dos pasos que el lector pone solo.
+- **Introducción.** El F1 bajo tiene tres causas posibles y los grupos del corpus permiten medir cada una.
+- **Trabajo relacionado.** Nadie midió esto, los etiquetadores podrían ordenar mejor, el F1 favorece responder siempre «speech» y separar la TV pide un modelo aparte.
+- **Método.** Qué se mide para cada pregunta, sobre qué fragmentos y con qué detectores.
+- **Resultados.** Los etiquetadores ordenan bien, pierden por el umbral y recuperan con el transferido, y lo que queda es TV.
+- **Conclusión.** Las respuestas y dos controles.
+
+**Reflexión.** La línea del v4 se sigue sin volver atrás en el cuerpo. Los problemas son bisagras que faltan (RQ2, RQ3, intro 3) y dos aperturas vacías, y se arreglan en el lugar. Ninguno pide volver al esquema. El resumen tiene el defecto del v3 en menor grado, porque la observación necesita un contexto que llega después.
