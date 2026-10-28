@@ -14,7 +14,7 @@ Creada el 27 de octubre de 2026 desde `plantillas/FICHA.md` de la skill `redacta
 
 ## El artículo
 
-- **Borrador vigente.** `paper/paper_v2.tex` (28 de octubre de 2026), con `paper/refs.bib` y `paper/figs/grupos.pdf`. Rehecho entero con «El registro» por el comentario de Gabriel sobre el v1 (`docs/COMENTARIOS_GB_v1.md`), con los mismos resultados. `paper/paper_v1.tex` queda intacto.
+- **Borrador vigente.** `paper/paper_v3.tex` (28 de octubre de 2026), con `paper/refs.bib` y `paper/figs/grupos.pdf`. Solo prosa, con «Cada oración se toma en serio» por los comentarios de Gabriel sobre el v2 (`docs/COMENTARIOS_GB_v2.md`), con el mismo contenido. La lectura literal está en `docs/LECTURA_v3.md`. `paper/paper_v1.tex` y `paper/paper_v2.tex` quedan intactos.
 - **Objeto de estudio.** Ocho detectores de voz listos para usar (dos detectores de actividad de voz, dos reconocedores de habla y cuatro etiquetadores de AudioSet), evaluados sin reentrenar sobre 1946 fragmentos de 4 s de CHiME-Home, grabados en el living de una casa de familia.
 - **Pregunta general.** Cuando un detector listo para usar falla en una casa, si es porque no oye la voz, porque su regla de decisión está mal puesta o porque la etiqueta define la voz de un modo que el detector no puede seguir.
 - **Partes, del mecanismo de una decisión por fragmento.** El detector convierte el audio en un puntaje de voz por cuadro o por fragmento. El máximo sobre los cuadros, comparado con un umbral, da la decisión. La decisión se compara con una etiqueta que fija qué cuenta como voz.
