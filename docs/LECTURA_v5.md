@@ -102,3 +102,65 @@ PDF `pdf_v5_b/paper/paper_v5.pdf`, corrida [40784302553](https://github.com/gbib
 | Conclusión 2, 3 | «Before attributing false alarms to the detector» | Las falsas alarmas siempre son del detector | Falta a qué se atribuyen | «to poor discrimination» |
 
 **Reflexión.** Dos de estas fallas son nuevas del v5 y tienen la misma causa. Al traducir al término del área se cambió el predicado sin revisar sus argumentos («discriminates from live speech», «favour the all-positive baseline»). Un término preciso exige que lo que lo rodea también lo sea. Las demás ya estaban en el v4 (la conclusión, «attributing false alarms to the detector», «counts TV speech as false alarms») y el v4 no las vio porque leía oraciones que sonaban bien. La de la conclusión es la más seria, porque la respuesta de conjunto atribuía al umbral por defecto una cifra que se midió en otro umbral.
+
+## Pasada 4. El lenguaje del área
+
+PDF `pdf_v5_c/paper/paper_v5.pdf`, corrida [40784753137](https://github.com/gbibbo/claude-skills/actions/runs/40784753137). Antes de leer se releyeron los fragmentos del v7 de ERC-LM en `referencias/ejemplo_erclm_v6_v7.md` (el resumen, las partes, el párrafo del criterio y los resultados). Para cada oración del resumen y de la introducción, y para cada afirmación de resultados y conclusión, qué concepto técnico expresa y si lo dice con el término y el predicado de ese texto.
+
+Lo que dejó la relectura del v7. El v7 no evita las palabras comunes («separate», «ranks», «misplaced criterion»). Lo que hace es nombrar cada concepto con su nombre y leer cada número con la cantidad que usa el área. Con esa vara el v5 estaba bien en los nombres de las partes y en los predicados principales, y fallaba en las cantidades.
+
+| Lugar | Cómo lo decía el v5 | Concepto | Cómo queda |
+| --- | --- | --- | --- |
+| Resumen, 1 | «speech may come from the people present or from a television» | Voz en vivo contra voz reproducida | «may be produced by the people present or reproduced by a television». La pasada 6 la acortó a «part of the speech may be reproduced by a television» |
+| Resumen, 6 | «a threshold selected on the other recording sessions» | Validación cruzada | «a threshold cross-validated across recording sessions» |
+| Resumen 7, resultados RQ3 y conclusión | «remaining false alarms», «the errors that remain» | Errores residuales | «residual false alarms», «residual errors» |
+| Intro 1 | «94.5% of the clips are positive» | Prevalencia, que el trabajo relacionado de RQ2 usa después («At high prevalence») | «the positive class has a prevalence of 94.5%» |
+| Intro 2, segunda fuente | «does not match the scale of the scores» | Ajuste del umbral a la distribución de los puntajes | «is not matched to the score distribution in this domain» |
+| Intro 3 | «Its clips form three groups», «measures discrimination independently of how TV is labelled» | Partición e invariancia. El resumen y la conclusión dicen «invariant to the target definition» | «This annotation partitions the clips into three groups», y la invariancia nombrada respecto de la definición del objetivo |
+| Resultados RQ1, 1 | «they classify as speech 83 to 90% of the live-speech clips and at most 3% of the background clips» | Tasa de aciertos y tasa de falsas alarmas | «they reach hit rates of 83 to 90% on live-speech clips with false-alarm rates of at most 3% on background clips» |
+| Resultados RQ1, 2 | «classifies 42% of the background clips as speech», «classifies 19% …» | Tasa de falsas alarmas, que la oración siguiente ya usaba por cuadro | «has a false-alarm rate of 42% on background clips» |
+| Resultados RQ2, 1 | «they classify only 36 and 39% of the live-speech clips as speech» | Tasa de aciertos | «their hit rate falls to 36 and 39%» |
+| Resultados RQ3, 1 | «TV-only clips would score above background clips», «they classify 46 to 48% of the TV-only clips as speech» | Puntajes más altos, tasa de falsas alarmas | «would receive higher scores than», «their false-alarm rate on TV-only clips is 46 to 48%» |
+| Resultados RQ3, 2 | «A threshold that classifies most live-speech clips as speech therefore also classifies many TV-only clips as speech» | El compromiso entre aciertos y falsas alarmas, centro de la teoría de detección | «Any threshold that yields a high hit rate on live-speech clips therefore also yields a high false-alarm rate on TV-only clips» |
+
+Lo que quedó sin cambiar a propósito. «Separate» donde un umbral separa dos grupos, porque es lo que hace un umbral. «Classifies every clip as speech» para Silero VAD en 0,5, porque es la decisión literal. «Two checks» en la conclusión, porque son controles y la palabra es exacta.
+
+**Imagen del artículo para un lector de ICASSP.** Se lee como un análisis de detección. Discriminación medida con AUROC, calibración del umbral con umbral oráculo y por validación cruzada, tasas de aciertos y de falsas alarmas por grupo, y una definición del objetivo que decide qué errores cuentan.
+
+**Reflexión.** La pasada encontró lo que el glosario no había previsto. El glosario del esquema tenía los conceptos (las partes, los umbrales, la línea de base) pero no las cantidades con que el área lee cada cifra. Al escribir desde él, cada cifra quedó descrita por lo que hace el detector («classifies 42% of the background clips as speech»), que es exacto y no es el lenguaje del área. La causa es que el glosario se armó desde los nombres del v4 y no desde las medidas de la tabla y la figura, y la tasa de aciertos y la de falsas alarmas eran justo las cantidades de la figura.
+
+## Pasada 5. El revisor apurado
+
+PDF `pdf_v5_d/paper/paper_v5.pdf`, corrida [40785229782](https://github.com/gbibbo/claude-skills/actions/runs/40785229782). Se leyeron solo el título, el resumen, la introducción, la tabla, la figura y la conclusión.
+
+| Lugar | Qué se lleva el revisor | Dónde se pierde | Por qué | Qué se hace |
+| --- | --- | --- | --- | --- |
+| Título | «Disentangling the Error Sources of Off-the-Shelf Speech Detectors in Domestic Audio with Television Speech». El tema, el objeto y que se separan fuentes de error | Ocupa dos líneas, y la segunda mitad repite el resumen | Se le agregó todo lo que el artículo tiene | Pasada 6. «Error Sources of Off-the-Shelf Speech Detectors in Domestic Audio» nombra la pregunta, el objeto y el dominio en una línea. La TV entra en la primera oración del resumen |
+| Resumen | Problema, por qué ninguna cifra lo resuelve, cómo se aísla cada fuente, tres resultados con su causa y un control | Tiene 216 palabras. Un revisor apurado lee las tres primeras oraciones y salta | Cada pasada sumó exactitud | Pasada 6 |
+| Introducción | Tres fuentes, cada una con su concepto, su remedio y por qué ni el F1 ni el AUROC las separan, y tres preguntas | Nada | | |
+| Tabla 1 y Figura 1 | Los títulos dicen la conclusión, las columnas tienen nombres del área («CV», «oracle») y el eje dice «Positive rate at the oracle threshold» | Nada | | |
+| Conclusión | Respuesta de conjunto, una por pregunta, dos controles y límites | Nada | | |
+
+**¿Suena a un colega?** Sí. Los términos son los de un artículo de detección y ninguno es jerga propia. Lo que puede notar un revisor es que el resumen es largo y que el título no menciona la TV.
+
+## Pasada 6. El largo
+
+PDF `pdf_v5_d` y los siguientes. El primer PDF del v5 pasaba unas 28 líneas a la página 5. El v5 tenía 149 palabras más que el v4 (30 en el resumen y 119 en el cuerpo) y el título ocupaba una línea más. El contenido no se toca, así que se recortó en este orden.
+
+| Qué se recortó | Por qué no mueve el argumento |
+| --- | --- |
+| El título, a una línea | Ver pasada 5 |
+| El resumen, de 216 a 201 palabras. «We reanalyse … and use … to isolate» pasa a una cláusula, el AUROC va entre paréntesis y la primera oración dice solo que parte de la voz puede venir de la TV | Cláusulas secundarias |
+| Intro 1, cómo se usa cada familia como detector («a recogniser through the regions it transcribes…») | Lo dice 3.3 con más detalle |
+| Formas largas en la intro, RQ2, el trabajo relacionado y el método («one that labels TV as positive and one that labels it as negative», «of the same home», «the cost of this default in a domestic environment», «in which the oracle and cross-validated thresholds are selected again») | Redundancia. Hay una sola casa y son dos umbrales los que se eligen |
+| Trabajo relacionado de RQ2, la apertura de manual y la descripción de Saerens et al. en una oración | La revisión del v4 ya marcaba esa apertura como sabida |
+| Método, «Five detectors, …, output continuous scores» y «The other three, …» | Los nombres ya dicen cuántos son |
+| Resultados RQ1, cómo leer la tabla y la figura en una oración, y el cierre de RQ1 en una | Repetía a qué detectores sigue RQ2 |
+| Leyendas. La de la tabla deja de redefinir los umbrales, que define RQ2. La figura pasa de 0,86 a 0,82 del ancho de columna | La tabla se imprime después de RQ2 y de 3.1 |
+| Unas veinte oraciones de párrafos cuya última línea tenía de una a cuatro palabras, una o dos palabras cada una | La prueba de borrar cada palabra |
+
+Lo que no se recortó. Las definiciones de las partes en la intro 2, las preguntas, las causas de cada resultado, las conjeturas con su prueba, las bisagras y los límites.
+
+Las corridas del recorte fueron [40785899644](https://github.com/gbibbo/claude-skills/actions/runs/40785899644) (12 líneas en la página 5), [40786434410](https://github.com/gbibbo/claude-skills/actions/runs/40786434410) (5), [40786888216](https://github.com/gbibbo/claude-skills/actions/runs/40786888216) (4), [40787231718](https://github.com/gbibbo/claude-skills/actions/runs/40787231718) (2), [40787616568](https://github.com/gbibbo/claude-skills/actions/runs/40787616568) (1) y [40787967687](https://github.com/gbibbo/claude-skills/actions/runs/40787967687) (1).
+
+**Reflexión.** El lenguaje del área no alarga el texto por sí mismo. «Exceeds the F1 of the all-positive baseline» es más corto que «beats by more than 0.055 the F1 of answering "speech" to every clip». Lo que alargó el v5 fue la precisión agregada en las pasadas 3 y 4 («or at its single operating point», «hit rates … with false-alarm rates …») sobre un v4 que ya llenaba la página 4. El recorte salió casi todo de redundancias que el v4 también tenía.
