@@ -36,3 +36,17 @@ El v4 se sigue como una línea. Abre con una observación (ningún detector supe
   3. Dos recortes de detalle que hice para entrar en cuatro páginas. Salió «as well as on clean and noisy speech» de la descripción de Dinkel et al., y salieron los ejemplos de clases de AudioSet («Speech», «Child speech, kid speaking», «Singing»). No son cifras ni citas, pero si los considerás contenido, vuelven.
   4. Siguen abiertas las preguntas de `docs/PREGUNTAS.md`, sobre todo la 1 (la cita del benchmark y el encaje con el artículo ya publicado).
 - **La lección de tu comentario** está en `docs/COMENTARIOS_GB_v3.md`. La lectura de una oración por vez no reemplaza a la lectura de corrido, porque lo que hace poco lineal a un texto está entre las oraciones. No la asenté en `referencias/indicaciones_gabriel.md` de la skill porque la skill es lo que se está probando. Si querés, la agrego.
+
+## Lectura de quien entrega
+
+Hecha el 28 de octubre por la sesión que coordinó la prueba, leyendo de corrido las cuatro páginas del PDF de la corrida 40777656197, como un lector que sigue el argumento y sin la lista de la skill en la mano.
+
+**Veredicto.** Es la primera versión de la prueba que pude leer de punta a punta sin volver atrás. El resumen y la introducción van de una observación (ningún detector le gana por más de 0,055 de F1 a responder siempre «speech») a por qué esa cifra no alcanza (tres causas con remedios distintos), a cómo se separan (los tres grupos de clips) y a las preguntas. Cada subsección de resultados termina diciendo qué deja abierto para la siguiente, y la conclusión vuelve a la cifra del comienzo y dice de dónde salen los errores. Coincido con la revisión de arriba en que es denso y no elegante.
+
+**Lo que vi y la revisión de arriba no dice.**
+1. La introducción todavía abre con la taxonomía («Pretrained voice activity detectors (VADs), speech recognisers and audio taggers can all serve as speech detectors…»), y la observación que plantea el problema llega en la quinta oración. El resumen abre mejor que la introducción.
+2. El primer párrafo de la introducción tiene ocho oraciones y cinco cifras. Se sigue, pero pide atención.
+3. En 4.1, el párrafo sobre por qué fallan la WebRTC VAD y Whisper (frames independientes, transcripciones que faltan, alucinaciones) es una rama lateral con dos conjeturas. La respuesta a RQ1 no la necesita.
+4. El párrafo de RQ2 del trabajo relacionado junta tres cosas, las probabilidades a priori, el umbral de 0,5 y el F1 maximizado. La tercera es la que conecta con la introducción y queda al final.
+
+**Lo que dice de la skill.** Del v3 al v4 no cambió el contenido ni la sesión, que es el mismo modelo. Cambió el plan. La sesión leyó primero el v3 entero de corrido, escribió la historia sin mirarlo, rehízo el esquema y escribió desde ahí, y después hizo cinco pasadas con su reflexión escrita. Ese cambio produjo lo que las reglas no habían producido, un texto que se sigue como una línea. Es un solo caso y lo juzga el mismo modelo, así que vale lo que diga Gabriel.
