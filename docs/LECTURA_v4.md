@@ -64,3 +64,24 @@ PDF `pdf_v4_a/paper/paper_v4.pdf`, corrida [40772514563](https://github.com/gbib
 - **Conclusión.** Las respuestas y dos controles.
 
 **Reflexión.** La línea del v4 se sigue sin volver atrás en el cuerpo. Los problemas son bisagras que faltan (RQ2, RQ3, intro 3) y dos aperturas vacías, y se arreglan en el lugar. Ninguno pide volver al esquema. El resumen tiene el defecto del v3 en menor grado, porque la observación necesita un contexto que llega después.
+
+## Pasada 2. Lo que el lector tiene
+
+PDF `pdf_v4_b/paper/paper_v4.pdf`, corrida [40773366131](https://github.com/gbibbo/claude-skills/actions/runs/40773366131). La pregunta es si algo se usa antes de que el lector lo tenga, si se le explica algo que ya sabe y si un concepto tiene dos nombres o un nombre dos conceptos.
+
+| Lugar | Qué encuentra el lector | Por qué pasó | Qué se hace |
+| --- | --- | --- | --- |
+| Resumen, 1 | «a detector» sin decir de qué | Se cortó «speech» al reordenar | «a speech detector receives live speech from the people present and speech from a television (TV)», que además presenta «live speech» antes de usarlo |
+| Resumen, 5 | «live-speech clips», término del cuerpo | El resumen usa un término que solo define el cuerpo | «clips with live speech» |
+| Resumen, 6 | «other sessions of the home» | «session» sin glosa | «other recording sessions» |
+| Intro 1 | «CHiME-Home, 4-s recordings» | «recording» nombra después las sesiones y los segmentos continuos. Un nombre para dos cosas | «a corpus of 4-s clips» |
+| Intro 1 y trabajo relacionado | En el trabajo relacionado aparecen PANNs, AST y Silero VAD sin que el lector sepa que son tres de los ocho | Los ocho detectores se presentan recién en el método | La intro dice cuántos hay de cada familia, y el trabajo relacionado presenta a los cuatro etiquetadores y a Silero VAD como tales |
+| Trabajo relacionado, RQ2, 1 | «The best threshold of a classifier moves with the class priors» | «best threshold» ya nombra el umbral que maximiza BA en los mismos fragmentos. Un nombre para dos cosas | «A classifier's posteriors, and with them the threshold it needs, change with the class priors» |
+| Método, detectores | «every frame inside a transcribed segment» | «segment» nombra los segmentos continuos de grabación | «inside a stretch that Whisper transcribes», como en la intro |
+| Resultados RQ1, 2 y 3 | «a clip rule», «another clip rule» | El método llama a lo mismo «pooled by their maximum» | «pooling» en los dos lugares |
+| Resultados RQ3, 2 | «Telling live from reproduced speech» | Sinónimo nuevo de «TV speech» | «live speech from TV speech» |
+| Resultados RQ3, 3 | «TV voices», «TV audio without voices», «voices from any source» | Tercer nombre para la voz de la TV | «TV speech», «TV audio without speech», «speech from any source» |
+
+Nada se le explica al lector de ICASSP que ya sepa, salvo la cláusula de que BA da 50 % a responder siempre «speech», que queda porque justifica cambiar de métrica.
+
+**Reflexión.** Los dos choques de nombres («best threshold», «segment» y «recording») salen de palabras comunes que el artículo convirtió en términos. Un término reservado no se puede usar en su sentido corriente en otro lugar. Los sinónimos de RQ3 salen de querer distinguir la voz de la TV del resto del audio de la TV, y se resuelven con el par «TV speech» y «TV audio without speech».
