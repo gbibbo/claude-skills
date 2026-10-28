@@ -29,3 +29,25 @@ Menor. «So their errors must come mainly from the decision rule or the definiti
 - Ninguna de las ocho preguntas mira si una oración es gramatical y se lee de corrido.
 - El rigor alargó el resumen 21 palabras, y la skill no dice cómo volver al tope sin perder exactitud.
 - La regla de no presentar lo sabido como hallazgo se cumplió en la introducción y no en los controles de la conclusión.
+
+## Después de la corrección
+
+Volví a leer el v3 corregido entero, oración por oración en el resumen y la introducción y con la misma vara en el resto. Los ocho defectos están resueltos.
+
+- El título es «Why Off-the-Shelf Speech Detectors Err in a Home with a Television».
+- El resumen tiene 170 palabras.
+- La introducción dice por qué importa la televisión antes de presentar el corpus.
+- Los mecanismos de los detectores pasaron al método, y el trabajo relacionado de RQ1 dice qué se sabía, indirectamente, sobre la pregunta.
+- La conclusión deja dos controles.
+- No hay citas nuevas, son las mismas 17 verificadas del v1.
+
+Queda lo siguiente, todo menor.
+
+1. La primera oración del resumen dice que los errores «can come from its scores», que solo se entiende al leer la introducción («scores that do not separate speech from other sounds»).
+2. «The three causes enter at different points between a clip and the error count» sigue siendo una imagen.
+3. La conclusión repite la construcción que se arregló en el resumen, «no detector ranks live-speech clips above TV-only clips with an AUROC above 0.71».
+4. «Report the rest separately», al final del resumen, no dice qué es «the rest».
+5. El primer párrafo de la introducción tiene nueve oraciones y tres cifras de F1, y es más denso que el del v7 de ERC-LM.
+6. El `\todo` de la cita del benchmark sigue, porque depende de PREGUNTAS 1.
+
+Leído así, ninguna oración me provoca «what is this?». Pero soy el mismo modelo que lo escribió, y el juicio que vale es el de Gabriel.
