@@ -72,6 +72,14 @@ Leído de corrido, la primera vez.
 
 Corregido, se lee como una versión corta del artículo, sin volver atrás.
 
+## Lo que cambió en el esquema durante las pasadas
+
+Las pasadas 1 a 3 no pidieron volver al esquema. Lo que encontraron estaba en bisagras, nombres y oraciones, y se arregló en el lugar. La pasada 5 (el largo) cambió dos filas.
+- **RQ1 a RQ3.** Las preguntas ya no llevan su huella en una segunda oración. RQ1 queda como pregunta con sus dos ramas, y las huellas de RQ2 y RQ3 se dicen una sola vez, al abrir 4.2 y 4.3.
+- **Método, abordaje.** Dice en una oración por pregunta qué se compara, en el orden RQ1, RQ2, RQ3, sin repetir para qué sirve cada medida, que ya dijo la introducción.
+
+La pasada 4 (el revisor apurado) agregó una oración a la fila «Conclusión 1», la respuesta de conjunto. Para los etiquetadores, el F1 bajo viene de la voz de la TV y, en dos de ellos, del umbral.
+
 ## Cifras del cuerpo
 
 Todas del v3, de `tools/salida/informe_partes.txt` y `tools/salida/informe_analisis.txt`, verificadas otra vez al escribir este esquema. La única cifra que el v3 no escribía como tal es la diferencia de 0,055 entre 0,861 y 0,806, dos valores que ya estaban en el v3. Es aritmética sobre ellos y no un dato nuevo.

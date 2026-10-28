@@ -129,7 +129,7 @@ Mismo PDF. Con la aproximación a dos columnas, el cuerpo termina unas 13 línea
 
 | Qué se recorta | Por qué no mueve el argumento |
 | --- | --- |
-| Resumen, de 233 a cerca de 180 palabras. La primera oración pasa a ser el contexto en una cláusula, la de la observación pierde «whether TV speech counts as positive or not» (la cifra vale para las dos etiquetas) y la oración del método se acorta | Cláusulas secundarias. Queda un hallazgo por oración |
+| Resumen, de 233 a 186 palabras. La oración de contexto sale y su contenido (que algunas aplicaciones ignoran la voz de la TV) pasa a una cláusula de la oración de la pregunta. La observación pierde «whether TV speech counts as positive or not», porque la cifra vale para las dos etiquetas. Con eso desaparece también el problema de la pasada 1, porque la observación ya no menciona la TV antes de que se diga por qué importa | Cláusulas secundarias. Queda un hallazgo por oración |
 | La última oración de RQ3 («If they do fall there…») | La huella de RQ3 se dice al abrir 4.3 |
 | RQ1 pasa a una pregunta con sus dos ramas | La oración de la huella repetía la pregunta |
 | El abordaje deja de repetir para qué sirve el AUROC entre grupos y dice en una oración qué mide cada pregunta | Lo dijo la introducción |
@@ -137,3 +137,31 @@ Mismo PDF. Con la aproximación a dos columnas, el cuerpo termina unas 13 línea
 | Intro 1, las dos oraciones de cifras del F1 se aprietan | Redundancia |
 
 Se agrega la oración de respuesta de conjunto en la conclusión (pasada 4), reemplazando a la que no decía nada.
+
+### Lo que hizo falta además, compilando
+
+El primer recorte (corrida [40775572032](https://github.com/gbibbo/claude-skills/actions/runs/40775572032)) dejó 6 líneas en la página 5, y el segundo ([40776020743](https://github.com/gbibbo/claude-skills/actions/runs/40776020743)) dejó 4. Se recortó además lo que repetía o ilustraba sin informar, y la figura pasó a 0,86 del ancho de columna, que se sigue leyendo en la imagen de página.
+- «The threshold does not explain all the errors of the taggers, however» se volvió un «however» dentro de la oración siguiente.
+- La oración del umbral por defecto en RQ2 de la introducción salió, porque la dice 4.2 al abrir.
+- La primera oración del trabajo relacionado de RQ2 quedó en el mecanismo, en 13 palabras.
+- Los dos ejemplos de clases de AudioSet salieron. Queda «the ten AudioSet classes of speech and singing».
+- De Dinkel et al. quedó que lo probaron en grabaciones reales y salió «as well as on clean and noisy speech». Es una descripción de un trabajo citado y no una cifra, pero se le avisa a Gabriel en la revisión.
+
+Con la corrida [40777027442](https://github.com/gbibbo/claude-skills/actions/runs/40777027442) el cuerpo terminó en la página 4 y las referencias empezaron en la 5.
+
+## Lectura de control, de corrido
+
+PDF `pdf_v4_h/paper/paper_v4.pdf`. Una lectura entera sin pregunta fija, para ver si los recortes rompieron algo. Encontró cinco cosas, todas causadas por el recorte.
+
+| Lugar | Qué le pasa al lector | Qué se hace |
+| --- | --- | --- |
+| Resumen, 1 | «On a public benchmark in a family home» suena a un benchmark que está en una casa | Vuelve «recorded» |
+| Resumen, 6 | «one of them through the benchmark's rescaling» no dice qué se reescaló | «because the benchmark rescaled its scores» |
+| Resumen, 8 | «which speech counts» es críptico | «which speech counts as positive» |
+| Intro 2, última | «an AUROC with TV counted as negative, which leaves the threshold out» obliga a buscar a qué va «which» | Dos oraciones otra vez, más cortas |
+| Método, abordaje | «RQ1 compares…», una pregunta no compara | «For RQ1 we compare…» |
+| Resultados RQ3, última | «scores …, which the live-speech label counts as false alarms» atribuye a los puntajes lo que es de los fragmentos | Dos oraciones otra vez |
+
+Para pagar esas palabras salió de la respuesta a RQ1 «The ranking of Silero VAD cannot be measured precisely in this pipeline», que repetía lo dicho dos oraciones antes en 4.1.
+
+Segunda lectura de control sobre `pdf_v4_i/paper/paper_v4.pdf`, corrida [40777656197](https://github.com/gbibbo/claude-skills/actions/runs/40777656197). Leído entero de corrido, no hubo lugar donde volver atrás ni oración que no se entendiera o no se creyera. Quedan las debilidades que dice `docs/REVISION_v4.md`. El cuerpo termina en la página 4. Todos los números y todas las citas del v3 están en el v4 (comparación automática del `.tex`). Los únicos números nuevos son 0,055, la diferencia entre 0,861 y 0,806, y el «18» del resumen, que redondea el 18,0 del cuerpo.
