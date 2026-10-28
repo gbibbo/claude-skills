@@ -108,3 +108,32 @@ PDF `pdf_v4_c/paper/paper_v4.pdf`, corrida [40773992410](https://github.com/gbib
 | Resultados RQ2, 1 | «A misplaced threshold … lowers BA at the default threshold below BA at the best threshold» | Siempre es así, porque el mejor umbral maximiza la BA | Tautología. La huella es «muy por debajo, con el AUROC alto» | «shows as a BA at the default threshold well below that at the best threshold, with a high AUROC» |
 
 **Reflexión.** Ningún problema de esta pasada está en el orden. Son pronombres, cuantificadores y alcances, que la pasada 1 no podía ver porque leía la línea y no la letra. Dos de ellos (el «which» de la TV y el «what counts as speech») estaban en el resumen y en la introducción a la vez, porque se escribieron con la misma frase en la cabeza.
+
+## Pasada 4. El revisor apurado
+
+PDF `pdf_v4_d/paper/paper_v4.pdf`, corrida [40774679059](https://github.com/gbibbo/claude-skills/actions/runs/40774679059). Se leyeron solo el título, el resumen, la introducción, la tabla, la figura y la conclusión.
+
+| Lugar | Qué se lleva el revisor | Dónde se pierde | Por qué | Qué se hace |
+| --- | --- | --- | --- | --- |
+| Título | El tema y la pregunta | Nada | | Queda el del v3. Nombra la pregunta, y un título con la respuesta valdría solo para los etiquetadores |
+| Resumen | La observación, la pregunta, el método, tres hallazgos y un control | Son 233 palabras y ocho oraciones largas. Un revisor apurado lee las dos primeras y salta | Las pasadas 1 a 3 agregaron precisión oración por oración y nadie miró el total | Pasada 5 |
+| Introducción | Problema, por qué importa, cómo se separan las causas y tres preguntas | Nada que lo haga volver atrás | | |
+| Tabla 1 y Figura 1 | Los títulos dicen la conclusión y las leyendas definen cada columna y cada grupo | Nada | | |
+| Conclusión | Una respuesta por pregunta y dos controles | La primera oración («the errors … come from different places») no dice cuál es la respuesta de conjunto. El revisor tiene que armarla con tres oraciones de cifras | Falta la oración que el resumen y la historia sí tienen | Una oración que diga que, para los etiquetadores, el F1 bajo viene del umbral y de la voz de la TV y no de falta de evidencia |
+
+**¿Suena a un colega?** Sí en la introducción y en los resultados. Las cifras van con su referente y la fuerza de cada afirmación está en el verbo. El resumen suena a informe por el largo, no por el registro.
+
+## Pasada 5. El largo
+
+Mismo PDF. Con la aproximación a dos columnas, el cuerpo termina unas 13 líneas dentro de la página 5. El del v3 terminaba en la página 4 con unas 25 líneas libres, y el v4 tiene unas 280 palabras más. Las agregaron las bisagras y precisiones de las pasadas 1 a 3. El contenido no se toca, así que solo se recorta prosa que repite.
+
+| Qué se recorta | Por qué no mueve el argumento |
+| --- | --- |
+| Resumen, de 233 a cerca de 180 palabras. La primera oración pasa a ser el contexto en una cláusula, la de la observación pierde «whether TV speech counts as positive or not» (la cifra vale para las dos etiquetas) y la oración del método se acorta | Cláusulas secundarias. Queda un hallazgo por oración |
+| La última oración de RQ3 («If they do fall there…») | La huella de RQ3 se dice al abrir 4.3 |
+| RQ1 pasa a una pregunta con sus dos ramas | La oración de la huella repetía la pregunta |
+| El abordaje deja de repetir para qué sirve el AUROC entre grupos y dice en una oración qué mide cada pregunta | Lo dijo la introducción |
+| La primera oración del trabajo relacionado de RQ3 | Repetía que algunas aplicaciones ignoran parte de la voz |
+| Intro 1, las dos oraciones de cifras del F1 se aprietan | Redundancia |
+
+Se agrega la oración de respuesta de conjunto en la conclusión (pasada 4), reemplazando a la que no decía nada.
