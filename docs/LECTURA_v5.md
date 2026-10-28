@@ -80,3 +80,25 @@ Mismo PDF. La pregunta es si algo se usa antes de que el lector lo tenga, si se 
 Nada se le explica al lector de ICASSP que ya sepa, salvo dos cláusulas que quedan porque justifican una decisión. Que la línea de base da 50 % de BA justifica cambiar de métrica, y que el AUROC no depende del umbral es la premisa de que igual confunde dos fuentes.
 
 **Reflexión.** Los dos problemas de la introducción tienen la misma causa. Una aposición («X, a Y that…») parece definir y en realidad pone dos nombres a lo mismo. Con las tres fuentes escritas en paralelo, cada una con su concepto y su condicional, el nombre queda para el concepto y la condicional para la falla.
+
+## Pasada 3. Cada oración en serio
+
+PDF `pdf_v5_b/paper/paper_v5.pdf`, corrida [40784302553](https://github.com/gbibbo/claude-skills/actions/runs/40784302553). Cada oración leída sola y al pie de la letra, como un experto que no le perdona nada al texto. Van solo las que fallan.
+
+| Lugar | Oración (comienzo) | Qué le pasa al experto | Por qué | Qué se hace |
+| --- | --- | --- | --- | --- |
+| Resumen, 1 | «In domestic environments, off-the-shelf speech detectors receive speech from the people present and speech reproduced by a television» | Afirma que en toda casa hay voz de TV | Cuantificador universal sin salvedad | «In domestic audio, speech may come from the people present or from a television (TV)» |
+| Resumen, 2 | «no such detector exceeds…» | ¿Ningún detector del mundo? Los ocho del benchmark recién aparecen en la oración 4 | Cuantificador sin alcance | «none of eight off-the-shelf speech detectors exceeds…», y la oración 4 deja de contarlos |
+| Resumen, 7 | «clips with TV but no live speech, which no detector discriminates from live speech» | Discrimina fragmentos de una categoría de sonido | Los dos términos de la comparación no son del mismo tipo | «from clips with live speech» |
+| Intro 1, 2 | «part of the speech they capture is reproduced by a television» | Otra vez universal | El mismo cuantificador del resumen, escrito con la misma frase en la cabeza | «may be reproduced» |
+| Intro 1, 4 | «the F1 score at its optimal threshold» | «its» puede ser el F1 o el detector | Pronombre ambiguo | «at the threshold that maximises it» |
+| Intro 1, 5 | «exceed by more than 0.055 the F1 of the all-positive baseline, which classifies every clip as speech» | El complemento largo va antes del objeto y obliga a releer. La glosa define un término que el lector conoce | Armado y explicación de lo sabido | «exceed the F1 of the all-positive baseline by more than 0.055.» |
+| Trabajo relacionado, RQ1 | «Taggers trained on the acoustic diversity of AudioSet» | Se entrena con datos, no con una diversidad | Metonimia | «trained on the acoustically diverse recordings of AudioSet» |
+| Trabajo relacionado, RQ2 | «F1-optimal thresholding can therefore favour the all-positive baseline» | Un umbral no «favorece» a una línea de base | Verbo sin sujeto posible | «can therefore reduce a detector to the all-positive baseline» |
+| Método, detectores | «the trapezoidal area under the resulting ROC operating points» | El área está bajo una curva, no bajo puntos | Atajo | «under the ROC curve through the resulting operating points» |
+| Resultados RQ1, 1 | «Fig. 1 shows the positive rate in each group at the oracle threshold of each detector» | Tres detectores no tienen umbral | Cuantificador | «…of each detector, or at its single operating point». Y «discriminate the two groups» pasa a «discriminate between the two groups» |
+| Resultados RQ3, 3 | «The live-speech label then counts TV speech as false alarms» | La voz de la TV no es una falsa alarma, la respuesta del detector a ella sí | El sujeto de la evaluación quedó en el estímulo | «scores the responses to TV speech as false alarms, and … scores the TV-only clips without speech as misses» |
+| Conclusión 1, 2 | «the errors behind this figure stem from … a miscalibrated threshold» | El F1 del benchmark está en el umbral que lo maximiza, así que el umbral por defecto no está detrás de esa cifra | Una inferencia que el dato no sostiene, heredada del v4 | «The scores of the four taggers nevertheless contain discriminative information about live speech, and their errors stem from responses to TV speech and, for two of them, from a miscalibrated default threshold.» |
+| Conclusión 2, 3 | «Before attributing false alarms to the detector» | Las falsas alarmas siempre son del detector | Falta a qué se atribuyen | «to poor discrimination» |
+
+**Reflexión.** Dos de estas fallas son nuevas del v5 y tienen la misma causa. Al traducir al término del área se cambió el predicado sin revisar sus argumentos («discriminates from live speech», «favour the all-positive baseline»). Un término preciso exige que lo que lo rodea también lo sea. Las demás ya estaban en el v4 (la conclusión, «attributing false alarms to the detector», «counts TV speech as false alarms») y el v4 no las vio porque leía oraciones que sonaban bien. La de la conclusión es la más seria, porque la respuesta de conjunto atribuía al umbral por defecto una cifra que se midió en otro umbral.
