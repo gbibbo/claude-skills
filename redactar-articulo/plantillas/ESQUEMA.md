@@ -2,6 +2,14 @@
 
 Escrito el <fecha> antes de redactar, a partir de <qué comentarios o qué resultados>. El v<N−1> queda intacto. <Qué se mantiene y qué cambia respecto de la versión anterior.>
 
+## La historia en cinco oraciones
+
+1. El problema.
+2. Por qué le importa a un colega del área.
+3. Qué se hizo.
+4. Qué se encontró.
+5. Qué cambia para quien lo lea.
+
 ## Partes
 
 | Parte | Mecanismo del que sale | Huella de un error en las medidas | Pregunta | Prueba | Hipótesis o expectativa (preregistrada o exploratoria) | Subsección de resultados |

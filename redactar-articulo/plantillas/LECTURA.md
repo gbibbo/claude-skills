@@ -1,14 +1,14 @@
-# Lectura incremental de control del v<N>
+# Lectura del v<N>, pasada «<pregunta>»
 
-Hecha el <fecha> sobre el PDF compilado (no sobre el `.tex`), de a un párrafo, como un lector que no conoce el trabajo. Las tablas y figuras se leen donde LaTeX las imprime.
+Hecha el <fecha> sobre el PDF compilado, de a un párrafo y sin mirar lo que sigue, como un lector del área que no conoce el trabajo. Las tablas y figuras se leen donde LaTeX las imprime.
 
-## Marcas encontradas y corregidas
+## Párrafo por párrafo
 
-| Dónde | Marca (vuelta atrás, salto o desorden) | Corrección |
-| --- | --- | --- |
-| | | |
+| Lugar | Qué sabe el lector ahora | Qué espera que venga | Dónde se perdió (volvió atrás, no entendió, no se creyó) | Por qué pasó | Qué se hace (en el lugar o desde el esquema) |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | |
 
-## Imagen del lector al final de cada sección
+## Imagen del problema al final de cada sección
 
 - **Resumen.**
 - **Introducción.**
@@ -17,10 +17,6 @@ Hecha el <fecha> sobre el PDF compilado (no sobre el `.tex`), de a un párrafo, 
 - **Resultados.**
 - **Conclusión.**
 
-## Conteo
+## Lo que cambió en el esquema
 
-Palabras del resumen y salida de `scripts/control_tex.py` con los términos prohibidos del glosario.
-
-## Páginas
-
-Salida de `scripts/paginas_pdf.py`. Dónde terminan el cuerpo, los agradecimientos y las referencias.
+<Si una causa estaba en el orden, qué se movió y por qué.>
