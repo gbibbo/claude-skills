@@ -43,3 +43,17 @@ La skill ya tiene la lección de tu comentario (`referencias/indicaciones_gabrie
 2. **Un término nuevo pide revisar sus argumentos.** Al pasar de «separate» a «discriminate» quedó «discriminates [clips] from live speech», que mezcla tipos.
 3. **Renombrar las partes puede chocar con una palabra que el artículo ya usa.** «Sources of error» chocó con «separate sources» (la fuente de la voz) en la misma oración.
 4. **El lenguaje del área no alarga el texto.** Lo alargó la precisión agregada en las pasadas, y el recorte salió de redundancias que ya estaban en el v4.
+
+## Lectura de quien entrega
+
+Hecha el 28 de octubre por la sesión que coordinó la prueba, leyendo de corrido las cuatro páginas del PDF de la corrida 40789646426, con la pregunta de Gabriel en mente (si el lenguaje es suficientemente científico) y siguiendo el argumento.
+
+**Veredicto.** Se lee como un artículo de detección escrito por alguien del área, y la línea del v4 se mantuvo. Las partes son conceptos de la literatura (discrimination, threshold calibration, target definition). Las cifras se dicen con las cantidades de detección (hit rate, false-alarm rate, prevalence, oracle threshold, all-positive baseline), y las oraciones que el v4 decía con verbos de todos los días ahora tienen su predicado («conflates», «is threshold-independent», «invariant to the target definition»). El título es corto y nombra la pregunta. Coincido con la revisión de arriba en que sigue denso y el resumen es largo.
+
+**Lo que vi y la revisión de arriba no dice.**
+1. La introducción todavía abre con las familias de detectores, y el problema llega en la quinta oración, igual que en el v4. El resumen abre mejor.
+2. El segundo párrafo de la introducción enumera «The first concerns… The second concerns… The third concerns…», que suena a lista más que a razonamiento.
+3. Sigue la rama lateral de 4.1 sobre los modos de falla de los detectores que solo dan decisiones.
+4. El párrafo de RQ2 del trabajo relacionado sigue juntando las probabilidades a priori, el umbral de 0,5 y el F1 maximizado.
+
+**Lo que dice de la skill.** El v5 conservó el orden de párrafos del v4 y cambió el glosario, el título y cada oración. La pasada nueva del lenguaje del área y el glosario tomado de la literatura cambiaron el registro sin romper la línea. Es un caso y lo juzga el mismo modelo.
