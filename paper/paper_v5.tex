@@ -142,7 +142,7 @@ In answer to RQ2, the default threshold is miscalibrated for three of the five s
 
 \subsection{Target definition (RQ3)}
 
-If the residual errors at the oracle threshold arose from responses to TV speech, the false alarms would concentrate on TV-only clips, and TV-only clips would receive higher scores than background clips. Both hold for the taggers. At their oracle threshold their false-alarm rate on TV-only clips is 46 to 48\% (Fig.~\ref{fig:groups}), and these clips account for 99 to 100\% of their false alarms, and their AUROC between TV-only and background clips, 0.71 to 0.85, shows that TV audio raises their speech scores.
+If the residual errors at the oracle threshold arose from responses to TV speech, the false alarms would concentrate on TV-only clips, and TV-only clips would receive higher scores than background clips. Both hold for the taggers. At their oracle threshold their false-alarm rate on TV-only clips is 46 to 48\% (Fig.~\ref{fig:groups}), and these clips account for 99 to 100\% of their false alarms. Their AUROC between TV-only and background clips, 0.71 to 0.85, shows that TV audio raises their speech scores.
 
 Could a different threshold separate live speech from TV? The AUROC between live-speech and TV-only clips is 0.64 to 0.71 for the taggers, highest for PaSST at 0.706 [0.578, 0.813], and 0.58 to 0.61 for the other detectors (Table~\ref{tab:results}). Any threshold that yields a high hit rate on live-speech clips therefore also yields a high false-alarm rate on TV-only clips. Discriminating live from TV speech requires information about the speech source, which a media-sound detector such as that of Papayiannis et al.~\cite{papayiannis2018media} could provide and these speech scores encode only weakly.
 

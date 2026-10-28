@@ -164,3 +164,19 @@ Lo que no se recortó. Las definiciones de las partes en la intro 2, las pregunt
 Las corridas del recorte fueron [40785899644](https://github.com/gbibbo/claude-skills/actions/runs/40785899644) (12 líneas en la página 5), [40786434410](https://github.com/gbibbo/claude-skills/actions/runs/40786434410) (5), [40786888216](https://github.com/gbibbo/claude-skills/actions/runs/40786888216) (4), [40787231718](https://github.com/gbibbo/claude-skills/actions/runs/40787231718) (2), [40787616568](https://github.com/gbibbo/claude-skills/actions/runs/40787616568) (1) y [40787967687](https://github.com/gbibbo/claude-skills/actions/runs/40787967687) (1).
 
 **Reflexión.** El lenguaje del área no alarga el texto por sí mismo. «Exceeds the F1 of the all-positive baseline» es más corto que «beats by more than 0.055 the F1 of answering "speech" to every clip». Lo que alargó el v5 fue la precisión agregada en las pasadas 3 y 4 («or at its single operating point», «hit rates … with false-alarm rates …») sobre un v4 que ya llenaba la página 4. El recorte salió casi todo de redundancias que el v4 también tenía.
+
+## Lectura de control, de corrido
+
+PDF `pdf_v5_k/paper/paper_v5.pdf`, corrida [40788439517](https://github.com/gbibbo/claude-skills/actions/runs/40788439517), el primero que entra en cuatro páginas. Una lectura entera sin pregunta fija, para ver si los recortes rompieron algo. Encontró siete cosas, cinco causadas por el recorte.
+
+| Lugar | Qué le pasa al lector | Causa | Qué se hace |
+| --- | --- | --- | --- |
+| Intro 2, 1 | «the candidate sources call for different remedies». ¿Fuentes de voz o de error? | El recorte sacó «of error», y en este artículo «source» es también la fuente de la voz | Vuelve «sources of error», y se compensa con «in this domain», que repetía «in-domain» |
+| Intro 3, 1 | «annotates live speech and TV as separate sources, the three sources of error can be isolated». Una palabra con dos sentidos en la misma oración | Venía del v4 («separate sources», «three causes») y chocó con el nombre nuevo de las partes | «annotates live speech and TV separately». «Source» queda para la fuente de la voz |
+| Intro 3, última | «one research question per source» | El mismo recorte | «per source of error» |
+| Resumen, 6 | «a score transformation in the pipeline». ¿Qué pipeline? | El recorte sacó «benchmark» | Vuelve, y se compensa con «nearly all of it» |
+| Trabajo relacionado, RQ1 | «longer non-vocal durations, which on non-speech audio would become false alarms». «which» queda junto a «durations» | Venía del v4 | La cláusula de los hablantes va antes y «which» queda junto a «transcriptions» |
+| Método, abordaje | «in which both thresholds are re-selected», después de nombrar tres umbrales | El recorte | «the oracle and cross-validated thresholds» |
+| Resultados RQ1, 3 y conclusión | «so they require another detector», «recovers the taggers' loss» (¿los cuatro?) | El recorte | «so their remedy is another detector», «recovers both taggers' loss» |
+
+La compensación dejó una línea en la página 5, que se recuperó en el abordaje («are ours, defined after…»).
