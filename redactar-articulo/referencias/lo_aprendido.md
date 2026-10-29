@@ -131,7 +131,7 @@ Indicaciones de Gabriel del 27 de octubre. Por qué. Gabriel no entendía «Task
 
 ## Título
 
-El título nombra la pregunta o las partes, para que el lector sepa qué se mide antes de leer el resumen. El de ERC-LM fue «Criterion, readout or representation? Auditing speech detection in an audio-language model as acoustic evidence weakens», que nombra las tres partes, el objeto y la condición. Se escribe al final, junto con el resumen, y se revisa con el glosario.
+El título es corto y directo, de unas diez palabras, porque Gabriel lo pidió así el 29 de octubre y la mediana de 49 títulos de ICASSP es 11. Dice el objeto y lo que se encontró o se pregunta. «El título nombra la pregunta o las partes, para que el lector sepa qué se mide antes de leer el resumen.» [Matizado el 29 de octubre. Nombrar las tres partes alargó el título de la prueba a 18 palabras. Las partes pueden quedar para el resumen.] El de ERC-LM fue «Criterion, readout or representation? Auditing speech detection in an audio-language model as acoustic evidence weakens», que nombra las tres partes, el objeto y la condición. Se escribe al final, junto con el resumen, y se revisa con el glosario.
 
 ## Introducción
 
