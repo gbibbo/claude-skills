@@ -19,6 +19,7 @@ Esto se lee antes de escribir el resumen y la introducción, para saber cómo es
 ## Qué sigue en el resumen
 
 - Lo que hace el artículo («we», «this paper») entra en la primera oración en 11 resúmenes, en la segunda en 10, en la tercera en 13, en la cuarta en 8 y más tarde en 7. En 34 de 49 entra a más tardar en la tercera.
+- La segunda oración sigue contextualizando, casi siempre con la limitación o la necesidad dicha en general. Ninguno de los 49 nombra en la segunda oración el resultado de un estudio concreto. Gabriel pidió lo mismo el 29 de octubre, cuando el v7 de la prueba usó la segunda oración para el benchmark.
 - La mediana es una cifra por resumen, y en el 90 % hay tres o menos. La mediana de oraciones con alguna cifra es 0,12. Los resultados se dicen sobre todo con palabras del área («significantly outperforms», «shows a clear improvement», «achieves state-of-the-art performance»), y la cifra que queda es la principal.
 - La oración típica tiene unas 21 palabras y una idea.
 
@@ -28,7 +29,7 @@ Esto se lee antes de escribir el resumen y la introducción, para saber cómo es
   - «Audio Tagging (AT) is the task of assigning one or multiple semantic labels to an audio clip.»
   - «Speaker diarization is the process of partitioning an input audio into segments that indicate "who spoke when".»
   - «Voice Activity Detection (VAD), also known as speech activity detection or speech detection, is a binary classification task of inferring which segments of…»
-- El primer párrafo dice por qué la tarea importa y con qué trabajos se hace hoy, con citas. Después viene la limitación o lo que no se sabe, después lo que hace este artículo.
+- El primer párrafo dice por qué la tarea importa y con qué trabajos se hace hoy, con citas. La introducción se toma su tiempo, y lo que hace el artículo entra en la oración 14 en la mediana (en la 7 en el cuarto más rápido). La del v7 de la prueba arrancaba con una afirmación técnica sobre los detectores, y Gabriel pidió empezar más suave. Después viene la limitación o lo que no se sabe, después lo que hace este artículo.
 - Las cifras de los resultados no van al comienzo. Contado con una búsqueda de palabras, y por eso aproximado, en 29 de 49 los últimos párrafos adelantan los resultados en palabras, en 12 hay una lista de contribuciones y en 8 preguntas de investigación.
 - La introducción cita aunque haya una sección de trabajo relacionado. El v7 de ERC-LM cita cinco trabajos en la suya, y Gabriel lo aprobó.
 
