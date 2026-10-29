@@ -114,7 +114,7 @@ Indicación de Gabriel del 26 de octubre, después de que un borrador planteara 
 
 Indicación de Gabriel del 26 de octubre. La primera frase es una introducción liviana al problema, y lo que hicimos va en la segunda o la tercera. Los tres artículos de ICASSP abren igual, nunca con «We…».
 
-1. **Contexto o necesidad,** liviano y específico. Una frase que no podría encabezar otro artículo (filtro de Lipton). Puede ser la promesa del objeto o la necesidad que hay que cumplir.
+1. **Contexto o necesidad,** liviano y específico. «Una frase que no podría encabezar otro artículo (filtro de Lipton).» [REFUTADO 2026-10-29 por Gabriel, que rechazó la apertura con un resultado y una cifra que ese filtro produjo en el v6 de la prueba, y por 49 resúmenes de ICASSP, donde casi todas las primeras oraciones podrían abrir otro artículo del mismo tema y ninguna abre con un resultado. Lo específico es nombrar la tarea con su término y afirmar algo preciso sobre ella (`genero_icassp.md`).] Puede ser la promesa del objeto o la necesidad que hay que cumplir.
 2. **Hueco,** con «However» o una pregunta abierta con sus dos ramas («Whether X, or only Y, is unclear»).
 3. **Qué se hizo,** con el objeto glosado y las condiciones.
 4. **Resultados,** en palabras comunes, recorriendo las partes en orden, cada uno con su causa en la misma frase si la frase siguiente depende de ella.
@@ -135,7 +135,7 @@ El título nombra la pregunta o las partes, para que el lector sepa qué se mide
 
 ## Introducción
 
-Indicación de Gabriel del 26 de octubre. La introducción no contiene el trabajo relacionado, porque para eso está la sección que la sigue, y termina con las preguntas de investigación. Lo que se encontró va en el resumen, los resultados y la conclusión, no en la introducción.
+Indicación de Gabriel del 26 de octubre. La introducción no contiene el trabajo relacionado, porque para eso está la sección que la sigue, y termina con las preguntas de investigación. No contener el trabajo relacionado no quiere decir no citar. El v7 de ERC-LM cita en su introducción los trabajos que sitúan el área y el que plantea el problema. Las seis versiones de la prueba no citaban a nadie ahí, y los jueces las tomaron por eso como textos de alguien sin experiencia (29 de octubre, `jurado.md`). Lo que se encontró va en el resumen, los resultados y la conclusión, no en la introducción.
 
 El plan que funcionó en el v7 de ERC-LM, con el texto en el ejemplo trabajado.
 
