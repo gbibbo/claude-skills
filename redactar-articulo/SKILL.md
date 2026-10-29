@@ -45,6 +45,7 @@ Un humano lee de a un párrafo y solo sabe lo que ya leyó. Un modelo ve el text
    - ¿Hay algo que el lector necesita y todavía no tiene?
 
    Se corrige hasta que se lea como una línea. Corregir el esquema cuesta mucho menos que corregir el texto.
+5. **El vocabulario del área.** La historia se escribe en palabras comunes para probar la idea, pero el artículo no hereda ese registro. Para cada concepto se busca el término que usa la literatura del área, el de los trabajos que se citan y el de los artículos del lugar, y se lo anota en el glosario del esquema. Las partes se nombran también así. Un término establecido del área no es jerga. Jerga es la etiqueta que inventa una comunidad chica o un solo trabajo, como «Task LoRAs». El v7 de ERC-LM tomó «criterion» de la teoría de detección de señales. En el v4 de la prueba, en cambio, las partes se llamaron «threshold» y «TV speech» para que se entendieran sin definirse, y Gabriel juzgó que el lenguaje no era suficientemente científico.
 
 ## 2. El primer borrador
 
@@ -80,6 +81,7 @@ Las preguntas van en este orden, y una pasada puede pedir que se repita otra ant
 - **La línea.** ¿Cada párrafo sale del anterior y lleva al siguiente? ¿Hay un momento en que el lector no sabe por qué está leyendo eso, o en que algo se afirma antes de mostrarse?
 - **Lo que el lector tiene.** ¿Se usa algo antes de que el lector lo tenga, sea un término, una sigla, una convención o una cita? ¿Se le explica algo que un lector del área ya sabe? ¿Un concepto tiene dos nombres, o un nombre nombra dos cosas?
 - **Cada oración en serio.** Leída sola y al pie de la letra, ¿es verdad, le dice al experto algo que no sabía y se lee de corrido? Está desarrollada en `lo_aprendido.md`, «Cada oración se toma en serio».
+- **El lenguaje del área.** Antes de esta pasada se lee un texto de referencia escrito en el lenguaje del área, por ejemplo los fragmentos del v7 en `referencias/ejemplo_erclm_v6_v7.md` o un párrafo de un artículo muy citado del lugar. Recién después se vuelve al propio PDF. Para cada oración del resumen y de la introducción, y para cada afirmación de los resultados y la conclusión, la pregunta es qué concepto técnico expresa y si lo dice con el término y el predicado que usaría ese texto. Un verbo de todos los días («say», «mix», «leave out», «beat», «carry», «fix», «measure apart») suele estar ocupando el lugar de uno preciso («is uninformative about», «conflates», «is threshold-independent», «exceeds», «isolate»). `referencias/ejemplo_lenguaje_cientifico.md` muestra oraciones del v4 de la prueba junto a cómo las escribiría el área.
 - **El revisor apurado.** Se leen solo el título, el resumen, la introducción, las figuras y la conclusión. ¿Ese lector entiende el problema, por qué importa, qué se encontró y qué se lleva? ¿Suena a un colega que sabe de qué habla?
 - **El largo.** ¿Qué no mueve el argumento? Se recorta eso y nunca lo que el lector necesita para seguir (`lo_aprendido.md`, «Ajustar al límite de páginas»).
 
@@ -103,7 +105,7 @@ Quien entrega lee el PDF entero, de corrido, como lo leería un revisor exigente
 - `referencias/ejemplo_erclm_v6_v7.md` muestra los textos de esas vueltas, antes y después, con el comentario de Gabriel que llevó a cada cambio.
 - `referencias/lo_aprendido.md` junta lo que dejaron las reflexiones, ordenado por tema.
 - `referencias/indicaciones_gabriel.md` es el registro fechado de las indicaciones de Gabriel.
-- `referencias/ejemplo_registro.md` y `referencias/ejemplo_lectura_literal.md` muestran lo que falló en la prueba desde cero del 27 y 28 de octubre, en la que borradores escritos con reglas sonaban ingenuos o no resistían una lectura seria.
+- `referencias/ejemplo_registro.md` y `referencias/ejemplo_lectura_literal.md` muestran lo que falló en la prueba desde cero del 27 y 28 de octubre, en la que borradores escritos con reglas sonaban ingenuos o no resistían una lectura seria. `referencias/ejemplo_lenguaje_cientifico.md` muestra el v4 de esa prueba, que ya se leía como una línea pero no tenía un lenguaje suficientemente científico.
 - `referencias/lecturas_icassp.md` tiene la lectura de a un párrafo de tres artículos de ICASSP muy citados.
 - `plantillas/` tiene la ficha, el esquema, los comentarios, la lectura, la revisión, un esqueleto LaTeX en formato ICASSP y un workflow que compila sin LaTeX local.
 - `scripts/` tiene `anotaciones_pdf.py`, `paginas_pdf.py` y `control_tex.py`, que se corren con `python -I` y necesitan `pypdf`.
