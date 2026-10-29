@@ -88,6 +88,14 @@ Cada pasada tiene una pregunta y siempre el mismo ciclo.
 
 Las preguntas van en este orden, y una pasada puede pedir que se repita otra anterior.
 
+- **Las aperturas y el título.** Son lo primero que ve el lector y lo que Gabriel lee para juzgar el nivel del artículo, así que tienen su propia pasada, antes que el resto. Se escriben después de que la historia está clara, al lado de cinco aperturas reales de `docs/GENERO.md`.
+  1. La primera oración del resumen sitúa a quien no conoce el trabajo. Nombra la tarea con su término, dice dónde importa y se entiende entera en una lectura. No abre con una pregunta indirecta ni con una subcuestión que da por sabido el problema.
+  2. La segunda sigue contextualizando, con la dificultad o lo que falta dicho en general. Las cifras y los resultados de otros estudios, aunque sean la ocasión del artículo, van más abajo o en la introducción.
+  3. La introducción empieza suave. El primer párrafo dice qué es la tarea, en qué sistemas importa y qué tiene de difícil el escenario, con citas generales, antes de lo técnico y de lo propio del artículo.
+  4. El título es corto y directo. Dice el objeto y lo que se encontró o se pregunta en unas diez palabras, cuando la mediana de ICASSP es 11. Los encabezados de sección también son cortos y dicen de qué trata cada sección.
+  5. Se prueban en frío antes del jurado. Un subagente que no conoce el trabajo lee solo el título y las dos primeras oraciones del resumen. Dice de qué trata el artículo y por qué importa, y qué palabra o qué relación no entendió. Si no puede decirlo, la apertura no sirve.
+
+  Por qué. El v7 de la prueba pasó el jurado con un tono que Gabriel encontró mucho mejor, pero su resumen abría con una subcuestión que no se entendía entera, usaba la segunda oración para el resultado de otro estudio y la introducción empezaba de lleno. Su título tenía 18 palabras.
 - **La línea.** ¿Cada párrafo sale del anterior y lleva al siguiente? ¿Hay un momento en que el lector no sabe por qué está leyendo eso, o en que algo se afirma antes de mostrarse?
 - **Lo que el lector tiene.** ¿Se usa algo antes de que el lector lo tenga, sea un término, una sigla, una convención o una cita? ¿Se le explica algo que un lector del área ya sabe? ¿Un concepto tiene dos nombres, o un nombre nombra dos cosas?
 - **Cada oración en serio.** Leída sola y al pie de la letra, ¿es verdad, le dice al experto algo que no sabía y se lee de corrido? Está desarrollada en `lo_aprendido.md`, «Cada oración se toma en serio».
@@ -103,9 +111,9 @@ Se termina cuando una lectura completa, de corrido, no encuentra dónde volver a
 
 Cuando una lectura completa ya no encuentra nada, el resumen y la introducción van al jurado (`referencias/jurado.md`).
 1. `scripts/jurado.py extraer` los pasa a texto plano y `jurado.py rasgos` los compara con el corpus del género. Si las cifras o la primera oración quedan fuera de lo que hacen los publicados, se piensa por qué antes de seguir.
-2. `jurado.py armar` pone el resumen entre cuatro resúmenes publicados de la mitad del jurado, y lo mismo con la introducción, en cuatro grupos de cada uno con una semilla nueva por vuelta.
+2. `jurado.py armar` pone el resumen entre cuatro resúmenes publicados de la mitad del jurado, y lo mismo con la introducción y con la apertura (título, dos primeras oraciones del resumen y primer párrafo de la introducción), en cuatro grupos de cada uno con una semilla nueva por vuelta.
 3. Cada grupo lo juzga un subagente distinto, de tipo Explore para que no cargue las reglas del proyecto y con el modelo opus, el único que en la validación separó solo lo que Gabriel aprobó de lo que rechazó. Lee solo su archivo y devuelve el JSON.
-4. `jurado.py puntuar` aplica la regla, fijada antes de ver un veredicto. Pasa si ni el resumen ni la introducción quedan en el cuarto peor de los publicados ni los señalan para reescribir más seguido que a ellos.
+4. `jurado.py puntuar` aplica la regla, fijada antes de ver un veredicto. Pasa si ni el resumen ni la introducción quedan en el cuarto peor de los publicados ni los señalan para reescribir más seguido que a ellos. La apertura se juzga aparte, porque el texto entero puede tapar una apertura débil, y tiene que quedar al menos en la mitad mejor de los publicados.
 
 Si no pasa, `informe.md` trae por qué cada juez lo puso último o lo señaló. Cada motivo es un síntoma, y su causa se piensa como en las pasadas antes de tocar el texto. Si la causa está en el orden, se vuelve al esquema. Después de tres vueltas sin pasar, se le lleva a Gabriel el informe. El jurado es un piso, no la meta. El v7 de ERC-LM quedó muy por encima del publicado típico. Cuando Gabriel rechaza un texto que el jurado aprobó, o al revés, el caso se suma a la validación y se revisa el jurado antes de volver a usarlo.
 

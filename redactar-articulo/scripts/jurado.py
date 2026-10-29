@@ -11,11 +11,12 @@ Subcomandos
       Aplica la regla y escribe ronda/informe.md. Cada línea de veredictos.jsonl es
       {"tarea": ..., "modelo": ..., "veredicto": {...}} con el JSON que devolvió el juez.
 
-Las tareas son cuatro.
+Las tareas son cinco.
   resumen       cinco resúmenes, uno candidato y cuatro publicados, para ordenar y señalar
   introduccion  lo mismo con las introducciones
   primera       ocho primeras oraciones de resumen, una candidata y siete publicadas
   lector        un lector en frío lee resumen e introducción y anota dónde tropieza
+  apertura      cinco aperturas (título, dos primeras oraciones del resumen y primer párrafo de la introducción)
 Cada tarea la responden varios modelos, uno por juez. Las rondas nulas, solo con textos publicados, dan la
 distribución de referencia.
 
@@ -159,11 +160,11 @@ def recortar(pars, tope=TOPE_INTRO):
     return out
 
 
-def item_normalizado(id_, resumen, intro_pars):
+def item_normalizado(id_, resumen, intro_pars, titulo=""):
     resumen = limpiar(resumen)
     intro = recortar(unir_listas([limpiar(p) for p in intro_pars if limpiar(p)]))
-    return {"id": id_, "resumen": resumen, "primera": oraciones(resumen)[0], "introduccion": intro,
-            "palabras": len(resumen.split()) + sum(len(p.split()) for p in intro)}
+    return {"id": id_, "titulo": limpiar(titulo), "resumen": resumen, "primera": oraciones(resumen)[0],
+            "introduccion": intro, "palabras": len(resumen.split()) + sum(len(p.split()) for p in intro)}
 
 
 def extraer(args):
@@ -175,7 +176,9 @@ def extraer(args):
     citas = {}
     resumen = " ".join(parrafos_de(tex_a_texto(a.group(1), citas)))
     intro = parrafos_de(tex_a_texto(m.group(1), citas))
-    item = item_normalizado(args.id, resumen, intro)
+    ti = re.search(r"\\title\{(.*?)\}\s*\n", t, re.S)
+    titulo = " ".join(parrafos_de(tex_a_texto(ti.group(1), {}))) if ti else ""
+    item = item_normalizado(args.id, resumen, intro, titulo)
     Path(args.salida).parent.mkdir(parents=True, exist_ok=True)
     Path(args.salida).write_text(json.dumps(item, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{args.id}: resumen de {len(resumen.split())} palabras, introducción de {len(item['introduccion'])} párrafos")
@@ -216,6 +219,21 @@ Return only a JSON object with these keys: "orden" (the eight numbers as a list,
 
 {textos}"""
 
+CONSIGNA_APERTURA = """You are an experienced reviewer for IEEE ICASSP, the main conference on acoustics, speech and signal processing, and you have reviewed many papers in audio and speech processing.
+
+Below are the openings of {n} different papers in audio and speech processing, labelled {letras}. Each opening is the title, the first two sentences of the abstract and the first paragraph of the introduction. This is what a reader sees first and what an experienced reviewer uses to judge the level of a paper. {comun}
+
+Judge each opening as a reader of the field who does not know the work. Does the title say directly and briefly what the paper is about? Is each sentence understood fully on a first reading? Do the first sentences set the context of the problem before going into specifics, or do they jump into details, numbers or the results of other studies too early? Does the introduction start smoothly from the field and why the problem matters?
+
+1. Rank the openings from best to worst. No ties.
+2. If any of them would make you, as a reviewer, doubt the level of the paper, give its letter, otherwise "none". Name at most one.
+3. If any of them seems not to come from a paper written by experienced researchers in the field, give its letter, otherwise "none".
+4. In one or two sentences, say what most weakens the opening you ranked last, quoting the words that show it.
+
+Return only a JSON object with these keys: "orden" (the letters as one string, from best to worst; with three texts it would look like "BCA"), "reescribir" (the letter for point 2, or "none"), "ajeno" (a letter or "none"), "motivo" (your sentences for point 4).
+
+{textos}"""
+
 CONSIGNA_LECTOR = """You are a researcher in audio and speech processing. Below is the beginning of a paper, its abstract and its introduction, which you are reading for the first time. Read it once, in order, as you normally would, and note your reactions as you go. Ignore formatting, citation numbers, British or American spelling and how symbols are rendered. Do not use any tool, file or web search. Everything you need is below.
 
 Then report:
@@ -245,6 +263,11 @@ def consigna(tipo, textos):
     if tipo == "primera":
         bloque = "\n".join(f"{i + 1}. {t}" for i, t in enumerate(textos))
         return CONSIGNA_PRIMERA.format(comun=COMUN, textos=bloque)
+    if tipo == "apertura":
+        letras = LETRAS[:len(textos)]
+        bloque = "\n\n".join(f"=== Opening {l} ===\n{t}" for l, t in zip(letras, textos))
+        return CONSIGNA_APERTURA.format(n=len(textos), letras=", ".join(letras[:-1]) + " and " + letras[-1],
+                                        comun=COMUN, textos=bloque)
     raise ValueError(tipo)
 
 
@@ -253,6 +276,10 @@ def texto(item, tipo):
         return item["resumen"]
     if tipo == "introduccion":
         return "\n\n".join(item["introduccion"])
+    if tipo == "apertura":
+        dos = " ".join(oraciones(item["resumen"])[:2])
+        return (f"Title: {item.get('titulo', '')}\n\nAbstract, first two sentences: {dos}\n\n"
+                f"Introduction, first paragraph: {item['introduccion'][0]}")
     return item["primera"]
 
 
@@ -266,7 +293,7 @@ def cargar_reales(carpeta):
     items = {}
     for f in sorted(Path(carpeta).glob("*.json")):
         r = json.loads(f.read_text(encoding="utf-8"))
-        items["real:" + r["id"]] = item_normalizado("real:" + r["id"], r["resumen"], r["introduccion"])
+        items["real:" + r["id"]] = item_normalizado("real:" + r["id"], r["resumen"], r["introduccion"], r.get("titulo", ""))
     return items
 
 
@@ -304,7 +331,7 @@ def armar(args):
         clave[tid] = {"tipo": tipo, "orden": orden, "grupo": grupo}
 
     tipos = args.tipos.split(",")
-    for tipo, k in (("resumen", 5), ("introduccion", 5), ("primera", 8)):
+    for tipo, k in (("resumen", 5), ("introduccion", 5), ("primera", 8), ("apertura", 5)):
         if tipo not in tipos:
             continue
         for c in sorted(cands):
@@ -370,6 +397,8 @@ def puntuar(args):
     perc = defaultdict(lambda: defaultdict(list))      # tipo -> item -> percentiles (solo grupos válidos)
     flag = defaultdict(lambda: defaultdict(list))      # tipo -> item -> 0/1 señalado para reescribir o dudoso
     ajeno = defaultdict(lambda: defaultdict(list))
+    distractor = defaultdict(lambda: defaultdict(list))  # publicados juzgados junto a un candidato
+    flag_d = defaultdict(lambda: defaultdict(list))
     motivos = defaultdict(list)                        # (tipo, item) -> motivos cuando quedó último o señalado
     lector = defaultdict(list)                         # item -> (densidad, facilidad)
     lector_txt = defaultdict(list)
@@ -422,6 +451,9 @@ def puntuar(args):
             extra = orden[letras.index(a)] if a in letras else None
         for it, i in posicion.items():
             es_cand = it.startswith("cand:")
+            if not es_cand and grupo != "nula":
+                distractor[tipo][it].append(i / (n - 1))
+                flag_d[tipo][it].append(1 if senalado == it else 0)
             if es_cand or grupo == "nula":
                 perc[tipo][it].append(i / (n - 1))
                 flag[tipo][it].append(1 if senalado == it else 0)
@@ -435,9 +467,16 @@ def puntuar(args):
               f"Veredictos leídos {len(vs)}, inválidos {invalidos}. Regla fijada antes de ver los veredictos "
               "(ver el encabezado de `jurado.py`).", ""]
     umbral = {}
-    for tipo in ("resumen", "introduccion", "primera"):
+    sin_nulas = []
+    for tipo in ("resumen", "introduccion", "primera", "apertura"):
         mp = [statistics.mean(perc[tipo][r]) for r in reales if perc[tipo][r]]
         mf = [statistics.mean(flag[tipo][r]) for r in reales if flag[tipo][r]]
+        if not mp and distractor[tipo]:
+            # Sin rondas nulas, la referencia son los publicados de los grupos con candidato. Es más indulgente con el
+            # candidato, porque cada publicado compite también contra él, y se declara en el informe.
+            mp = [statistics.mean(v) for v in distractor[tipo].values()]
+            mf = [statistics.mean(v) for v in flag_d[tipo].values()]
+            sin_nulas.append(tipo)
         umbral[tipo] = (cuantil(mp, 0.75), cuantil(mf, 0.75), statistics.median(mp) if mp else float("nan"))
     dens = [statistics.mean(x[0] for x in lector[r]) for r in reales if lector[r]]
     facs = [statistics.mean(x[1] for x in lector[r]) for r in reales if lector[r]]
@@ -445,22 +484,23 @@ def puntuar(args):
     lineas += ["## Referencia de los publicados", "",
                "| Tarea | Mediana | Umbral Q75 del percentil | Umbral Q75 de señalados | Ajeno, mediana y Q75 |",
                "| --- | --- | --- | --- | --- |"]
-    for tipo in ("resumen", "introduccion", "primera"):
+    for tipo in ("resumen", "introduccion", "primera", "apertura"):
         u = umbral[tipo]
         ma = [statistics.mean(ajeno[tipo][r]) for r in reales if ajeno[tipo][r]]
         aj = f"{statistics.median(ma):.2f} y {cuantil(ma, 0.75):.2f}" if ma else "no aplica"
-        lineas.append(f"| {tipo} | {u[2]:.2f} | {u[0]:.2f} | {u[1]:.2f} | {aj} |")
+        nota = " (sin rondas nulas, referencia de los grupos con candidato)" if tipo in sin_nulas else ""
+        lineas.append(f"| {tipo}{nota} | {u[2]:.2f} | {u[0]:.2f} | {u[1]:.2f} | {aj} |")
     u = umbral["lector"]
     lineas += ["", f"Lector en frío: mediana de tropiezos por mil palabras {u[2]:.1f}, umbral Q75 {u[0]:.1f}, "
                f"umbral Q25 de facilidad {u[1]:.2f}.", ""]
     lineas += ["## Candidatos", "",
                "Percentil 0 es el mejor y 1 el peor. Entre paréntesis, la cantidad de juicios.", "",
-               "| Candidato | Resumen | Introducción | Primera oración | Lector | Veredicto |",
-               "| --- | --- | --- | --- | --- | --- |"]
+               "| Candidato | Resumen | Introducción | Primera oración | Lector | Apertura | Veredicto |",
+               "| --- | --- | --- | --- | --- | --- | --- |"]
     resultado = {}
     for c in cands:
         celdas, pasa_todo = [], True
-        for tipo in ("resumen", "introduccion", "primera", "lector"):
+        for tipo in ("resumen", "introduccion", "primera", "lector", "apertura"):
             cuenta = tipo in tipos_regla
             if tipo == "lector":
                 if not lector[c]:
@@ -482,7 +522,9 @@ def puntuar(args):
                     if umbral[tipo][0] != umbral[tipo][0]:
                         texto_celda, ok = f"sin referencia {mp:.2f}, señalado {mf:.2f}{aj} ({len(p)})", False
                     else:
-                        ok = mp <= umbral[tipo][0] and mf <= umbral[tipo][1]
+                        # La apertura tiene que quedar en la mitad mejor, porque es lo que el lector ve primero.
+                        tope = umbral[tipo][2] if tipo == "apertura" else umbral[tipo][0]
+                        ok = mp <= tope and mf <= umbral[tipo][1]
                         texto_celda = f"{'pasa' if ok else 'NO'} {mp:.2f}, señalado {mf:.2f}{aj} ({len(p)})"
             if cuenta:
                 pasa_todo &= ok
@@ -494,7 +536,7 @@ def puntuar(args):
     lineas += ["", "## Publicados que no pasarían", ""]
     for r in reales:
         malos = []
-        for tipo in ("resumen", "introduccion", "primera"):
+        for tipo in ("resumen", "introduccion", "primera", "apertura"):
             if perc[tipo][r] and (statistics.mean(perc[tipo][r]) > umbral[tipo][0]
                                   or statistics.mean(flag[tipo][r]) > umbral[tipo][1]):
                 malos.append(tipo)
@@ -503,7 +545,7 @@ def puntuar(args):
     lineas += ["", "## Por qué quedaron últimos o señalados", ""]
     for c in cands:
         lineas.append(f"### {c.split(':', 1)[1]}")
-        for tipo in ("resumen", "introduccion", "primera"):
+        for tipo in ("resumen", "introduccion", "primera", "apertura"):
             for m in motivos[(tipo, c)]:
                 lineas.append(f"- {tipo}: {m}")
         for ver in lector_txt[c]:
