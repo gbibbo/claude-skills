@@ -1,0 +1,77 @@
+% v8 de la prueba desde cero, escritor A, a partir del v7 y de docs/COMENTARIOS_GB_v7.md (título y
+% aperturas). Alcance de esta prueba: título, resumen, palabras clave e introducción. El resto del cuerpo queda como \todo{}. Preámbulo de plantillas/articulo_icassp.tex.
+% Marcas: \todo{} texto por escribir, \res{} número por calcular, \chk{} dato por confirmar.
+\documentclass{article}
+\newif\ifspconf
+\IfFileExists{spconf.sty}{\spconftrue}{\spconffalse}
+\ifspconf
+  \usepackage{spconf}
+\else
+  \usepackage[letterpaper,textwidth=7.12in,textheight=9.4in,columnsep=0.24in]{geometry}
+  \AtBeginDocument{\twocolumn}
+  \providecommand{\name}[1]{\author{#1}}
+  \providecommand{\address}[1]{}
+  \newenvironment{keywords}{\noindent\textbf{Index Terms.}}{}
+  \date{}
+\fi
+\usepackage{amsmath,amssymb,graphicx,booktabs,url,xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\newcommand{\res}[1]{\textcolor{blue}{[RES: #1]}}
+\newcommand{\chk}[1]{\textcolor{orange}{[CHECK: #1]}}
+
+\title{What Limits Off-the-Shelf Speech Detection in Homes with a Television?}
+\name{Anonymous authors}
+\address{Anonymous institution}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Speech detection is the front end of many speech systems, including voice-controlled devices in homes. A voice-controlled device must ignore television (TV) speech, but other applications may label it as speech. In one home with a TV, a public benchmark found that none of eight off-the-shelf detectors, including four AudioSet taggers, clearly exceeds the F1 of the all-positive baseline. Since this metric conflates insufficient discriminability, a miscalibrated threshold and responses to TV speech labelled negative, we isolate the three by reanalysing the benchmark's per-clip decisions on CHiME-Home, which annotates live speech and TV separately. The taggers separate live-speech clips from clips without speech or TV with an AUROC of at least 0.93. Thresholds chosen on held-out sessions raise two taggers' balanced accuracy by up to 19 points over the default threshold. At the oracle threshold, the taggers' false alarms fall almost entirely on TV clips without live speech, which no detector separates from live speech with an AUROC above 0.71. A detector with near-baseline F1 may thus need recalibration and speech-source information rather than replacement.
+\end{abstract}
+
+\begin{keywords}
+Voice activity detection, audio tagging, domestic audio, decision threshold, evaluation
+\end{keywords}
+
+\section{Introduction}
+\label{sec:intro}
+
+Speech detection, also known as voice activity detection (VAD), decides which segments of an audio signal contain speech. Speech recognition, speaker diarization and voice-controlled devices run it as a first stage~\todo{cita general}. Homes are a difficult setting, because the speech of the people present overlaps with household sounds and a television (TV) adds speech that does not come from them~\cite{foster2015chimehome}. A device that responds to spoken commands must not treat TV speech as a command, a requirement addressed by speaker-conditioned VAD~\cite{ding2020personalvad}, device-directed speech detection~\cite{mallidi2018device} and media sound detection~\cite{papayiannis2018media}. Other applications need not reject TV speech, so the target definition, whether TV speech is labelled positive, depends on the application.
+
+Off-the-shelf models can detect speech without training on the target domain, either as VADs~\cite{wiseman_pywebrtcvad,silero2024vad}, through the regions that a speech recogniser transcribes~\cite{radford2023whisper}, or through the speech classes of audio taggers trained on AudioSet~\cite{gemmeke2017audioset,kong2020panns,singh2023epanns,gong2021ast,koutini2022passt}. A recent benchmark~\todo{cita del benchmark} evaluated eight such detectors on CHiME-Home~\cite{foster2015chimehome}, 4-s clips recorded in the living room of a family with a TV, without retraining them. Under either target definition, no detector's F1 exceeded that of the all-positive baseline by more than 0.055. This alone does not show that they fail to detect speech. With TV speech labelled positive, 94.5\% of the clips are positive, so the baseline already reaches an F1 of 0.972, and 0.806 with TV speech labelled negative. Since an uninformative classifier maximises F1 by labelling every instance positive~\cite{lipton2014optimal}, choosing the threshold that maximises F1, as the benchmark did, can reduce a detector to this baseline.
+
+Nor does an aggregate metric under one target definition reveal why a detector errs. Its scores may lack discriminative information about speech in this domain, which calls for another detector or in-domain data. They may discriminate speech from other sounds while the threshold is miscalibrated, which only calls for another threshold. Or the detector may respond to TV speech that the target definition labels negative, an error that only information about the source of the speech can resolve.
+
+CHiME-Home makes these three causes of error separable. It annotates separately the speech of the people present, which we call live speech, and TV or video-game audio, which we call TV. Of its 1946 clips, 1314 contain live speech, with or without TV, 525 contain TV but no live speech, and 107 contain neither. We call these groups live-speech, TV and background clips. The two target definitions disagree only on the TV clips, so the area under the ROC curve (AUROC) between live-speech and background clips is invariant to the definition and measures discriminability. A miscalibrated threshold appears as a gap in balanced accuracy (BA) between the default threshold and the oracle threshold, which maximises BA on the evaluated clips. With TV speech labelled negative, a response to TV speech concentrates the false alarms on TV clips and lowers the AUROC between live-speech and TV clips, but not that between live-speech and background clips.
+
+We reanalyse the per-clip decisions that the benchmark stored at 21 thresholds, of which it reported only aggregate figures. The groups, the threshold choice and the intervals below are ours, and since they were defined after its results were known, the analysis is exploratory. To avoid the optimistic bias of selecting a threshold on the evaluated clips, the cross-validated threshold for each of the seven recording sessions is the one that maximises BA on the other six. Because clips within a continuous recording are correlated, 95\% confidence intervals come from a cluster bootstrap over the 58 continuous segments, and each resample re-selects the thresholds.
+
+\noindent\textbf{RQ1 (discriminability).} Do the scores of each detector separate live-speech clips from background clips? A high AUROC would place the detector's errors in the threshold or the target definition, and a low one would call for another detector or in-domain data.
+
+\noindent\textbf{RQ2 (threshold calibration).} For the detectors that output a continuous score, how much BA is lost at the default threshold of 0.5 relative to the oracle threshold, and how much of that loss does the cross-validated threshold recover?
+
+\noindent\textbf{RQ3 (target definition).} With TV speech labelled negative, what share of the false alarms at the oracle threshold falls on TV clips, and how well do the scores separate live-speech clips from TV clips? If the false alarms concentrate there and this AUROC is low, the scores respond to speech regardless of its source, which calls for source information.
+
+\section{Related work}
+\label{sec:related}
+\todo{Fuera del alcance de esta prueba.}
+
+\section{Method}
+\label{sec:method}
+\todo{Fuera del alcance de esta prueba.}
+
+\section{Results}
+\label{sec:results}
+\todo{Fuera del alcance de esta prueba.}
+
+\section{Conclusion}
+\label{sec:conclusion}
+\todo{Fuera del alcance de esta prueba.}
+
+\IfFileExists{IEEEbib.bst}{\bibliographystyle{IEEEbib}}{\bibliographystyle{ieeetr}}
+\bibliography{refs}
+
+\end{document}
