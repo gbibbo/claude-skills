@@ -1,0 +1,296 @@
+{
+ "X": {
+  "repeticiones": [
+   {
+    "idea": "AUROC 0.93 en resumen, leyenda, 4.1 y conclusión",
+    "dudoso": false
+   },
+   {
+    "idea": "12 a 19 puntos y su recuperación en seis lugares",
+    "dudoso": false
+   },
+   {
+    "idea": "falsas alarmas en TV y AUROC 0.71 en cinco lugares",
+    "dudoso": false
+   },
+   {
+    "idea": "cifras del benchmark no distinguen causas",
+    "dudoso": false
+   },
+   {
+    "idea": "umbral validado definido en seis lugares",
+    "dudoso": false
+   },
+   {
+    "idea": "AUROC L/B mide solo discriminabilidad",
+    "dudoso": false
+   },
+   {
+    "idea": "definiciones difieren solo en TV",
+    "dudoso": false
+   },
+   {
+    "idea": "la fuente se marca tenga o no voz",
+    "dudoso": false
+   },
+   {
+    "idea": "Silero, reescalado",
+    "dudoso": false
+   },
+   {
+    "idea": "agregación por máximo",
+    "dudoso": false
+   },
+   {
+    "idea": "3 % de falsas alarmas",
+    "dudoso": false
+   },
+   {
+    "idea": "35 a 50 % en texto y leyenda",
+    "dudoso": false
+   },
+   {
+    "idea": "información de fuente",
+    "dudoso": false
+   },
+   {
+    "idea": "bootstrap por segmentos",
+    "dudoso": false
+   },
+   {
+    "idea": "AST, softmax",
+    "dudoso": true
+   },
+   {
+    "idea": "tasa en TV dos veces en un párrafo",
+    "dudoso": true
+   },
+   {
+    "idea": "discriminabilidad baja, reemplazar",
+    "dudoso": true
+   },
+   {
+    "idea": "interpretaciones de las RQ repetidas como respuestas",
+    "dudoso": true
+   },
+   {
+    "idea": "umbral oráculo",
+    "dudoso": true
+   },
+   {
+    "idea": "la definición es de la evaluación",
+    "dudoso": true
+   },
+   {
+    "idea": "pérdida por el pipeline o la salida por clip",
+    "dudoso": true
+   },
+   {
+    "idea": "Whisper cuenta lo que transcribe",
+    "dudoso": true
+   },
+   {
+    "idea": "decisión dura, un punto",
+    "dudoso": true
+   },
+   {
+    "idea": "21 umbrales, AUROC aproximada",
+    "dudoso": true
+   },
+   {
+    "idea": "el trabajo relacionado reenuncia las RQ",
+    "dudoso": true
+   },
+   {
+    "idea": "anotación de los presentes",
+    "dudoso": true
+   },
+   {
+    "idea": "baseline con 50 % de BA",
+    "dudoso": true
+   },
+   {
+    "idea": "límites repiten cifras",
+    "dudoso": true
+   }
+  ],
+  "no_autocontenidos": [
+   {
+    "idea": "Lipton, el argumento en la cita",
+    "dudoso": false
+   },
+   {
+    "idea": "F1 del baseline sin premisa",
+    "dudoso": true
+   },
+   {
+    "idea": "la AUROC del benchmark confunde, sin porqué",
+    "dudoso": true
+   },
+   {
+    "idea": "Dinkel et al., sin decir que funcionó",
+    "dudoso": true
+   },
+   {
+    "idea": "umbral y distribución de clases",
+    "dudoso": true
+   },
+   {
+    "idea": "un punto, AUROC igual a BA",
+    "dudoso": false
+   },
+   {
+    "idea": "intervalo de Silero, sin mecanismo",
+    "dudoso": false
+   },
+   {
+    "idea": "conjetura de E-PANNs",
+    "dudoso": true
+   },
+   {
+    "idea": "resumen, thus sin premisa",
+    "dudoso": true
+   },
+   {
+    "idea": "límites ya dichos",
+    "dudoso": true
+   }
+  ]
+ },
+ "Y": {
+  "repeticiones": [
+   {
+    "idea": "AUROC 0.93 en resumen, leyenda y 4.1",
+    "dudoso": false
+   },
+   {
+    "idea": "19 puntos y su recuperación en cinco lugares",
+    "dudoso": false
+   },
+   {
+    "idea": "falsas alarmas en TV y separación con la voz en vivo",
+    "dudoso": false
+   },
+   {
+    "idea": "una cifra con clips de TV mezcla causas",
+    "dudoso": false
+   },
+   {
+    "idea": "definiciones difieren solo en TV",
+    "dudoso": false
+   },
+   {
+    "idea": "Silero, reescalado",
+    "dudoso": false
+   },
+   {
+    "idea": "agregación por máximo",
+    "dudoso": false
+   },
+   {
+    "idea": "tasa en TV intermedia, texto y leyenda",
+    "dudoso": false
+   },
+   {
+    "idea": "información de fuente",
+    "dudoso": false
+   },
+   {
+    "idea": "el umbral por defecto falla por el pipeline o la salida por clip",
+    "dudoso": false
+   },
+   {
+    "idea": "etiquetadores discriminan, errores en otras causas",
+    "dudoso": false
+   },
+   {
+    "idea": "AUROC L/B mide discriminabilidad",
+    "dudoso": true
+   },
+   {
+    "idea": "umbral validado",
+    "dudoso": true
+   },
+   {
+    "idea": "AST, softmax",
+    "dudoso": true
+   },
+   {
+    "idea": "tasa en TV dos veces en un párrafo",
+    "dudoso": true
+   },
+   {
+    "idea": "la definición es de la evaluación",
+    "dudoso": true
+   },
+   {
+    "idea": "Whisper marca lo que transcribe",
+    "dudoso": true
+   },
+   {
+    "idea": "decisión dura, un punto",
+    "dudoso": true
+   },
+   {
+    "idea": "21 umbrales, AUROC aproximada",
+    "dudoso": true
+   },
+   {
+    "idea": "el trabajo relacionado reenuncia las RQ",
+    "dudoso": true
+   },
+   {
+    "idea": "clips correlacionados",
+    "dudoso": true
+   },
+   {
+    "idea": "voz en vivo de los presentes",
+    "dudoso": true
+   },
+   {
+    "idea": "la TV sube los puntajes",
+    "dudoso": true
+   },
+   {
+    "idea": "baseline con 50 % de BA",
+    "dudoso": true
+   },
+   {
+    "idea": "límites repiten cifras",
+    "dudoso": true
+   }
+  ],
+  "no_autocontenidos": [
+   {
+    "idea": "resumen, thus sin premisa",
+    "dudoso": true
+   },
+   {
+    "idea": "F1 lleva un detector débil al baseline",
+    "dudoso": true
+   },
+   {
+    "idea": "clips correlacionados, el porqué recién en 3.2",
+    "dudoso": true
+   },
+   {
+    "idea": "RQ2, umbral por defecto antes de definirlo",
+    "dudoso": true
+   },
+   {
+    "idea": "Dinkel et al., sin decir que funcionó",
+    "dudoso": true
+   },
+   {
+    "idea": "Ding et al., cómo aporta fuente",
+    "dudoso": true
+   },
+   {
+    "idea": "conjetura de E-PANNs",
+    "dudoso": true
+   }
+  ]
+ },
+ "preferido": "Y",
+ "por_que": "Y explica en el lugar lo que X deja a la cita o deduce sin premisa, y repite menos cifras; X solo gana en precisión porque su leyenda y su conclusión limitan la recuperación del umbral validado a E-PANNs y AST, mientras Y la extiende a Silero VAD, cuyo intervalo incluye cero."
+}

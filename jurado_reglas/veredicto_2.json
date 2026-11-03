@@ -1,0 +1,276 @@
+{
+ "X": {
+  "repeticiones": [
+   {
+    "idea": "definiciones difieren en 525 clips",
+    "dudoso": false
+   },
+   {
+    "idea": "agregación por máximo",
+    "dudoso": false
+   },
+   {
+    "idea": "Silero, mapa logístico",
+    "dudoso": false
+   },
+   {
+    "idea": "Silero, cuatro umbrales",
+    "dudoso": false
+   },
+   {
+    "idea": "AST, softmax",
+    "dudoso": false
+   },
+   {
+    "idea": "etiquetadores discriminan, errores en otra parte",
+    "dudoso": false
+   },
+   {
+    "idea": "origen de la pérdida en el umbral",
+    "dudoso": false
+   },
+   {
+    "idea": "información de fuente",
+    "dudoso": false
+   },
+   {
+    "idea": "tasa en TV intermedia",
+    "dudoso": false
+   },
+   {
+    "idea": "cifras del resumen en el cuerpo",
+    "dudoso": false
+   },
+   {
+    "idea": "definición de positive rate",
+    "dudoso": true
+   },
+   {
+    "idea": "umbral validado en otras sesiones",
+    "dudoso": true
+   },
+   {
+    "idea": "intervalos correlacionados",
+    "dudoso": true
+   },
+   {
+    "idea": "qué mide cada causa",
+    "dudoso": true
+   },
+   {
+    "idea": "99 a 100 %",
+    "dudoso": true
+   },
+   {
+    "idea": "Papayiannis",
+    "dudoso": true
+   },
+   {
+    "idea": "leyenda de la Tabla 1",
+    "dudoso": true
+   },
+   {
+    "idea": "CHiME en un living",
+    "dudoso": true
+   },
+   {
+    "idea": "AUROC bajo fuera de los grupos fijos",
+    "dudoso": true
+   },
+   {
+    "idea": "límites repiten cifras",
+    "dudoso": true
+   }
+  ],
+  "no_autocontenidos": [
+   {
+    "idea": "RQ2, umbral por defecto antes de definirlo",
+    "dudoso": false
+   },
+   {
+    "idea": "conjetura de E-PANNs",
+    "dudoso": false
+   },
+   {
+    "idea": "F1 lleva un detector débil al baseline",
+    "dudoso": true
+   },
+   {
+    "idea": "Ding et al., cómo aporta fuente",
+    "dudoso": true
+   },
+   {
+    "idea": "resumen, sin métrica",
+    "dudoso": true
+   },
+   {
+    "idea": "resumen, thus sin premisa",
+    "dudoso": true
+   }
+  ]
+ },
+ "Y": {
+  "repeticiones": [
+   {
+    "idea": "umbral validado en ocho lugares",
+    "dudoso": false
+   },
+   {
+    "idea": "calibración como pérdida frente al oráculo",
+    "dudoso": false
+   },
+   {
+    "idea": "AUROC L/B mide discriminabilidad",
+    "dudoso": false
+   },
+   {
+    "idea": "métricas del benchmark confunden",
+    "dudoso": false
+   },
+   {
+    "idea": "información de fuente",
+    "dudoso": false
+   },
+   {
+    "idea": "la anotación marca una fuente",
+    "dudoso": false
+   },
+   {
+    "idea": "agregación por máximo",
+    "dudoso": false
+   },
+   {
+    "idea": "Silero, mapa logístico",
+    "dudoso": false
+   },
+   {
+    "idea": "Silero, cuatro umbrales",
+    "dudoso": false
+   },
+   {
+    "idea": "AST, softmax",
+    "dudoso": false
+   },
+   {
+    "idea": "etiquetadores discriminan, dos veces",
+    "dudoso": false
+   },
+   {
+    "idea": "12 a 19 puntos en cinco lugares",
+    "dudoso": false
+   },
+   {
+    "idea": "AUROC 0.93 y 0.71 repetidas",
+    "dudoso": false
+   },
+   {
+    "idea": "definiciones difieren en 525",
+    "dudoso": false
+   },
+   {
+    "idea": "3 % de falsas alarmas",
+    "dudoso": false
+   },
+   {
+    "idea": "35 a 50 % en texto y leyenda",
+    "dudoso": false
+   },
+   {
+    "idea": "cierre de RQ3 rejustifica",
+    "dudoso": false
+   },
+   {
+    "idea": "origen de la pérdida",
+    "dudoso": false
+   },
+   {
+    "idea": "asistente de voz y TV",
+    "dudoso": true
+   },
+   {
+    "idea": "anotación separa voz en vivo y TV",
+    "dudoso": true
+   },
+   {
+    "idea": "CHiME en un living",
+    "dudoso": true
+   },
+   {
+    "idea": "definición de positive rate",
+    "dudoso": true
+   },
+   {
+    "idea": "bootstrap por segmentos",
+    "dudoso": true
+   },
+   {
+    "idea": "leyenda redefine el oráculo",
+    "dudoso": true
+   },
+   {
+    "idea": "Koenecke",
+    "dudoso": true
+   },
+   {
+    "idea": "Papayiannis",
+    "dudoso": true
+   },
+   {
+    "idea": "límites repiten cifras",
+    "dudoso": true
+   }
+  ],
+  "no_autocontenidos": [
+   {
+    "idea": "Lipton, el argumento en la cita",
+    "dudoso": false
+   },
+   {
+    "idea": "conjetura de E-PANNs",
+    "dudoso": false
+   },
+   {
+    "idea": "F1 del baseline sin premisa",
+    "dudoso": true
+   },
+   {
+    "idea": "la AUROC del benchmark confunde, sin porqué",
+    "dudoso": true
+   },
+   {
+    "idea": "AUROC invariante al umbral, no se sigue",
+    "dudoso": true
+   },
+   {
+    "idea": "calibration concerns every clip",
+    "dudoso": true
+   },
+   {
+    "idea": "umbral y distribución de clases",
+    "dudoso": true
+   },
+   {
+    "idea": "un punto, AUROC igual a BA",
+    "dudoso": true
+   },
+   {
+    "idea": "intervalo de Silero, sin mecanismo",
+    "dudoso": true
+   },
+   {
+    "idea": "resumen, all-positive baseline",
+    "dudoso": true
+   },
+   {
+    "idea": "resumen, thus sin premisa",
+    "dudoso": true
+   },
+   {
+    "idea": "límites ya dichos",
+    "dudoso": true
+   }
+  ]
+ },
+ "preferido": "X",
+ "por_que": "X repite bastante menos (Y explica el umbral elegido en otras sesiones en ocho lugares) y explica en el lugar pasos que Y deja implícitos; Y tiene mejor marco inicial y es más preciso con Silero en la leyenda."
+}

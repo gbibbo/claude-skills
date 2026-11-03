@@ -1,0 +1,14 @@
+Leé solo el archivo C:/Users/gabri/AppData/Local/Temp/claude/c--VS-icassp2027workshop/46e348b1-6e8d-42cd-87eb-64a559728739/scratchpad/jueces_reglas/juez_1.md. No abras ningún otro archivo ni busques nada más.
+
+El archivo tiene dos textos en inglés, X e Y, que son el cuerpo de dos versiones de un mismo artículo de cuatro páginas para ICASSP, escritas desde el mismo contenido. Están en LaTeX. Leelos enteros, como un revisor exigente del área.
+
+Dos medidas, con estas definiciones.
+
+1. Ideas repetidas. Una idea está repetida si se dice en dos o más lugares del texto, sea volver a explicarla, volver a dar la misma cifra o volver a justificar lo mismo, también dentro de un mismo párrafo. Una remisión breve a otra sección («Sec. 2», «as above») no es repetición. Que la conclusión o el resumen resuman no cuenta por sí solo, salvo que repitan cifras o explicaciones del cuerpo.
+
+2. Enunciados que no se explican solos. Un enunciado no se explica solo si, leído en su lugar, no se entiende qué afirma o por qué es verdad sin abrir la referencia citada o sin ir a otra sección o al apéndice. La cita debe ser evidencia de que el enunciado es verdadero, no su argumento. También cuenta una inferencia («so…», «therefore…», «because…») cuya premisa no está en la oración ni antes, y un término o un objeto que se usa antes de definirse. Ejemplo de un caso que cuenta: «Speech detection in short clips is also a clean test of what such a model hears, because the label is simple and the evidence can be weakened in controlled steps, unlike frame-level voice activity detection [2, 3]». No dice en qué se diferencia de la detección cuadro a cuadro, y el lector tendría que abrir [2, 3] para saberlo.
+
+Para cada texto, listá cada caso de cada medida. No inventes casos para equilibrar ni omitas casos para ser amable. Un caso dudoso va con "dudoso": true. Después decí cuál de los dos textos se lee mejor como artículo, o si empatan, en dos oraciones.
+
+Devolvé solo este JSON, sin texto antes ni después:
+{"X": {"repeticiones": [{"idea": "...", "lugares": ["sección y comienzo de la oración", "..."], "dudoso": false}], "no_autocontenidos": [{"enunciado": "comienzo textual", "falta": "qué le falta", "dudoso": false}]}, "Y": {"repeticiones": [], "no_autocontenidos": []}, "preferido": "X" o "Y" o "empate", "por_que": "..."}

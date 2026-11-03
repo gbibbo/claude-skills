@@ -1,0 +1,244 @@
+{
+ "X": {
+  "repeticiones": [
+   {
+    "idea": "Silero, mapa logístico",
+    "dudoso": false
+   },
+   {
+    "idea": "AST, softmax",
+    "dudoso": false
+   },
+   {
+    "idea": "Silero, cuatro umbrales",
+    "dudoso": false
+   },
+   {
+    "idea": "etiquetadores discriminan, errores en otra parte",
+    "dudoso": false
+   },
+   {
+    "idea": "definiciones difieren en 525 clips",
+    "dudoso": false
+   },
+   {
+    "idea": "AUROC 0.93 en resumen y 4.1",
+    "dudoso": false
+   },
+   {
+    "idea": "19 puntos en resumen y 4.2",
+    "dudoso": false
+   },
+   {
+    "idea": "discriminabilidad con AUROC L/B",
+    "dudoso": true
+   },
+   {
+    "idea": "umbral validado en otras sesiones",
+    "dudoso": true
+   },
+   {
+    "idea": "intervalos por clips correlacionados",
+    "dudoso": true
+   },
+   {
+    "idea": "detectores de decisión, un punto",
+    "dudoso": true
+   },
+   {
+    "idea": "alucinaciones de Whisper",
+    "dudoso": true
+   },
+   {
+    "idea": "PANNs, máximo por cuadro",
+    "dudoso": true
+   },
+   {
+    "idea": "99 a 100 % de falsas alarmas en TV",
+    "dudoso": true
+   },
+   {
+    "idea": "información de fuente",
+    "dudoso": true
+   },
+   {
+    "idea": "tasa de positivos en TV intermedia",
+    "dudoso": true
+   },
+   {
+    "idea": "leyenda de la Tabla 1 resume",
+    "dudoso": true
+   },
+   {
+    "idea": "justificaciones de la conclusión",
+    "dudoso": true
+   },
+   {
+    "idea": "límites repiten cifras",
+    "dudoso": true
+   }
+  ],
+  "no_autocontenidos": [
+   {
+    "idea": "resumen, thus sin premisa",
+    "dudoso": false
+   },
+   {
+    "idea": "RQ2, umbral por defecto antes de definirlo",
+    "dudoso": true
+   },
+   {
+    "idea": "conjetura de E-PANNs",
+    "dudoso": true
+   }
+  ]
+ },
+ "Y": {
+  "repeticiones": [
+   {
+    "idea": "Silero, mapa logístico",
+    "dudoso": false
+   },
+   {
+    "idea": "AST, softmax",
+    "dudoso": false
+   },
+   {
+    "idea": "Silero, cuatro umbrales",
+    "dudoso": false
+   },
+   {
+    "idea": "etiquetadores discriminan, errores en otra parte",
+    "dudoso": false
+   },
+   {
+    "idea": "definiciones difieren en 525 clips",
+    "dudoso": false
+   },
+   {
+    "idea": "qué medida aísla cada causa",
+    "dudoso": false
+   },
+   {
+    "idea": "cifras del benchmark confunden",
+    "dudoso": false
+   },
+   {
+    "idea": "umbral elegido en otras sesiones",
+    "dudoso": false
+   },
+   {
+    "idea": "la anotación marca una fuente",
+    "dudoso": false
+   },
+   {
+    "idea": "AUROC 0.93 en resumen, 4.1 y conclusión",
+    "dudoso": false
+   },
+   {
+    "idea": "12 a 19 puntos en cinco lugares",
+    "dudoso": false
+   },
+   {
+    "idea": "AUROC 0.71 en resumen y 4.3",
+    "dudoso": false
+   },
+   {
+    "idea": "3 % de falsas alarmas",
+    "dudoso": false
+   },
+   {
+    "idea": "la definición explica las falsas alarmas, rejustificado",
+    "dudoso": false
+   },
+   {
+    "idea": "35 a 50 % en texto y leyenda",
+    "dudoso": false
+   },
+   {
+    "idea": "leyenda de la Tabla 1 redefine umbrales",
+    "dudoso": true
+   },
+   {
+    "idea": "decisión dura, un punto",
+    "dudoso": true
+   },
+   {
+    "idea": "discriminabilidad baja, reemplazar",
+    "dudoso": true
+   },
+   {
+    "idea": "información de fuente",
+    "dudoso": true
+   },
+   {
+    "idea": "anotación separa voz en vivo y TV",
+    "dudoso": true
+   },
+   {
+    "idea": "bootstrap por segmentos",
+    "dudoso": true
+   },
+   {
+    "idea": "PANNs, máximo por cuadro",
+    "dudoso": true
+   },
+   {
+    "idea": "asistente de voz y TV",
+    "dudoso": true
+   },
+   {
+    "idea": "justificaciones de la conclusión",
+    "dudoso": true
+   },
+   {
+    "idea": "límites repiten cifras",
+    "dudoso": true
+   }
+  ],
+  "no_autocontenidos": [
+   {
+    "idea": "resumen, thus sin premisa",
+    "dudoso": false
+   },
+   {
+    "idea": "Lipton, el argumento en la cita",
+    "dudoso": false
+   },
+   {
+    "idea": "resumen, all-positive baseline",
+    "dudoso": true
+   },
+   {
+    "idea": "F1 del baseline sin premisa",
+    "dudoso": true
+   },
+   {
+    "idea": "la AUROC del benchmark confunde, sin porqué",
+    "dudoso": true
+   },
+   {
+    "idea": "AUROC invariante al umbral, no se sigue",
+    "dudoso": true
+   },
+   {
+    "idea": "umbral y distribución de clases, sin porqué",
+    "dudoso": true
+   },
+   {
+    "idea": "un punto, AUROC igual a BA, sin premisa",
+    "dudoso": true
+   },
+   {
+    "idea": "conjetura de E-PANNs",
+    "dudoso": true
+   },
+   {
+    "idea": "límites ya dichos, sin decir cuáles",
+    "dudoso": true
+   }
+  ]
+ },
+ "preferido": "X",
+ "por_que": "X dice casi todo una sola vez y explica en el lugar por qué el F1 del baseline no informa; Y repite cifras en resumen, leyendas, cierres y conclusión y describe el umbral validado en seis lugares."
+}
