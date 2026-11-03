@@ -129,3 +129,41 @@ Compilación 5 (corrida 41669595816). Lectura entera, de corrido, sin pregunta f
 | 4.2, primera oración | «their errors must come from the other two causes» es falso al pie de la letra, porque el AUROC de los etiquetadores no es 1 y algo de error de separación queda | Se escribió como inferencia lógica y no como lo que dicen los datos | «most of their errors come from the other two causes» |
 
 Compilación 6 (corrida 41670270057) dio el v5. Se releyeron las páginas 3 y 4, donde están los cambios y donde termina el cuerpo. El cuerpo entra en cuatro páginas y la quinta tiene solo referencias. Una lectura completa ya no encuentra dónde volver atrás ni qué no creer. Lo que queda abierto está en `docs/REVISION.md`.
+
+## v6, con el comentario de Gabriel sobre el v5
+
+El comentario y su reflexión están en `docs/COMENTARIOS_GB_v5.md`. Antes se trajo la skill vigente de `main` (commit ae948b6). Se releyeron la pasada de aperturas, que tiene un punto 6 nuevo, «Una idea, un lugar» y la sección 5. Las afirmaciones reescritas se cotejaron antes con `docs/AFIRMACIONES_v6.md`, como pide el paso 4 del ciclo vigente.
+
+Compilación 7 (corrida 41682707069) dio el primer v6. Compilación 8 (corrida 41683217106) dio el v6 entregado. Las dos en cuatro páginas, con las referencias desde la cuarta.
+
+**Las aperturas, una al lado de la otra (punto 6).**
+
+| Versión | Resumen, 1 y 2 | Introducción, 1 y 2 | Qué pasa |
+| --- | --- | --- | --- |
+| v5 | Los detectores listos para usar detectan voz sin entrenamiento en la casa. La TV produce voz que solo algunas aplicaciones deben ignorar | Los modelos listos para usar detectan voz sin datos etiquetados de la casa. Lista de detectores | La misma oración dos veces. Es lo que vio Gabriel |
+| Compilación 7 | Igual | «In a living room with a television (TV), speech comes both from the people present and from the TV…». Los sistemas de órdenes con sus citas | La primera de la intro ya no repite la del resumen, pero repite casi la segunda («In a home, however, the television (TV) also produces speech»). Leídas seguidas, la apertura sigue sonando dos veces |
+| Compilación 8 | Igual | «Home devices that respond to spoken commands must act on the speech of the people in the room and not on speech from a television (TV) [1, 2, 3].» «Other applications do not share this requirement, so whether TV speech is a positive depends on the application, and an evaluation of speech detection has to fix a target definition.» | El resumen sitúa desde los detectores, y la intro desde los sistemas donde importa, con sus citas. Llega a los detectores en la tercera oración, en su propio orden |
+
+**Una idea, un lugar, buscando el mismo defecto en todo el texto.** Además de las aperturas se cruzó cada oración del resumen con la introducción y la conclusión.
+
+- «We reanalyse the clip-level decisions that the benchmark stored» (intro 5) repetía la oración 4 del resumen. Pasa a decir qué permite tener las decisiones guardadas («these groups can be compared without running any detector again»). La oración del método que decía otra vez que se guardaron las decisiones pasa a «The stored decisions cover 21 thresholds…».
+- Las respuestas de la conclusión a RQ2 y RQ3 eran casi las oraciones 6 y 7 del resumen. La conclusión ahora dice qué remedio necesita cada detector. La respuesta de 4.1 dejaba el remedio de los detectores de solo decisiones, que pasa a la conclusión, y 4.1 dice dónde está su error.
+- El control 2 de la conclusión repetía «call for source information», que la conclusión ya decía. Pasa a «because a better detector would not remove them». El control 3 repetía la explicación de 4.2 y queda como remisión.
+
+**La introducción, por la indicación de Gabriel del mismo día en `lo_aprendido.md`.** La intro nombra las partes y dice por qué importa distinguirlas. Las huellas en las métricas van al método, y cada pregunta es una. Las tres huellas del v5 (el AUROC entre voz en vivo y fondo, la BA contra el oráculo, el efecto de la voz de la TV) pasaron de la intro 4 a 3.2, una por pregunta. La intro conserva solo por qué la anotación permite aislar cada causa. RQ2 y RQ3 tenían dos preguntas cada una y ahora tienen una.
+
+**Los dos defectos conocidos del v5.**
+
+- La leyenda de la tabla, 4.2, su respuesta y la conclusión decían que el umbral validado recupera la pérdida de Silero VAD, cuyo intervalo [−3,8, 20,0] incluye el cero. El resumen decía lo mismo («costs three detectors…, recovered by…»). Ahora la recuperación se afirma solo para E-PANNs y AST, y para Silero VAD el texto dice que el beneficio queda incierto.
+- El resumen pasó de 177 a 170 palabras. La tercera oración pasó a «A benchmark in one home…, with TV audio labelled either way», que además se lee mejor que «whatever the label of TV audio». Salieron «thus» y el «live» de «without live speech or TV». La oración del umbral habla de dos etiquetadores y no de tres detectores.
+
+**Lectura completa del v6 (compilación 7) y lo que cambió en la 8.**
+
+| Lugar | Problema | Por qué | Qué se hace |
+| --- | --- | --- | --- |
+| Intro 1 contra resumen 2 | La apertura por el escenario repetía la segunda oración del resumen | Se cambió el ángulo de la primera oración sin mirar la segunda del resumen | La intro abre por los sistemas que responden a órdenes |
+| Conclusión, RQ2 | «E-PANNs and AST need only a threshold…» es falso al pie de la letra, porque RQ3 muestra que además les quedan las falsas alarmas en TV | «only» se escribió pensando solo en RQ2 | «a threshold chosen on other sessions of the same home corrects the threshold of E-PANNs and AST» |
+
+Lo demás se leyó sin vueltas atrás. La intro es más corta, las preguntas se leen de una vez y el método abre por lo que cada pregunta necesita medir.
+
+**Relectura de la compilación 8.** RQ3 decía «the false alarms that remain after threshold calibration», con el nombre de la segunda parte usado como acción. Pasa a «once the threshold is well placed». Compilación 9 (corrida 41683814552), cuatro páginas, referencias desde la cuarta. Es el PDF entregado. Se releyeron la página 2, donde está el cambio, y la 4, donde termina el cuerpo.
