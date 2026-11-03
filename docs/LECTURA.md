@@ -80,3 +80,55 @@ Cada oración leída sola y al pie de la letra. Solo se anotan las que fallan.
 ## Imagen del problema al final de cada sección, v2
 
 Igual que en el v1. La línea se sostiene. Lo que se perdía eran referentes y términos, no el orden.
+
+## v3, corrida 41668416811. Pasada «el lenguaje del área»
+
+Antes de leer se releyeron `referencias/ejemplo_lenguaje_cientifico.md` y las oraciones reales de `docs/GENERO.md`. Para cada oración del resumen, de la introducción, de los cierres de resultados y de la conclusión, qué concepto técnico expresa y si lo dice con el término del área.
+
+| Oración del v3 | Concepto | Cómo queda |
+| --- | --- | --- |
+| «one metric cannot tell whether its scores lack information about speech, its threshold is misplaced…» | Tres causas que una métrica confunde | «one metric cannot distinguish uninformative scores from a miscalibrated threshold or a response to TV speech labelled negative» |
+| «The default threshold costs three detectors up to 19 points…, recovered by a threshold selected on other recording sessions» | Pérdida relativa al umbral y validación cruzada | «At the default threshold, three detectors lose up to 19 points…, which a threshold cross-validated across sessions recovers» |
+| «Measuring each cause… thus tells which remedy» | | «identifies the remedy» |
+| «Homes are a hard setting for it» | | «a challenging environment» |
+| «Whether TV speech is a positive is therefore a choice of the evaluation» | Pertenencia a la clase positiva, fijada por el protocolo | «Whether TV speech belongs to the positive class is therefore set by the evaluation protocol» |
+| «This figure says little about the detectors» | | «is largely uninformative about» |
+| «does not say why a detector errs», «Each element gives a cause», «another threshold suffices» | | «does not reveal», «is a potential cause», «recalibrating the threshold suffices» |
+| «it needs information about the source of the speech» | El término que el resto usa | Se nombra «source information» al definirlo |
+| «The benchmark's F1 mixes all three… mixes discriminability with…» | | «conflates», «confounds» |
+| «thus measures discriminability independently of the threshold and of the definition» | Invariancia | «is thus invariant to the threshold and to the target definition, and measures discriminability alone» |
+| «carry information about live speech» (RQ1) | | «carry discriminative information» |
+| «If the default threshold were well placed» | | «well calibrated» |
+| «the loss comes from the pipeline steps» | | «stems from the rescaling steps» |
+| «a rule that requires several speech frames would probably lower it» | | «a decision rule… would probably reduce it» |
+| «they fail in different ways» (hard-decision) | | «their errors have different origins» |
+| «Separating the two requires information about the source of the speech» | «The two» sin referente claro después de la figura | «Separating live from TV speech requires source information» |
+
+## v3. Pasada «el revisor apurado»
+
+Solo título, resumen, introducción, figura, tabla y conclusión. Antes, la primera oración del resumen y la de la introducción se leyeron junto a las primeras oraciones reales de `docs/GENERO.md`.
+
+| Lugar | Qué ve el revisor | Problema | Qué se hace |
+| --- | --- | --- | --- |
+| Título | El hallazgo central y el objeto | Cubre a los etiquetadores y no a los ocho detectores. Se acepta, porque el hallazgo que importa es ese y los otros cuatro aparecen en la primera línea del resumen | Se deja |
+| Resumen, oración 1 | Tarea, dónde importa, la TV | Como las del género (KWS, diarización). Sin cifras, una lectura | Pasa a decir «live speech of the people present», que presenta el término que usa la oración 4 |
+| Intro, oración 1 | Qué hace un VAD | «for instance in a voice-controlled device» la recargaba. Las de VAD y audio tagging del género definen en una oración limpia | Sale la cláusula. El asistente de voz ya está en la oración 3 |
+| Tabla 1 | Encabezados por pregunta, cifras | La primera oración de la leyenda tenía unas 50 palabras y tres afirmaciones | Una afirmación en dos partes («well from background… but poorly from TV clips») y la del umbral. La nota de los detectores de decisión dura se acorta, porque 3.3 ya lo explica y la tabla se imprime después |
+| Figura 1 | La conclusión en el título de la leyenda | Nada | Se deja |
+| Conclusión | Respuestas, controles, límites | La primera oración («hides causes of error…») no agrega a las tres respuestas | Sale. El tercer control abre con su momento, «Before adopting a default threshold» |
+
+## v3. Pasada «el largo»
+
+El cuerpo del v3 se pasa unas 18 líneas a la página 5. Se recorta en el orden de `lo_aprendido.md`, sin tocar definiciones, preguntas, causas ni bisagras.
+
+| Qué sale | Por qué no mueve el argumento | Líneas aprox. |
+| --- | --- | --- |
+| La oración de Lipton en el trabajo relacionado de RQ2 | Repite la propiedad del F1 que la intro ya usa, y el método ya dice por qué BA reemplaza al F1 | 2,5 |
+| En el abordaje, la reformulación de AUROC L/B y de los tres umbrales | La intro ya dice por qué esa medida y qué es el oráculo. Queda solo la definición del umbral validado | 3 |
+| La oración del bootstrap en el abordaje | Se une a la del bootstrap en 3.3 | 1,5 |
+| Las prevalencias en 3.2 | Están en la intro, párrafo 2 | 2 |
+| «with a TV» en 3.2, «for reasons specific to each» en el cierre de RQ2, «The study has limits beyond…» como oración propia | Repeticiones | 1 |
+| La primera oración de la conclusión | Ver revisor apurado | 2 |
+| Leyenda de la tabla | Ver revisor apurado | 2 |
+| Resumen de 182 a unas 170 palabras | Cláusulas secundarias | 1,5 |
+| Figura de 1,95 a 1,75 pulgadas de alto (`tools/figura_grupos.py`, salida `grupos_v4.pdf`) | Ocho filas se leen igual | 1,5 |

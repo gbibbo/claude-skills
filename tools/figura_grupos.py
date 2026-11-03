@@ -32,7 +32,7 @@ def main():
     v = partes.set_index(["detector", "medida"])["valor"]
     plt.rcParams.update({"font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
                          "font.size": 8, "axes.linewidth": 0.6})
-    fig, ax = plt.subplots(figsize=(3.35, 1.95))
+    fig, ax = plt.subplots(figsize=(3.35, 1.75))
     filas = list(range(len(NOMBRES)))[::-1]
     for y, (clave, _) in zip(filas, NOMBRES):
         tasas = [v[(clave, f"tasa_{'nada' if g == 'background' else g}_en_umax_cmf")] * 100
