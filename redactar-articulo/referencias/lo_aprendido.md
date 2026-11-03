@@ -145,6 +145,8 @@ El plan que funcionó en el v7 de ERC-LM, con el texto en el ejemplo trabajado.
 3. **Cómo se ubica la respuesta.** El abordaje en una o dos frases, con el porqué del control decisivo («The fine-tuned model receives the same change, because…»).
 4. **Las preguntas, una por parte, con rótulo en negrita.** Cada una dice qué se cambia, en qué condiciones, con qué se compara y, si es de sí o no, nombra las dos ramas.
 
+Indicación de Gabriel del 3 de noviembre de 2026. En el v10 de ERC-LM el párrafo de las partes definía además el puntaje, el umbral de cero y la huella de cada error en BA y AUROC, y las preguntas tenían dos o tres subpreguntas cada una. La introducción quedó densa, más allá de lo que hace una introducción. La introducción nombra las partes y dice por qué importa distinguirlas. Las definiciones formales y las huellas en las métricas van a la apertura del método, y cada pregunta es una.
+
 Indicaciones de Gabriel del 27 de octubre. Por qué. Las cifras del primer párrafo no le decían nada al lector («Genial, ¿y?»), un párrafo abría con «What changed matters because…», la definición de las partes era pobre por querer resumir demasiado y las preguntas no se explicaban.
 
 - **El problema se cuenta en términos que el lector pueda transferir** a su propio trabajo.
@@ -206,6 +208,8 @@ Si el lugar y el espacio lo permiten, los controles pueden ir en su propia secci
 Si hay material suplementario, abre con una sección de resultados adicionales ordenada por las mismas partes («Further results for the three questions»), donde queda todo lo que salió del cuerpo, con el lugar del cuerpo al que pertenece. El cuerpo no remite a él. Las referencias que solo cita el apéndice pueden quedar después del límite.
 
 ## Ajustar al límite de páginas
+
+Antes de recortar frases se decide qué dice el artículo, una o como mucho dos cosas, y se sacan los experimentos que no las sostienen, aunque sean buenos (indicación de Gabriel del 3 de noviembre de 2026). El v10 de ERC-LM sostenía once resultados en cuatro páginas. Cada vuelta los conservó todos y sacó explicaciones, y el texto quedó comprimido e ilegible aunque cada oración fuera correcta (`docs/PROPUESTA_recorte_v11.md` de erclm-2027).
 
 Un borrador que explica más ocupa más. En el v7 de ERC-LM el primer borrador se pasó unas 35 líneas. Se recorta en este orden.
 
