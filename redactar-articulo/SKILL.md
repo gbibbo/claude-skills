@@ -123,6 +123,8 @@ Si no pasa, `informe.md` trae por qué cada juez lo puso último o lo señaló. 
 
 Quien entrega lee el PDF entero, de corrido, como lo leería un revisor exigente del área y como lo va a leer Gabriel, sin una lista en la mano. En `docs/REVISION_v<N>.md` escribe su veredicto honesto, lo que funciona, lo que no y por qué. Si escribió otra sesión, esta lectura no se delega ni se reemplaza por su informe, porque es el mismo modelo. A Gabriel se le dice dónde está el PDF, qué se leyó y cómo, qué dijo el jurado, qué cambió y qué decide él.
 
+Se entrega una sola versión, la que el proceso dejó lista, correcta y definitiva para entregar. Las variantes y las comparaciones entre versiones de la skill son pruebas internas y no se le presentan a Gabriel como opciones para elegir. Si quedan defectos conocidos, se corrigen antes de entregar o se dicen junto a esa única versión. Por qué. El 3 de noviembre de 2026 Gabriel aclaró que quiere que un agente produzca, desde el repo de un proyecto, un resultado único, correcto y definitivo, y que no quiere tener que elegir entre dos.
+
 ## 6. Con los comentarios de Gabriel
 
 1. Se extraen con `scripts/anotaciones_pdf.py` si vienen en un PDF, y se guardan textuales en `docs/COMENTARIOS_<autor>_v<N>.md`.
