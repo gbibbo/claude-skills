@@ -133,6 +133,7 @@ Se entrega una sola versión, la que el proceso dejó lista, correcta y definiti
 3. Los comentarios sobre una sección entera vuelven al esquema.
 4. Se escribe una versión nueva en un archivo nuevo, y se repiten las pasadas.
 5. En el mismo turno, la lección va a `referencias/indicaciones_gabriel.md`, con fecha y porqué, y si cambia cómo se trabaja, también a este plan.
+6. Cuando Gabriel pasa revisiones de otros sin haberlas leído, quien escribe decide qué es pertinente. Verifica cada afirmación de la revisión contra la evidencia, adopta lo que corrige un error o hace legible lo que ya está, no adopta lo que vuelve a sumar contenido recortado ni lo que la evidencia desmiente, y deja la decisión de cada sugerencia, con su porqué, en `docs/LECTURA_v<N>.md`. Lo que solo puede decidir Gabriel se le pregunta. Por qué. El 3 de noviembre de 2026 Gabriel pasó dos revisiones del v12 de ERC-LM diciendo que no las había revisado y que la decisión de su pertinencia recaía en el agente.
 
 ## 7. Con evidencia nueva sobre un borrador vigente
 
