@@ -44,3 +44,39 @@ Se leyeron antes cinco aperturas reales de `docs/GENERO.md` (KWS, diarización, 
 ## Lo que cambió en el esquema
 
 Nada en el orden. El abordaje del método pierde lo que ya decía la introducción, y la introducción pierde la re-selección de umbrales del bootstrap, que pasa al abordaje.
+
+## v2, corrida 41667509275. Pasada «lo que el lector tiene»
+
+El cuerpo se pasa siete líneas a la página 5.
+
+| Lugar | Qué se usa | Dónde se perdió | Por qué pasó | Qué se hace |
+| --- | --- | --- | --- | --- |
+| Resumen y toda la intro | AUROC | La sigla no se expande en ningún lugar | Se dio por sabida la sigla, que el área conoce pero se expande una vez | Se expande en su primer uso de la intro, sin definirla |
+| Método, abordaje, y en adelante | «labelled» | Nombra dos cosas. La etiqueta de referencia («TV speech labelled negative») y la salida del detector («the percentage of clips labelled speech», «labels every clip as speech») | Una palabra con dos referentes, que en esta prueba es justo la distinción del artículo | «labelled» queda para la etiqueta y la salida del detector pasa a «classifies as speech» en el cuerpo, la leyenda de la figura y el baseline |
+| Trabajo relacionado, RQ2 | «the property proved by Lipton et al.» | El lector tiene que volver a la intro para saber qué propiedad | Uso sin glosa de algo de otra sección | Glosa corta, «since F1 rewards classifying everything as positive» |
+| Resultados, RQ1 | «inside its range» de Silero | El rango se dio en la sección 3.3 | Igual | «inside the range of its rescaled scores» |
+| Resultados, RQ1 | «possibly from hallucinated text [15]» | El número solo no recuerda qué encontró Koenecke | Igual | «the hallucinated text that Koenecke et al. reported» |
+| Intro 4 | La lista de tres grupos con aposiciones entre comas | Se lee como una lista de seis cosas | Sin dos puntos, las aposiciones se confunden con los ítems | Paréntesis para cada glosa |
+| Resultados, RQ3 | «the taggers instead raise false alarms on 46 to 48 % of the TV clips» | La comparación con el fondo, que es lo que dice «instead», está en 4.1 | Número de comparación en otra sección | Se repite el «at most 3 %» del fondo en la misma oración |
+
+## v2. Pasada «cada oración en serio»
+
+Cada oración leída sola y al pie de la letra. Solo se anotan las que fallan.
+
+| Oración | Qué falla | Qué se hace |
+| --- | --- | --- |
+| «so that later stages such as speech recognition or a voice-controlled device process only those parts» (Intro 1) | Un dispositivo no es una etapa | «later stages such as speech recognition, for instance in a voice-controlled device» |
+| «each quantity tuned on the evaluated clips is paired with one that is not» (Intro 5) | Solo se ajusta una cantidad, el umbral. El cuantificador es falso | El oráculo se presenta como lo que es, ajustado sobre lo que se evalúa y por eso solo un techo, y el umbral entre sesiones como lo que alcanzaría un despliegue |
+| «labelling TV speech positive labels every TV clip positive» (3.2) | Casi una tautología, no se entiende qué afirma | «the definition with TV speech labelled positive in fact labels every TV clip positive» |
+| «Each has a single operating point, at which its AUROC … equals its BA» (3.3) | Un AUROC no está en un punto | «so its AUROC between two groups equals its BA between them» |
+| «We reanalyze its per-clip decisions, using the separate annotation of live speech, that of the people present, and of TV audio» (resumen) | Las aposiciones se leen como una lista de tres anotaciones | «using the corpus annotation of TV audio apart from live speech, the speech of the people present» |
+| «Four AudioSet taggers separate live-speech clips from clips with neither speech nor TV with an AUROC…» (resumen) | Dos «with» seguidos, no se lee de corrido | «Between live-speech clips and clips with neither speech nor TV audio, four AudioSet taggers reach an AUROC of at least 0.93» |
+| «No threshold removes what remains» (cierre de RQ2) | «What remains» no tiene referente | Sale. La oración siguiente dice qué queda |
+| «the target definition accounts for nearly all the false alarms left at the oracle threshold, because the detectors respond to TV speech as they do to live speech» (cierre de RQ3) | Falso para WebRTC VAD (42 % de falsas alarmas en el fondo) y exagerado, el AUROC L/TV es mayor que 0,5 | Se restringe a los etiquetadores y «almost as they do» |
+| «hides three causes of error» (conclusión) | No las tres actúan en cada detector | «hides causes of error that call for different remedies» |
+| «which no detector separates from live speech» (conclusión) | Con AUROC de 0,58 a 0,71 separan algo | «separates well» |
+| «pipeline steps and output structure can move…» (conclusión, tercer control) | «Output structure» no tiene referente | «a rescaling step in the pipeline or a clip-level output» |
+
+## Imagen del problema al final de cada sección, v2
+
+Igual que en el v1. La línea se sostiene. Lo que se perdía eran referentes y términos, no el orden.
