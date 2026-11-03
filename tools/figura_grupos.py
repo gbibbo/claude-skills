@@ -4,7 +4,7 @@ Uso: python -I figura_grupos.py <tools/salida/partes.csv> <carpeta de figuras>
 
 Lee la salida de analisis_partes.py. Para cada detector toma su mejor umbral bajo la etiqueta de
 voz en vivo (tasa_<grupo>_en_umax_cmf). Escribe grupos.pdf y grupos.png. Los términos son los del
-glosario del v1 (live-speech, TV-only, background clips).
+glosario de docs/ESQUEMA.md (live-speech, TV y background clips, positive rate, oracle threshold).
 """
 import sys
 from pathlib import Path
@@ -21,7 +21,7 @@ NOMBRES = [("webrtc", "WebRTC VAD"), ("silero", "Silero VAD"), ("whisper_tiny", 
 # Paleta categórica validada con el script de la skill dataviz (orden fijo). La forma del
 # marcador repite la identidad para la impresión en gris.
 GRUPOS = [("background", "Background clips", "#2a78d6", "o"),
-          ("tv", "TV-only clips", "#eb6834", "s"),
+          ("tv", "TV clips", "#eb6834", "s"),
           ("viva", "Live-speech clips", "#1baf7a", "^")]
 
 
@@ -46,7 +46,7 @@ def main():
     for y in (5.5, 3.5):  # separa VAD, recognisers y taggers
         ax.axhline(y, color="#e4e3dd", lw=0.6, zorder=0)
     ax.set_xlim(-2, 102)
-    ax.set_xlabel('Clips answered "speech" at the best threshold (%)')
+    ax.set_xlabel("Positive rate at the oracle threshold (%)")
     ax.grid(axis="x", color="#ecebe6", lw=0.5)
     ax.set_axisbelow(True)
     for lado in ("top", "right"):
