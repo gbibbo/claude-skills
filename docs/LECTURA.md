@@ -52,3 +52,47 @@ Se leyeron solas todas las oraciones del resumen y de la introducción, y las de
 - «Separating live from TV speech requires source information» es más fuerte que lo que muestran los datos. Pasa a «calls for».
 - «Silero VAD … stays at 50.0%» no dice el referente. Se agrega que es la BA del clasificador que dice voz siempre.
 - «So, for RQ1, … separate live speech» no dice de qué. Se agrega «from background clips».
+
+## v2, pasada «Una idea, un lugar»
+
+Compilación 3 (corrida 41667931254), cuatro páginas, referencias desde la cuarta. Se listaron las ideas del texto con cada lugar donde aparecen.
+
+| Idea | Dónde aparece | Dónde queda y qué se hace |
+| --- | --- | --- |
+| El F1 del clasificador que dice voz siempre crece con la proporción de positivos | Intro 2 y otra vez como razón en 3.2 | Queda en la intro, que lo demuestra. En 3.2 pasa a una remisión, «unlike its F1 (Sec. 1)» |
+| El umbral oráculo maximiza la BA en los mismos fragmentos | Se define en la intro 4 y se vuelve a justificar en 3.2 («no threshold reaches a higher BA on the same clips») | Queda la definición en la intro. 3.2 dice solo que es un techo que ningún sistema desplegado conoce |
+| El umbral validado no usa etiquetas de la sesión evaluada | 3.2, y otra vez en 4.2 como frase de apertura | Queda en 3.2. 4.2 abre con lo que recupera |
+| El umbral elegido en las otras sesiones, antes de tener nombre | Intro 5, RQ2, trabajo relacionado RQ2, 3.2 | Se nombra «cross-validated threshold» en la intro 5, y las demás menciones pasan a ser remisiones que agregan algo (qué pide, cómo se calcula) |
+| Los valores de BA de la tabla | 4.2 repetía entre paréntesis 71,1, 71,9, 56,9, 74,9, 74,4 y 74,3 | Salen del texto. Quedan las pérdidas y las ganancias con su intervalo, que la tabla no tiene |
+| La respuesta a RQ2 | «So, for RQ2» y la conclusión decían casi la misma oración | La de 4.2 pasa a decir qué muestra sobre el mecanismo (el umbral por defecto falla donde el pipeline o una salida por fragmento corre los puntajes). La conclusión resume |
+| Las dos definiciones difieren solo en los fragmentos de TV | Intro 4 y final de 4.2 | En 4.2 es la premisa de una inferencia y queda como cláusula breve, que la regla de cada enunciado pide |
+| Solo cuatro umbrales de Silero VAD caen en su rango | 3.1, 4.1 y 4.2 | Queda explicado en 3.1. En 4.1 y 4.2 entra solo como premisa breve de dos inferencias distintas (el área subestimada y el intervalo ancho) |
+
+## v2, pasada «Cada enunciado se explica a sí mismo»
+
+| Lugar | Enunciado | Qué le faltaba | Qué se hace |
+| --- | --- | --- | --- |
+| Intro 2 | «That baseline's F1 depends only on the share of positive clips» | El porqué | «has a recall of one and a precision equal to the share of positive clips, so its F1 is…» |
+| Intro 2 | «an uninformative classifier maximises F1 by labelling every example positive [9]» | El porqué estaba en Lipton | Se escribe en la oración. Su precisión no cambia con lo que etiqueta y su recall crece con cada positivo |
+| Intro 4 | «Responses to TV speech labelled negative … lower the AUROC between live-speech and TV clips» | Por qué baja ese AUROC | Primero se dice que la voz de la TV sube los puntajes de esos fragmentos hacia los de la voz en vivo |
+| Trab. rel. RQ1 | mAP «which does not isolate speech» | Por qué no la aísla | «which averages speech with hundreds of other classes» |
+| Trab. rel. RQ2 | «a threshold fixed in training can be misplaced in deployment» | La condición, que las proporciones cambien | Se agrega |
+| Trab. rel. RQ3 | «figures that conflate discriminability with responses to TV speech» | Por qué las mezcla | Una cifra sobre todos los fragmentos cuenta igual un error en TV que uno en fondo |
+| 3.1 | El AUROC de un detector con un solo punto es su BA | La cuenta | $(1 + \mathrm{TPR} - \mathrm{FPR})/2$ |
+| 3.2 | Se adopta 0,5 también para los etiquetadores | Por qué | Porque sus puntajes también son probabilidades |
+| 4.1 | «400 frames» | De dónde salen | «400 frames of 10 ms» |
+| 4.2 | El intervalo de Silero VAD incluye el cero «because of its four usable thresholds» | Cómo pocos umbrales ensanchan el intervalo | Con cuatro umbrales, el elegido en otras sesiones puede caer lejos del mejor para la sesión evaluada |
+| Conclusión | «only a low value there shows that the scores lack speech information» | Por qué solo ahí | Fuera de esos fragmentos un AUROC bajo puede venir de responder a voz que la definición etiqueta negativa |
+
+## v2, pasada «El lenguaje del área»
+
+Leído antes `redactar-articulo/referencias/ejemplo_erclm_v6_v7.md`. Para cada oración del resumen y de la introducción se preguntó qué concepto expresa y si usa el término del área.
+
+- «To find out why» pasa a «To identify the causes». «shows which remedy» pasa a «identifies the remedy». «apart from» pasa a «separately from».
+- «without labelled recordings from the home» pasa a «without in-domain training» en el resumen.
+- «mix discriminability with» había pasado a «conflate» en el v2, y queda.
+- «a matter of target definition» había salido en el v2 por «stem from the target definition».
+- «usable thresholds» es una etiqueta propia que no se definió. Pasa a «the four thresholds inside its score range».
+- El resto ya usa los términos del glosario y del área (discriminability, threshold-independent, all-positive baseline, false alarm, cluster bootstrap, leave-one-session-out). No se encontró un verbo de todos los días en lugar de un predicado preciso en las afirmaciones de los resultados.
+
+**Imagen al final de cada sección (v2).** Igual que en el v1. Lo que cambia es que la intro deriva las tres causas antes de nombrarlas y que los resultados ya no vuelven a explicar las huellas que la intro dio.
