@@ -30,13 +30,13 @@ Cuatro páginas de cuerpo a 10 pt (sin `\ninept`, como el esqueleto del kit), oc
 
 | Sección | Columnas previstas | Columnas reales en el PDF |
 | --- | --- | --- |
-| Título y resumen | 0,6 | se completa al compilar |
-| Introducción | 1,3 | |
-| Trabajo relacionado | 0,6 | |
-| Método | 1,3 | |
-| Resultados, con tabla y figura | 3,0 | |
-| Conclusión | 0,6 | |
-| Total | 7,4 | |
+| Título y resumen | 0,6 | 0,6 en el v5 |
+| Introducción | 1,3 | 1,6 |
+| Trabajo relacionado | 0,6 | 0,8 |
+| Método | 1,3 | 1,4 |
+| Resultados, con tabla y figura | 3,0 | 3,0 |
+| Conclusión | 0,6 | 0,6 |
+| Total | 7,4 | 8,0, sin margen. El v1 se pasaba unas 4 líneas y el v3 unas 18 |
 
 ## Cifras del cuerpo
 

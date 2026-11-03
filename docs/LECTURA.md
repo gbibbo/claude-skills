@@ -132,3 +132,22 @@ El cuerpo del v3 se pasa unas 18 líneas a la página 5. Se recorta en el orden 
 | Leyenda de la tabla | Ver revisor apurado | 2 |
 | Resumen de 182 a unas 170 palabras | Cláusulas secundarias | 1,5 |
 | Figura de 1,95 a 1,75 pulgadas de alto (`tools/figura_grupos.py`, salida `grupos_v4.pdf`) | Ocho filas se leen igual | 1,5 |
+
+Resultado en el v4 (corrida 41669494267). El cuerpo entra en cuatro páginas y las referencias empiezan en la página 4.
+
+## v4. Lectura propia de corrido (sección 5 de la skill)
+
+El PDF entero, sin la pregunta de una pasada, como un revisor exigente y como Gabriel.
+
+| Lugar | Qué encontró | Por qué pasó | Qué se hizo en el v5 |
+| --- | --- | --- | --- |
+| Título y cierre de RQ3 | «Television speech… limits» y «they respond to TV speech almost as they do to live speech». Los datos muestran que el audio de la TV sube los puntajes (AUROC TV/B de 0,71 a 0,85) y que el 46 a 48 % de los fragmentos de TV dispara, contra el 83 a 90 % de los de voz en vivo. Que la causa sea la voz de la TV es la conjetura de 4.3, y «almost as» no se sostiene sin ella | Se escribió desde el encuadre de la tercera causa y no desde lo que muestra la medida | «Television audio» en el título. El cierre de RQ3 dice que el audio de la TV sube los puntajes y que ningún umbral separa los dos grupos |
+| Trabajo relacionado, RQ2 | De la recomendación de Silero se salta a Saerens sin decir qué problema estudió Saerens | Falta el paso, que quedó suelto cuando el largo sacó la oración de Lipton | «A threshold suited to one class distribution need not suit another» |
+| Abordaje | Una oración de unas 50 palabras con BA, el baseline, los tres umbrales y la definición del validado | Dos ideas en una oración | Se parte en dos |
+| Resumen | «one metric», «separates from live speech» | Registro y referente (fragmentos contra voz) | «a single metric», «from live-speech clips» |
+| 4.1 | «The four taggers reach from 0.934…» | Predicado mal armado | «range from» |
+| Figura 1 | En el v4 se imprime arriba de la columna izquierda de la página 4, en medio del cierre de RQ2 y antes del párrafo de RQ3 que la presenta | Flotante antes de su párrafo | La leyenda ya definía sus términos. En el v5 LaTeX la pasó a la columna derecha, después de RQ3 |
+
+## v5, corrida 41670381696. Lectura de control
+
+Leído de corrido en las imágenes de página. El cuerpo termina en la última línea de la página 4 y las referencias empiezan en la 5. La figura se imprime después del texto de RQ3. No se encontró dónde volver atrás, qué no entender ni qué no creer. Lo que queda está en `docs/REVISION.md`.
