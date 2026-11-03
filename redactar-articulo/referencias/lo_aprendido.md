@@ -99,6 +99,7 @@ Indicación de Gabriel del 26 de octubre, después de que un borrador usara como
 5. **Una cita como apoyo de una interpretación** dice qué mostró el trabajo citado y en qué se parece a lo nuestro, o remite con glosa a la sección donde se contó.
 6. **Cada afirmación atribuida a un trabajo se verifica contra su fuente primaria** (el artículo, su repositorio o su página oficial) antes de escribirla, con la cita textual o el lugar exacto, en `docs/CITAS_v<N>.md`. El bibtex sale de la fuente (DOI, arXiv, DBLP), nunca de memoria. Lo que no se verifica no se escribe y queda como `\todo{}`. Nunca se inventa una cita. Un subagente puede juntar la evidencia, pero no cuenta como revisión. Agregado el 27 de octubre. Por qué. En la prueba desde cero, verificar corrigió cuatro afirmaciones y sacó dos que no tenían respaldo.
 7. **Doble ciego.** Un trabajo propio o de coautores se cita en tercera persona como cualquier otro, y la ficha dice cuáles son. El código propio se ofrece con un enlace anónimo.
+8. **Cada enunciado se sostiene sin la referencia.** La cita prueba que el enunciado es verdadero, no lo explica. Si para entender por qué algo es así hay que abrir el trabajo citado, la razón se escribe en la oración y la cita queda como evidencia. Indicación de Gabriel del 3 de noviembre de 2026, sobre «unlike frame-level voice activity detection [2, 3]» en el v9 de ERC-LM.
 
 ## Las partes y los términos
 
