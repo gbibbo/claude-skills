@@ -96,3 +96,25 @@ Leído antes `redactar-articulo/referencias/ejemplo_erclm_v6_v7.md`. Para cada o
 - El resto ya usa los términos del glosario y del área (discriminability, threshold-independent, all-positive baseline, false alarm, cluster bootstrap, leave-one-session-out). No se encontró un verbo de todos los días en lugar de un predicado preciso en las afirmaciones de los resultados.
 
 **Imagen al final de cada sección (v2).** Igual que en el v1. Lo que cambia es que la intro deriva las tres causas antes de nombrarlas y que los resultados ya no vuelven a explicar las huellas que la intro dio.
+
+## v3, pasadas «El revisor apurado» y «El largo»
+
+Compilación 4 (corrida 41668929932), cuatro páginas, referencias desde la mitad de la columna derecha de la cuarta.
+
+**El revisor apurado.** Se leyeron solo el título, el resumen, la introducción, la tabla, la figura y la conclusión, con las primeras oraciones de `GENERO.md` al lado.
+
+| Lugar | Qué ve ese lector | Problema | Por qué | Qué se hace |
+| --- | --- | --- | --- | --- |
+| Título | La pregunta, el objeto y el escenario en 11 palabras | Ninguno | | Queda |
+| Resumen, 1 | La tarea, el escenario y la propiedad de los detectores | «detect speech … without in-domain training» en presente afirma que lo hacen, cuando el artículo trata justamente de cuánto lo hacen | Se recortó el «can» por largo | Vuelve «can detect» |
+| Resumen, 3 | El benchmark | «whether or not TV audio was labelled speech» se lee dos veces | Doble negación implícita | «whatever the label of TV audio» y «On recordings of one home» al principio, que sitúa |
+| Resumen, 6 | El umbral validado | «other sessions» sin decir de qué | Se recortó «recording» | Vuelve «other recording sessions» |
+| Resumen, 8 | El cierre | «where the label does not depend on the TV» no dice dónde | Compresión | «on clips whose label does not depend on the TV» |
+| Intro 2 | El F1 trivial | «when 94.5% of the clips are positive» cuelga solo de la segunda cifra y la primera queda sin su proporción | Se agregó la cuenta en el v3 sin rehacer la oración | Cada F1 con su proporción, 67,5 y 94,5 % |
+| Conclusión, control 3 | | «compare it» no dice si «it» es el detector o la BA | Pronombre | «compare that BA» |
+
+Lo que ese lector se lleva. Ocho detectores parecen triviales en una casa con TV. Los etiquetadores sí separan la voz en vivo, el umbral por defecto les cuesta a tres y se corrige con otras sesiones, y lo que queda es la TV. Antes de comparar detectores conviene medir donde la etiqueta no depende de la definición. La tabla y la figura se entienden con su leyenda.
+
+**El largo.** El v3 entra en cuatro páginas con lugar de sobra en la cuarta. No hace falta recortar. Se revisó si algo no mueve el argumento. Los detalles de WebRTC VAD (decisión cada 10 ms) sostienen la cuenta de las falsas alarmas, los de Silero VAD y AST sostienen las causas de 4.2, y los del corpus sostienen los límites. Nada sale.
+
+El resumen tiene 177 palabras contra un tope provisorio de unas 170. Se recortó lo que no quitaba exactitud. Lo que queda es una oración por hallazgo, y bajar más obliga a sacar la definición de «live speech» o la del grupo de TV, que el resumen necesita para ser autocontenido. Va a `docs/PREGUNTAS.md`.
