@@ -1,0 +1,39 @@
+name: paper
+
+# Plantilla de la skill redactar-articulo. Copiar a .github/workflows/paper.yml del repo del artículo.
+# Compila cada paper/*.tex en cada cambio, sin LaTeX local, y guarda en el artefacto paper-pdf los PDF,
+# una imagen por página y el texto por página, para leer el PDF y controlar el largo.
+# Se baja con: gh run download <id> -n paper-pdf -D <carpeta>
+on:
+  push:
+    paths: ["paper/**", ".github/workflows/paper.yml"]
+  workflow_dispatch:
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: xu-cheng/latex-action@v3
+        with:
+          root_file: "*.tex"
+          working_directory: paper
+      - name: Páginas en imagen y en texto
+        run: |
+          sudo apt-get update -qq >/dev/null
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          mkdir -p pages
+          for t in paper/*.tex; do
+            v=$(basename "$t" .tex)
+            f="paper/$v.pdf"
+            [ -f "$f" ] || continue
+            echo "$v: $(pdfinfo "$f" | grep Pages)"
+            pdftoppm -r 80 -png "$f" "pages/$v"
+            pdftotext -layout "$f" "pages/$v.txt"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paper-pdf
+          path: |
+            paper/*.pdf
+            pages/
