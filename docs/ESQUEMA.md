@@ -28,13 +28,13 @@ No son etapas del detector. Son los tres elementos de los que depende que una de
 
 | Sección | Columnas previstas | Columnas reales en el PDF |
 | --- | --- | --- |
-| Título y resumen | 0,5 | se completa al compilar |
-| Introducción | 1,1 | |
-| Trabajo relacionado | 0,6 | |
-| Método | 1,3 | |
-| Resultados, con tabla y figura | 3,0 | |
-| Conclusión | 0,5 | |
-| Total | 7,0 de 8 | |
+| Título y resumen | 0,5 | 0,6 en el v5 |
+| Introducción | 1,1 | 1,4 |
+| Trabajo relacionado | 0,6 | 0,8 |
+| Método | 1,3 | 1,4 |
+| Resultados, con tabla y figura | 3,0 | 2,9 |
+| Conclusión | 0,5 | 0,5 |
+| Total | 7,0 de 8 | 7,6 de 8, las referencias empiezan en la cuarta página |
 
 ## Cifras del cuerpo
 

@@ -118,3 +118,14 @@ Lo que ese lector se lleva. Ocho detectores parecen triviales en una casa con TV
 **El largo.** El v3 entra en cuatro páginas con lugar de sobra en la cuarta. No hace falta recortar. Se revisó si algo no mueve el argumento. Los detalles de WebRTC VAD (decisión cada 10 ms) sostienen la cuenta de las falsas alarmas, los de Silero VAD y AST sostienen las causas de 4.2, y los del corpus sostienen los límites. Nada sale.
 
 El resumen tiene 177 palabras contra un tope provisorio de unas 170. Se recortó lo que no quitaba exactitud. Lo que queda es una oración por hallazgo, y bajar más obliga a sacar la definición de «live speech» o la del grupo de TV, que el resumen necesita para ser autocontenido. Va a `docs/PREGUNTAS.md`.
+
+## v4, lectura propia antes de entregar (sección 5)
+
+Compilación 5 (corrida 41669595816). Lectura entera, de corrido, sin pregunta fija. El veredicto está en `docs/REVISION.md`. Encontró dos defectos que las pasadas no habían visto.
+
+| Lugar | Problema | Por qué pasó | Qué se hace |
+| --- | --- | --- | --- |
+| 4.2, segundo párrafo | «The causes differ» usa «causes», el nombre de las tres partes, para los orígenes de las pérdidas de umbral. Un término nombra dos cosas | El párrafo se escribió en el v1, antes de que la intro fijara «causes of error» como término | «The losses have different origins» |
+| 4.2, primera oración | «their errors must come from the other two causes» es falso al pie de la letra, porque el AUROC de los etiquetadores no es 1 y algo de error de separación queda | Se escribió como inferencia lógica y no como lo que dicen los datos | «most of their errors come from the other two causes» |
+
+Compilación 6 (corrida 41670270057) dio el v5. Se releyeron las páginas 3 y 4, donde están los cambios y donde termina el cuerpo. El cuerpo entra en cuatro páginas y la quinta tiene solo referencias. Una lectura completa ya no encuentra dónde volver atrás ni qué no creer. Lo que queda abierto está en `docs/REVISION.md`.
