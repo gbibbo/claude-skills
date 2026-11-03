@@ -5,6 +5,10 @@
 \usepackage[hidelinks]{hyperref}
 
 \newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+% Las filas fijas de la tabla, con el \input primitivo, que se puede usar dentro de un tabular.
+\makeatletter
+\newcommand{\filas}{\@@input figs/tabla.tex }
+\makeatother
 
 \title{What limits off-the-shelf speech detectors in a home with a television?}
 \name{Anonymous authors}
@@ -213,7 +217,7 @@ single operating point. $^\ddagger$Pipeline changes the scale of the scores (Sec
 \cmidrule(lr){2-2}\cmidrule(lr){3-5}\cmidrule(l){6-7}
 Detector & L/B & Default & Cross-val. & Oracle & L/TV & BA$^{+}$ \\
 \midrule
-\input{figs/tabla.tex}
+\filas
 \bottomrule
 \end{tabular}
 \end{table}
