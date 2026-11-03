@@ -40,11 +40,10 @@ speech detection, voice activity detection, audio tagging, domestic audio, evalu
 \section{Introduction}
 \label{sec:intro}
 
-In a living room with a television (TV), speech comes both from the people present and from the
-TV, among other household sounds~\cite{foster2015chimehome}. Systems that respond to spoken
-commands must not take TV speech as a command~\cite{ding2020personalvad, mallidi2018device,
-papayiannis2018media}, a requirement that other applications do not share. Whether TV speech is a
-positive therefore depends on the application, and an evaluation of speech detection has to fix a
+Home devices that respond to spoken commands must act on the speech of the people in the room and
+not on speech from a television (TV)~\cite{ding2020personalvad, mallidi2018device,
+papayiannis2018media}. Other applications do not share this requirement, so whether TV speech is a
+positive depends on the application, and an evaluation of speech detection has to fix a
 \emph{target definition}. Several kinds of off-the-shelf models can serve as the speech detector.
 Voice activity detectors (VADs) such as WebRTC VAD~\cite{wiseman_pywebrtcvad} and Silero
 VAD~\cite{silero2024vad} output frame-wise speech decisions or probabilities, speech recognisers
@@ -310,9 +309,9 @@ TV clips and stem from the target definition.
 
 The eight detectors fail to clearly exceed the all-positive baseline for different reasons, and
 each reason calls for its own remedy. For RQ1, the decision-only detectors lack discriminability
-and would need another detector or aggregation rule, whereas the taggers do not. For RQ2, E-PANNs
-and AST need only a threshold chosen on other sessions of the same home, while for Silero VAD the
-benefit of such a threshold remains uncertain. For RQ3, the false alarms that the taggers keep with
+and would need another detector or aggregation rule, whereas the taggers do not. For RQ2, a threshold chosen on other
+sessions of the same home corrects the threshold of E-PANNs and AST, while for Silero VAD its
+benefit remains uncertain. For RQ3, the false alarms that the taggers keep with
 TV audio labelled negative need source information rather than a better detector.
 
 These answers give three checks for evaluating speech detectors where the positive class is
