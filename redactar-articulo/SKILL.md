@@ -129,6 +129,10 @@ Quien entrega lee el PDF entero, de corrido, como lo leería un revisor exigente
 4. Se escribe una versión nueva en un archivo nuevo, y se repiten las pasadas.
 5. En el mismo turno, la lección va a `referencias/indicaciones_gabriel.md`, con fecha y porqué, y si cambia cómo se trabaja, también a este plan.
 
+## 7. Con evidencia nueva sobre un borrador vigente
+
+Cuando Gabriel pide sumar resultados a un borrador cuyo estilo ya se trabajó con él, se parte de la versión vigente en un archivo nuevo y se conservan su estilo, sus partes y sus preguntas. Lo nuevo entra en ellas, con un esquema escrito solo de lo que cambia, y no abre secciones propias si cabe en una parte que ya existe. Para entrar en el límite de páginas se recorta lo que no mueve el argumento y pasa al apéndice, nunca lo que el lector necesita para seguir. Después siguen las pasadas de la sección 3 sobre el PDF entero y la lectura propia antes de entregar. Por qué. El 3 de noviembre de 2026 Gabriel pidió actualizar el v8 de ERC-LM con la búsqueda de prompts y un segundo modelo, manteniendo el estilo del borrador.
+
 ## Lo que hay en la carpeta
 
 - `referencias/proceso_erclm.md` cuenta cómo fueron las vueltas del artículo de ERC-LM, del v5 al v7.
