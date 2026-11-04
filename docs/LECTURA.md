@@ -227,3 +227,39 @@ La sesión que coordina corrió el jurado y los dos lectores en frío sobre el v
 **Lo que no se adopta.** Analizar las pérdidas de voz en vivo, probar la clase Television de AudioSet, sumar intervalos a la tabla o pruebas de significación. Son contenido nuevo. La conclusión ya limita su última oración a las falsas alarmas.
 
 **Lo que cambió en el esquema.** RQ3 pasa de dónde caen las falsas alarmas a si el audio de la TV sube los puntajes tanto que ningún umbral separa los fragmentos con TV de los de voz en vivo. El método de RQ3 dice su requisito, comparar grupos de tamaños muy distintos.
+
+## Vuelta 2 de la evaluación externa (v14)
+
+La sesión que coordina corrió el jurado y los dos lectores en frío sobre el v14 (`docs/EVALUACION_v14.md`). El jurado pasó y de los cuatro problemas de la pasada del lector apurado quedó uno, el primero. Los dos lectores se llevan conclusiones más fuertes que el registro, y las dos vienen del resumen.
+
+**La causa común.** En la vuelta 1 se corrigió que el resumen dijera la interpretación en lugar de la medida. Quedó otra forma del mismo problema. Al apretar el resumen hasta 170 palabras se cayeron las premisas que limitan cada afirmación (que el AUROC de los detectores de solo decisiones es de un punto, que la pérdida de AST viene del reescalado del benchmark, que L/TV está por encima del azar). Cada oración era verdadera para quien leyó el cuerpo y más fuerte para quien no. La pasada del revisor apurado la hice yo, sabiendo lo que el resumen quería decir. Esta vez, antes de compilar, se leyeron el resumen, el epígrafe de la tabla, las preguntas y la conclusión solos, oración por oración, al lado de lo que dice el cuerpo (tabla al final).
+
+| Síntoma | Causa | Qué se hace |
+| --- | --- | --- |
+| 1. Los otros cuatro detectores «discriminate poorly» | El resumen nombraba la mala discriminación como primera causa y dos oraciones después decía que los otros detectores «separate them less well». Juntas se leen como mala discriminación, y el registro (R1.2, R1.3) no lo permite para un AUROC de un punto ni para el 0,801 de Silero VAD, probablemente subestimado | El resumen dice que los VAD y los Whisper ofrecen demasiado pocos puntos de operación para juzgar su discriminación, que es lo que el método sostiene para los cuatro. La conclusión dice que sus decisiones separan mal y que un solo punto no distingue mala discriminación de un punto de operación mal ubicado |
+| 2. El umbral por defecto de AST como falla del detector | El resumen decía «For two taggers the default threshold costs about 18 points» y la pérdida de AST viene del reescalado del benchmark (R2.2). La premisa estaba en el cuerpo y en la conclusión, no en el resumen | «For two taggers, one with benchmark-rescaled scores». La respuesta a RQ2 y la conclusión dicen «through the benchmark's rescaling» |
+| 3. «no threshold separates TV clips from live-speech clips» | La frase absoluta resumía una del cuerpo que es más precisa, «No threshold can then detect most live speech without many false alarms on TV clips». Con L/TV de 0,64 a 0,71 los puntajes separan algo, por encima del azar. R3.5 sostenía la frase fuerte sin cotejarla con la tabla | RQ3 pasa a «How far does TV audio raise the detectors' scores toward those of live speech?». La respuesta y la conclusión dicen que los puntajes separan los fragmentos con TV de los de voz en vivo «only weakly», como el resumen y el epígrafe. La oración precisa del cuerpo se queda. R3.5 se marca refutado |
+| 4. La nota † de la tabla parece un error | La nota comprimió «its AUROC between two groups equals its BA between them» en «AUROC equals BA», y la BA de la tabla cuenta los fragmentos con TV como negativos, así que no coincide con el AUROC entre voz en vivo y fondo | «at a single operating point, so the BA columns coincide and AUROC equals BA between the same two groups» |
+| 5. El segundo control es denso y discute un control que el artículo no propone | La cláusula «not by a high AUROC beside a low BA» venía del control del v13 que la vuelta 1 refutó. Era el diario de cómo se llegó y no el control | «Judge a default threshold by its BA gap to the oracle threshold, because only a large gap points to a threshold that other labelled sessions can re-estimate» |
+| 6. «poor discrimination» se lee como discriminación entre voz en vivo y TV | La vuelta 1 sacó el objeto («of speech from other sounds») para ahorrar palabras | «poor discrimination of speech from household sounds» |
+| 7. Referentes del resumen (los 18 puntos, «recovers», «the best threshold», «the other detectors») | El ahorro de palabras quitó el referente de la cifra y el nombre de los otros detectores | «against the best threshold», que separa ese umbral del elegido en otras sesiones. Los otros detectores se nombran («the voice activity detectors and Whisper models»). «recovers» queda, porque el umbral validado llega a medio punto del oráculo (R2.3). El criterio del mejor umbral y su conjunto de negativos los define el epígrafe de la tabla, y no caben en el resumen |
+| 8. La respuesta de RQ2 en la conclusión no dice lo de Silero VAD ni lo de PANNs | La conclusión resumía solo a los dos etiquetadores | La conclusión suma que el umbral validado recupera la pérdida de Silero VAD con un intervalo que incluye el cero. Lo de PANNs y PaSST queda en el cuerpo (cambian menos de tres puntos), porque la conclusión no repite cifras y no son parte de la respuesta |
+
+**Lo que se perdió y por qué se acepta.** El resumen ya no dice que las falsas alarmas no piden mejor discriminación entre voz y sonidos de la casa, ni la tasa de 3 % o menos en el fondo. Las dos cosas se siguen de la cuarta oración, que da el AUROC de 0,93 o más, y están en la conclusión y en el cuerpo. Hicieron falta las palabras para las premisas que limitan las afirmaciones.
+
+**El resumen, el epígrafe, las preguntas y la conclusión, al lado del cuerpo.** Se leyeron solos, como los leen los lectores en frío.
+
+| Texto para el lector apurado | Lo que dice el cuerpo | ¿Dice más? |
+| --- | --- | --- |
+| Resumen, «Its accuracy conflates poor discrimination of speech from household sounds, a misplaced threshold and responses to the TV» | Introducción, tres puntos donde entra el error | No |
+| Resumen, «whereas the voice activity detectors and Whisper models offer too few operating points to judge their discrimination» | Método, un solo punto no separa discriminación de punto de operación. 4.1, el 0,801 de Silero VAD probablemente subestimado | No. Dice menos que «their decisions separate … poorly», que queda para la conclusión |
+| Resumen, «For two taggers, one with benchmark-rescaled scores, the default threshold costs about 18 balanced-accuracy points against the best threshold, which a threshold selected on other recording sessions recovers» | 4.2, 19,2 y 18,0 puntos frente al oráculo, AST por la softmax, el umbral validado a medio punto del oráculo | No |
+| Resumen, «classify as speech about half of the TV clips without live speech, and separate them only weakly from live-speech clips» | 4.3, 46 a 48 % y L/TV de 0,64 a 0,71 | No |
+| Resumen, «These false alarms call for a cue that separates live speech from TV audio» | 4.3, «Separating the two requires information about the source of the sound» | No |
+| Epígrafe, † | Método, AUROC igual a BA entre los mismos dos grupos | No |
+| RQ3 | Pregunta abierta, sin respuesta adelantada | No |
+| Conclusión, RQ1 | 4.1 y método | No |
+| Conclusión, RQ2 | 4.2, con el intervalo de Silero VAD | No |
+| Conclusión, RQ3 | 4.3, «only weakly» | No |
+| Conclusión, «not for better discrimination of speech from household sounds» | 4.1 (los etiquetadores discriminan) y 4.3 | No. Vale para las falsas alarmas en la TV |
+| Controles 1 a 3 | 4.1, 4.2 y 4.3, aplicados fila por fila en C2 del registro | No |
