@@ -172,3 +172,13 @@ Antes de leer el PDF se releyeron las introducciones de 2302.10014 y 2602.06823 
 | 4.1, respuesta | «another rule for aggregating frames» | | «another frame aggregation rule» |
 
 Los nombres de las partes se mantienen. «Discrimination» es el término de la teoría de detección de señales para lo que mide el AUROC, «decision threshold» es el del área y «speech source» nombra lo que falta en los puntajes, la información sobre de dónde viene la voz, que es el término de los trabajos citados (fuente, dispositivo, medios).
+
+## Pasada 8, el revisor apurado (v8)
+
+Se leyeron solo el título, el resumen, la introducción, la figura con la tabla y la conclusión del PDF del v8, y antes las primeras oraciones reales de `docs/GENERO.md`.
+
+- **Primera oración del resumen.** Sitúa la tarea con su término, dice dónde importa y qué exige, sin cifras y sin un «may». Tiene 27 palabras, dentro del 80 % central del género (de 15 a 29). Se queda.
+- **Segunda oración del resumen.** Tenía 39 palabras y una lista de tres causas larga con su aposición al final. Un revisor la tiene que leer dos veces. *Causa.* Se le sumaron en pasadas anteriores «that the application excludes» y «three sources of error with different remedies», cada uno por un buen motivo, y la oración creció sin rearmarse. Con la primera oración que ya dice que un dispositivo de órdenes debe rechazar la voz de la TV, «that the application excludes» sobra. *Se hace.* «When an off-the-shelf detector errs there, its accuracy conflates poor discrimination of speech from other sounds, a misplaced threshold and responses to TV speech, although each calls for a different remedy.» Treinta y una palabras y un solo referente para «each».
+- **Lo que se lleva el revisor.** Del resumen, que los etiquetadores discriminan, que su umbral por defecto puede estar mal y otras sesiones lo corrigen, y que sus falsas alarmas caen en la TV. De la conclusión, las mismas tres respuestas sin cifras y tres controles. Resumen y conclusión dicen lo mismo con la misma fuerza.
+- **¿Suena a un colega?** Sí. Las aperturas no explican lo que el lector sabe, citan desde la primera oración de la introducción y la primera oración del resumen afirma algo preciso.
+- **Algo que la pasada vio en el PDF.** El cuerpo del v8 pasa a la página 5 por unas tres líneas, y hay una línea corta («provide.»). Va a la pasada del largo.
