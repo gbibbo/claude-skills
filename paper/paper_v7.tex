@@ -1,0 +1,159 @@
+% v7. Pasada de cada enunciado se explica a sí mismo sobre el v6 (docs/LECTURA.md, pasada 6).
+\documentclass{article}
+\newif\ifspconf
+\IfFileExists{spconf.sty}{\spconftrue}{\spconffalse}
+\ifspconf
+  \usepackage{spconf}
+\else
+  \usepackage[letterpaper,textwidth=7.12in,textheight=9.4in,columnsep=0.24in]{geometry}
+  \AtBeginDocument{\twocolumn}
+  \providecommand{\name}[1]{\author{#1}}
+  \providecommand{\address}[1]{}
+  \newenvironment{keywords}{\noindent\textbf{Index Terms.}}{}
+  \date{}
+\fi
+\usepackage{amsmath,amssymb,graphicx,booktabs,url,xcolor}
+\usepackage[hidelinks]{hyperref}
+
+\newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\makeatletter
+\newcommand{\filas}[1]{\@@input #1 }
+\makeatother
+
+\title{Why Do Off-the-Shelf Speech Detectors Err in a Home with a Television?}
+\name{Anonymous authors}
+\address{Anonymous institution}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+In a home, a speech detector must separate the live speech of the people present from household sounds and, for voice-controlled devices, from television (TV) speech. When an off-the-shelf detector errs there, its accuracy does not show whether its scores fail to discriminate speech from other sounds, its threshold is misplaced or it responds to TV speech that the application excludes, three errors with different remedies. We separate them by reanalysing a public benchmark of eight detectors on a living-room corpus that annotates live and TV speech separately. The four AudioSet taggers discriminate live speech from household sounds better than the voice activity detectors and Whisper models, with an AUROC of at least 0.93. For two taggers the default threshold is misplaced, and one selected on other recording sessions raises balanced accuracy from about 56\% to 74\%. At the oracle threshold, nearly all the taggers' false alarms fall on TV clips without live speech, which their scores separate poorly from live-speech clips. Removing them calls for information about the source of the speech, not for a better detector.
+\end{abstract}
+
+\begin{keywords}
+Voice activity detection, audio tagging, domestic audio, television, evaluation
+\end{keywords}
+
+\section{Introduction}
+\label{sec:intro}
+
+Before a voice-controlled device interprets a command or a speech recogniser transcribes a conversation, a speech detector usually selects the audio that contains speech \cite{ding2020personalvad,dinkel2021vad}. Several kinds of model can serve as that detector without retraining for the domain where it runs. Voice activity detectors (VADs) are designed for it \cite{silero2024vad,wiseman_pywebrtcvad}, a speech recogniser marks the regions it transcribes \cite{radford2023whisper}, and audio taggers trained on AudioSet \cite{gemmeke2017audioset} output the probability of its speech classes \cite{kong2020panns,singh2023epanns,gong2021ast,koutini2022passt}. Homes are a hard domain for these off-the-shelf detectors, because the speech of the people present overlaps with household sounds and with the audio of a television (TV) or other media \cite{foster2015chimehome,papayiannis2018media}. Whether TV speech should be detected depends on the application. A device that responds to spoken commands must not take it as a command \cite{ding2020personalvad,mallidi2018device,papayiannis2018media}, whereas other applications may count it as speech.
+
+A public benchmark \todo{cita del benchmark} evaluated eight such detectors on CHiME-Home \cite{foster2015chimehome}, recorded in the living room of a family with a TV. Its annotation marks the speech of the people present, which we call live speech, separately from the TV. The benchmark scored each detector under two target definitions, a \emph{live-only target} and a \emph{TV-inclusive target} that also counts TV as speech. Under both, no detector exceeded the F1 of the all-positive baseline by more than 0.055. This result does not show where the detectors fall short. With 67.5 and 94.5\% of the clips positive under the two definitions, labelling every clip as speech already yields an F1 of 0.806 and 0.972, and an uninformative classifier maximises F1 by doing exactly that, since its precision stays at the prevalence whatever it labels \cite{lipton2014optimal}. A detector whose scores carry no information about speech would therefore come close to the baseline, but so could one whose scores carry that information if its threshold is misplaced or if the target excludes speech it responds to.
+
+An error in a clip-level decision can enter at three points, and each calls for a different remedy. First, the detector maps the clip to a score, which may fail to discriminate speech from other sounds, in which case another detector or in-domain training data is needed. Second, a threshold maps the score to a decision, and a threshold that does not match the distribution of scores in the home costs accuracy that another threshold would restore. Third, the evaluation compares the decision with a label that depends on the target definition. A detector that responds to speech from any source then errs on the TV speech that the live-only target excludes, an error that only information about the source of the speech can remove. We call these three sources of error \emph{discrimination}, \emph{decision threshold} and \emph{speech source}.
+
+CHiME-Home makes the three separable. Its annotation splits the clips into \emph{live-speech clips}, \emph{TV clips}, which contain TV and no live speech, and \emph{background clips}, which contain neither but may contain household sounds. Live-speech and background clips carry the same label under both definitions, so how well a detector's scores discriminate them does not depend on the definition, and the definitions differ only on TV clips. We reanalyse the per-clip decisions that the benchmark stored, measuring each source of error on the clips where it acts, and ask three questions.
+
+\noindent\textbf{RQ1 (Discrimination).} Do the scores of each detector discriminate live-speech clips from background clips, or do they lack information about live speech in this home?
+
+\noindent\textbf{RQ2 (Decision threshold).} Does a threshold selected on the other recording sessions of the same home recover the balanced accuracy that the default threshold loses against the oracle threshold?
+
+\noindent\textbf{RQ3 (Speech source).} Do the false alarms that remain at the oracle threshold fall on TV clips or on background clips?
+
+\section{Related work}
+\label{sec:related}
+
+\textbf{Discrimination (RQ1).} The AudioSet taggers PANNs \cite{kong2020panns}, its pruned version E-PANNs \cite{singh2023epanns}, AST \cite{gong2021ast} and PaSST \cite{koutini2022passt} learn the speech classes together with the other AudioSet classes, and their authors evaluated them by the mean average precision over all classes, which does not isolate speech. Dinkel et al.\ \cite{dinkel2021vad} trained a VAD on the clip-level labels of AudioSet, with a tagger as teacher, and evaluated it on real-world recordings, an approach that assumes a tagger's speech output to carry information about speech outside AudioSet. For recognisers, Koenecke et al.\ \cite{koenecke2024careless} found hallucinated text in about 1\% of Whisper \cite{radford2023whisper} transcriptions, more often for speakers with long pauses. On audio without speech, such text would become a false alarm of a detector that takes transcribed regions as speech. Whether these detectors discriminate live speech from household sounds in a home, apart from TV, is what RQ1 measures.
+
+\textbf{Decision threshold (RQ2).} A threshold that suits the domain where a detector was built need not suit another, because class proportions and score distributions can differ between domains. Saerens et al.\ \cite{saerens2002adjusting} re-estimated the new class proportions without labels and adjusted the classifier's probabilities accordingly. Without such an adjustment, a detector used off the shelf runs at the threshold of its documentation. We select the threshold on other sessions of the same home, which requires labels from the domain but no model of the class proportions. RQ2 measures how much this recovers.
+
+\textbf{Speech source (RQ3).} TV audio is a known source of false triggers in homes. Ding et al.\ \cite{ding2020personalvad} conditioned a VAD on the embedding of an enrolled speaker, motivated by TV audio that falsely triggers speech recognisers. Mallidi et al.\ \cite{mallidi2018device} distinguished utterances directed at a device from background speech, which in a living room includes that of the TV. Papayiannis et al.\ \cite{papayiannis2018media} detected media sound, such as a TV that is on, with an F1 of 0.71 on 311\,h of home recordings, so that media audio is not taken as a user's command. Each adds information about the source of the speech. None evaluates off-the-shelf detectors on clips annotated separately for live speech and TV, and the benchmark that did reported only aggregate results (Sec.~\ref{sec:intro}). RQ3 measures how much of the detectors' error the response to TV speech accounts for.
+
+\section{Method}
+\label{sec:method}
+
+\subsection{Approach}
+\label{sec:approach}
+
+Each question needs a measure that isolates its source of error.
+
+\textbf{Discrimination.} RQ1 needs a measure of how well the scores discriminate live speech that depends neither on a threshold nor on the target definition. It uses the area under the ROC curve (AUROC) between live-speech and background clips.
+
+\textbf{Decision threshold.} RQ2 needs the accuracy of decisions, which a misplaced threshold lowers while AUROC stays intact. It compares the balanced accuracy (BA) at three thresholds, rather than F1, because the all-positive baseline obtains 50\% BA under both definitions. The \emph{default threshold} is 0.5, which the Silero VAD documentation recommends \cite{silero2024vad} and which we also apply to the taggers. The \emph{oracle threshold} maximises BA on the evaluated clips, and since no deployed system knows it, it serves as a ceiling. The \emph{cross-validated threshold} is, for the clips of each session, the one that maximises BA on the other six recording sessions, so it uses no label of the evaluated session.
+
+\textbf{Speech source.} RQ3 needs to locate the errors by group. It measures the share of false alarms that falls on TV clips and the AUROC between groups, and in each group the positive rate, the percentage of clips classified as speech. Unless stated otherwise, BA, the oracle threshold and false alarms refer to the live-only target.
+
+\textbf{Uncertainty.} Clips from one continuous recording are correlated, so the 95\% confidence intervals come from a cluster bootstrap with 2000 resamples of the corpus's 58 continuous recording segments, re-selecting the oracle and cross-validated thresholds in each resample. The groups, the cross-validated threshold and the bootstrap are ours and were defined after the aggregate results of the benchmark were known, so the analysis is exploratory.
+
+\subsection{Data and detectors}
+\label{sec:data}
+
+\textbf{Data.} CHiME-Home \cite{foster2015chimehome} was recorded in the living room of a family of two adults and two children, with a TV. We use the 1946 clips of 4\,s at 16\,kHz in which at least two of three annotators agreed on every label. They come from seven recording sessions, divided into 58 continuous segments. The annotation marks child, adult male and adult female speech separately from the source ``video game or TV''. There are 1314 live-speech clips, with or without TV, 525 TV clips and 107 background clips. The live-only target thus has 1314 positives and the TV-inclusive target 1839.
+
+\textbf{Detectors.} WebRTC VAD \cite{wiseman_pywebrtcvad} applies a likelihood-ratio test to Gaussian mixture models of speech and noise in six frequency bands, in its most aggressive mode, with a decision every 10\,ms. Silero VAD \cite{silero2024vad} is a network of about 2\,MB that outputs a speech probability every 32\,ms. For Whisper tiny and small \cite{radford2023whisper} (39\,M and 244\,M parameters), every frame within a region that Whisper transcribes counts as speech. The taggers are PANNs in its CNN14 variant with frame-wise outputs (81\,M) \cite{kong2020panns,kong2020zenodo}, E-PANNs, a pruned CNN14 with a single clip-level output (24\,M) \cite{singh2023epanns}, and AST \cite{gong2021ast} and PaSST \cite{koutini2022passt} (87\,M each), also with clip-level outputs. A tagger's speech score is its maximum probability over the ten speech and singing classes of AudioSet.
+
+\textbf{Scores and decisions.} Frame-wise scores and decisions are max-pooled over the clip, so a clip is speech if any of its frames is. The benchmark stored the decision of each detector on each clip at 21 thresholds from 0 to 1 in steps of 0.05, and AUROC is the trapezoidal area under the ROC curve through these operating points. Silero VAD and the taggers output continuous scores. WebRTC VAD and the two Whisper models output only decisions. Each of these \emph{decision-only detectors} has a single operating point, at which its AUROC between two groups equals its BA between them, since a ROC curve through one point has area (1 + hit rate $-$ false-alarm rate)/2.
+
+\textbf{Pipeline.} Two transformations in the benchmark's pipeline change the scale of the scores, and we keep them because only the stored decisions are available. For Silero VAD the pipeline applies a logistic function to an output that is already a probability, which maps $[0, 1]$ to $[0.50, 0.73]$. The map is monotonic and preserves the ranking of clips, but it places every score at or above the default threshold and leaves only four of the 21 thresholds (0.55--0.70) inside the range. For AST it normalises the 527 logits with a softmax, although AST was trained with an independent sigmoid per class. Co-occurring classes then compete for probability, which lowers the speech score when several classes are active and can change the ranking. Results for these two detectors describe them as they run in this pipeline, not as published.
+
+\section{Results}
+\label{sec:results}
+
+Table~\ref{tab:main} lists each measure per detector, and Fig.~\ref{fig:groups} shows how often each detector classifies the clips of each group as speech at its oracle threshold.
+
+\begin{table}[t]
+\caption{The taggers discriminate live speech from household sounds but separate it poorly from TV speech. AUROC L/B is between live-speech (L) and background (B) clips. BA (\%) under the live-only target at the default threshold (0.5), the cross-validated threshold (CV) and the oracle threshold. AUROC L/TV is between live-speech and TV clips. BA$_\mathrm{TV}$ (\%) is at the oracle threshold under the TV-inclusive target. $^\dagger$Decision-only detector, with a single operating point. $^\ddagger$Scores rescaled by the benchmark's pipeline (Sec.~\ref{sec:data}).}
+\label{tab:main}
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & RQ1 & \multicolumn{3}{c}{RQ2, BA (\%)} & \multicolumn{2}{c}{RQ3} \\
+\cmidrule(lr){2-2}\cmidrule(lr){3-5}\cmidrule(lr){6-7}
+Detector & L/B & 0.5 & CV & Oracle & L/TV & BA$_\mathrm{TV}$ \\
+\midrule
+\filas{figs/tabla.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Discrimination (RQ1)}
+\label{sec:rq1}
+
+If a detector's scores lacked information about live speech, its AUROC between live-speech and background clips would be close to 0.5. The four taggers are far from it, with AUROC from 0.934 (E-PANNs) to 0.985 [0.976, 0.992] (PaSST). At their oracle thresholds they detect 83 to 90\% of the live-speech clips with at most 3\% false alarms on background clips. Silero VAD reaches 0.801 [0.746, 0.849], probably an underestimate, because only four thresholds fall inside the range to which the pipeline maps its scores (Sec.~\ref{sec:data}) and a trapezoid through few points lies below a concave ROC curve.
+
+The decision-only detectors reach 0.628 to 0.773, and they err in different ways. WebRTC VAD raises false alarms on 42\% of the background clips. With max-pooling over its 400 frames per clip, independent frames with a false-alarm rate of 0.14\% each would produce that rate, and a rule that requires several speech frames would probably lower it. The two Whisper models miss 43\% of the live-speech clips. We conjecture that these clips hold short, distant or child speech that Whisper does not transcribe, which listening to them would test. Whisper small also raises false alarms on 19\% of the background clips, against 3\% for Whisper tiny, possibly from text that Whisper hallucinates on audio without speech \cite{koenecke2024careless}.
+
+So, for RQ1, the taggers' scores carry the information needed to discriminate live speech from household sounds, and a lack of discrimination explains little of their error. The decision-only detectors discriminate poorly and have no threshold to tune, so their remedy is another detector or another rule for aggregating frames.
+
+\subsection{Decision threshold (RQ2)}
+\label{sec:rq2}
+
+If the taggers discriminate, their error should lie in the threshold or in TV clips. A misplaced default threshold would show as a large gap between BA at the default and at the oracle threshold. PaSST loses 4.8 points at 0.5 and PANNs less than one. E-PANNs loses 19.2 points and AST 18.0, because at 0.5 their hit rates drop to 36 and 39\%. Silero VAD loses 12.0 points, because at 0.5 it classifies every clip as speech.
+
+The causes differ. For Silero VAD and AST the loss comes from the pipeline transformations (Sec.~\ref{sec:data}). No Silero VAD score reaches 0.75, as the map to $[0.50, 0.73]$ predicts, and the oracle threshold of AST drops to 0.15, consistent with a softmax that spreads probability over simultaneous classes. E-PANNs undergoes no transformation, but its oracle threshold is 0.05, the lowest above zero, against 0.80 for PANNs, which max-pools its frame-wise scores and so gives a clip the score of its most speech-like frame. We conjecture that the single clip-level output of E-PANNs gives low scores to clips with brief speech, which frame-wise scores would test.
+
+The cross-validated threshold recovers that loss. It brings AST to 74.4\% and E-PANNs to 74.3\%, gains over the default threshold of 17.5 [12.1, 23.0] and 19.2 [14.8, 22.9] points, within half a point of the oracle. For Silero VAD the gain is 12.0 points, with an interval of [$-$3.8, 20.0] that includes zero, because only four thresholds fall inside its range. So, for RQ2, the default threshold is misplaced for E-PANNs, AST and Silero VAD, for different reasons, and a threshold selected on other sessions of the same home recovers the loss for the two taggers.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figs/grupos.pdf}
+\caption{Every detector classifies TV clips as speech at a rate between its rates on live-speech and background clips. Positive rate, the percentage of clips classified as speech, in each group at the detector's oracle threshold under the live-only target. TV clips contain TV and no live speech, and background clips contain neither.}
+\label{fig:groups}
+\end{figure}
+
+\subsection{Speech source (RQ3)}
+\label{sec:rq3}
+
+Even at the oracle threshold, the taggers reach only 72 to 75\% BA under the live-only target, against 87 to 91\% under the TV-inclusive target. Since the two definitions differ only on TV clips, the difference arises there. If the scores respond to speech from any source, TV clips should receive positive rates between those of live-speech and background clips, and false alarms should concentrate on them. Every detector classifies 35 to 50\% of the TV clips as speech, a rate between its rates on live-speech and background clips (Fig.~\ref{fig:groups}). At their oracle thresholds, the taggers raise false alarms on 46 to 48\% of the TV clips, and these make up 99 to 100\% of all their false alarms. Their AUROC between TV and background clips, from 0.71 to 0.85, shows that TV audio raises their speech scores.
+
+The AUROC between live-speech and TV clips is 0.64 to 0.71 for the taggers, the highest for PaSST at 0.706 [0.578, 0.813], and 0.58 to 0.61 for the other detectors. No threshold can then detect most live speech without many false alarms on TV clips. Separating live from TV speech requires information about the source of the speech, which these scores encode weakly and which a media-sound detector such as that of Papayiannis et al.\ \cite{papayiannis2018media}, which flags when a TV is on, could provide.
+
+Under the TV-inclusive target, even at their oracle thresholds for that target the taggers miss 34 to 54\% of the TV clips. We conjecture that these clips contain TV audio without speech, such as music or game effects, because the annotation marks a source and not speech, and annotating speech in those clips would test it. If so, the errors under both definitions arise from scores that respond to speech of any source. One definition counts the responses to TV speech as false alarms, and the other counts TV clips without speech as misses. So, for RQ3, nearly all the false alarms that remain at the oracle threshold fall on TV clips, and no threshold separates these clips from live-speech clips, because TV audio raises the taggers' speech scores toward those of live speech.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+The four AudioSet taggers discriminate live speech from household sounds, while WebRTC VAD and the Whisper models discriminate it poorly, each for its own reason (RQ1). The default threshold is misplaced for E-PANNs, AST and Silero VAD, and a threshold cross-validated across sessions of the same home recovers the loss for the two taggers (RQ2). At the oracle threshold, nearly all the taggers' false alarms fall on TV clips, which their scores separate poorly from live-speech clips (RQ3). The taggers' errors thus call for a threshold chosen in the home and for information about the source of the speech, not for a better detector.
+
+Each answer leaves a check for anyone who evaluates a speech detector in a new domain. Before replacing a detector, measure its AUROC between clips whose label does not depend on the target definition, here live-speech and background clips, because only a low value there shows that its scores lack information about speech. Report BA at the default threshold beside that AUROC, since a high AUROC with a low BA points to a threshold that labelled sessions of the same domain can re-estimate. Before attributing the remaining false alarms to poor discrimination, count how many fall on clips whose label depends on the definition, such as TV clips, because those call for information about the source of the speech, not for a better detector.
+
+These findings come from one home, seven sessions and 107 background clips, which widens the intervals of RQ1. The cross-validated threshold was selected in the same home and was not tested across homes. Decisions exist only at 21 thresholds, so every AUROC is approximate. The labels are weak, one per 4\,s clip, so a clip with one brief word counts as much as one with continuous speech. The code is available at \todo{enlace anónimo}.
+
+\bibliographystyle{IEEEbib}
+\bibliography{refs}
+
+\end{document}

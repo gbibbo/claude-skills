@@ -131,3 +131,18 @@ El v5 compiló con el cuerpo en la página 4 y las referencias en la 5. Se lista
 **La conclusión** gana una última oración que responde el título para los etiquetadores, sin cifras.
 
 **Lo que cambió en el esquema.** El abordaje del método dice requisito y decisión. Las huellas pasan a la expectativa que abre cada resultado.
+
+## Pasada 6, cada enunciado se explica a sí mismo (v6)
+
+El v6 compiló con el cuerpo en la página 4 y las referencias desde el pie de esa página. Se leyó cada enunciado solo, preguntando si se entiende qué afirma y por qué es verdad sin abrir la cita ni ir a otra sección.
+
+| Lugar | Enunciado | Qué falta | Qué se hace |
+| --- | --- | --- | --- |
+| Intro 2 | «an uninformative classifier maximises F1 by doing exactly that [14]» | El porqué está en Lipton | Se escribe en la oración, su precisión queda en la prevalencia etiquete lo que etiquete, así que etiquetar todo maximiza la exhaustividad |
+| Relacionado, discriminación | «Dinkel et al. … evaluated it on real-world recordings, which suggests that a tagger's speech output carries information…» | La inferencia necesita que el VAD haya funcionado, y el texto no lo dice ni el contenido lo da | Se achica a lo que se sostiene, el enfoque supone que la salida de voz de un etiquetador lleva información sobre la voz fuera de AudioSet |
+| Método, puntajes | «at which its AUROC between two groups equals its BA between them» | El porqué no está | «since a ROC curve through one point has area (1 + hit rate − false-alarm rate)/2» |
+| 4.1 | «possibly from hallucinated text [15]» | Hay que recordar el trabajo relacionado | «possibly from text that Whisper hallucinates on audio without speech [15]» |
+| 4.2 | «against 0.80 for PANNs, which max-pools its frame-wise scores» | No dice por qué el máximo sube el umbral | «and so gives a clip the score of its most speech-like frame» |
+| 4.3 | «a media-sound detector such as that of Papayiannis et al. [12]» | Hay que volver al trabajo relacionado para saber qué detecta | «such as the media-sound detector of Papayiannis et al. [12], which flags when a TV is on» |
+
+El resumen dice «three errors with different remedies» sin nombrarlos. Se decide en la pasada del largo, con el conteo de palabras, porque nombrarlos cuesta unas ocho.
