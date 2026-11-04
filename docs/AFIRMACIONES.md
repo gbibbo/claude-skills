@@ -1,6 +1,6 @@
 # Registro de afirmaciones
 
-Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada hasta el v13, la versión entregada. Cada afirmación del artículo tiene sus premisas, la fuente de cada número, sobre qué se midió, si es confirmatoria o exploratoria, qué no permite concluir y cómo estuvo escrita en cada versión. Las decisiones de método van al final, cada una con el requisito de la pregunta que la justifica y el documento donde consta el motivo.
+Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada hasta el v13. Revisado el mismo día con la evaluación externa del v13 (`docs/EVALUACION_v13.md`), que mostró dos entradas equivocadas (R1.3 y C2), marcadas en su lugar. Vale para el v14, la versión entregada. Cada afirmación del artículo tiene sus premisas, la fuente de cada número, sobre qué se midió, si es confirmatoria o exploratoria, qué no permite concluir y cómo estuvo escrita en cada versión. Las decisiones de método van al final, cada una con el requisito de la pregunta que la justifica y el documento donde consta el motivo.
 
 **Lo común a todas.** Todo el análisis es exploratorio. Los grupos, el umbral validado entre sesiones y el bootstrap se definieron después de conocer las cifras agregadas del benchmark (`docs/CONTENIDO.md`, «Cómo se midió»). Nada se fijó antes de ver los datos. Datos, CHiME-Home, 1946 fragmentos de 4 s de una sola casa, 7 sesiones y 58 segmentos continuos. Detectores sin reentrenar, con las decisiones que el benchmark guardó en 21 umbrales. Salvo que se diga otra cosa, BA, umbral oráculo y falsas alarmas son con la definición de solo voz en vivo. Los intervalos son del 95 %, por bootstrap de 2000 remuestreos de los 58 segmentos, con los umbrales oráculo y validado reelegidos en cada remuestreo. Las cifras salen de `tools/salida/partes.csv` e `informe_partes.txt`, y las del clasificador trivial de `informe_analisis.txt`. `tools/verificar_cifras.py` las recalcula desde `metricas.csv` y coincide hasta el tercer decimal, salvo dos AUROC de la tabla (PREGUNTAS 5). Lo que cada trabajo citado sostiene sale de `docs/CONTENIDO.md`, «Trabajo previo», y de la verificación contra la fuente primaria que declara `paper/refs.bib`. No se volvió a verificar.
 
@@ -25,11 +25,10 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada hasta e
 ## RQ1, discriminación
 
 **R1.1. Los etiquetadores discriminan la voz en vivo del fondo.**
-- *Texto.* «AUROC from 0.934 (E-PANNs) to 0.985 [0.976, 0.992] (PaSST). At their oracle thresholds they reach hit rates of 83 to 90% on live-speech clips at false-alarm rates of at most 3% on background clips.» Resumen, «The four AudioSet taggers discriminate live speech from household sounds better than the voice activity detectors and Whisper models, with an AUROC of at least 0.93».
+- *Texto.* «AUROC from 0.934 (E-PANNs) to 0.985 [0.976, 0.992] (PaSST). At their oracle thresholds they reach hit rates of 83 to 90% on live-speech clips at false-alarm rates of at most 3% on background clips.» Resumen del v14, «The four AudioSet taggers discriminate live speech from household sounds (AUROC ≥ 0.93), whereas the other detectors separate them less well».
 - *Cifras.* `auroc_viva_nada` 0,934, 0,972, 0,956, 0,985. `tasa_viva_en_umax_cmf` 0,870, 0,833, 0,901, 0,877. `tasa_nada_en_umax_cmf` 0,009, 0, 0,028, 0.
 - *Referente.* Azar 0,5.
-- *No permite concluir.* Que discriminen la voz en vivo de la voz de la TV (R3.2 dice que no). Que sirvan como detectores en esta casa, porque su BA en el oráculo es de 72 a 75 %. Que el resultado se mantenga en otras casas o con otro sonido de fondo. Que los etiquetadores sean mejores VAD en general.
-
+- *No permite concluir.* Que discriminen la voz en vivo de la voz de la TV (R3.2 dice que no). Que sirvan como detectores en esta casa, porque su BA en el oráculo es de 72 a 75 %. Que el resultado se mantenga en otras casas o con otro sonido de fondo. Que los etiquetadores sean mejores VAD en general. Que discriminen mejor que los detectores de solo decisiones en un sentido estricto, porque el AUROC de un solo punto no es comparable con el de una curva. Por eso el resumen del v14 dice que los otros «separate them less well», que es lo medido.
 - *Antes.* Resumen del v1, «The four taggers discriminate live speech from background sounds (AUROC ≥ 0.93), unlike the voice activity detectors and Whisper models». [REFUTADO 2026-11-04 por el cotejo con R1.2. Silero VAD no discrimina mal según el artículo, su 0,801 probablemente está subestimado. Desde el v2, «better than the voice activity detectors and Whisper models», que vale para los ocho valores sin afirmar que los otros discriminen mal.]
 
 **R1.2. Silero VAD, 0,801, probablemente subestimado.**
@@ -37,20 +36,25 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada hasta e
 - *Premisas.* La transformación del pipeline deja cuatro umbrales dentro del rango. Inferencia, no medida.
 - *No permite concluir.* Que Silero VAD discrimine tan bien como los etiquetadores, ni que discrimine mal. Por eso el resumen no puede poner a Silero VAD entre los que discriminan mal.
 
-**R1.3. Los detectores de solo decisiones discriminan mal, cada uno por su motivo.**
+«**R1.3. Los detectores de solo decisiones discriminan mal, cada uno por su motivo.**»
+[REFUTADO 2026-11-04 por la evaluación externa del v13 (síntoma 4). Con un solo punto de operación el AUROC es la BA y no separa la discriminación del punto de operación, así que la medida no permite decir que discriminen mal. Lo correcto es que sus decisiones separan mal la voz en vivo de los sonidos de la casa, y que sin un puntaje que volver a umbralizar su remedio es otro detector u otra regla de agregación. Así lo dice el v14.]
+
+**R1.3 desde el v14. Las decisiones de los detectores de solo decisiones separan mal la voz en vivo de los sonidos de la casa, cada uno por su motivo.**
 - *Texto.* «0.628 to 0.773». WebRTC VAD, 42 % de falsas alarmas en el fondo, una tasa de 0,14 % por cuadro con 400 cuadros independientes la produciría, y una regla de varios cuadros probablemente la bajaría. Whisper pierde 43 % de la voz en vivo, conjetura de voz corta, lejana o de niños, que escucharlos probaría. Whisper small 19 % de falsas alarmas en el fondo contra 3 % de tiny, posiblemente por texto alucinado.
 - *Cifras.* `auroc_viva_nada` 0,628, 0,773, 0,694. `tasa_nada_en_05` de WebRTC 0,421. 1 − (1 − 0,0014)^400 = 0,43. `tasa_viva_en_umax_cmf` de los Whisper 0,574 y 0,575. `tasa_nada` 0,187 y 0,028.
 - *Fuerza.* Las tasas son evidencia. El cálculo por cuadro supone independencia y es una inferencia. La regla de varios cuadros, la voz no transcrita y el texto alucinado son hipótesis sin probar, y el texto las dice con «would probably», «we conjecture» y «possibly».
-- *No permite concluir.* Que la causa de las pérdidas de Whisper sea la voz de niños, ni que Whisper small alucine en estos fragmentos.
+- *No permite concluir.* Que la causa de las pérdidas de Whisper sea la voz de niños, ni que Whisper small alucine en estos fragmentos. Que sus modelos no tengan información sobre la voz. Su AUROC de un punto no separa discriminación de punto de operación, y el método lo dice desde el v14.
 
 **R1.4. Respuesta a RQ1.**
-- *Texto.* «the taggers' scores carry the information needed to discriminate live speech from background sounds, and a lack of discrimination explains little of their error. The decision-only detectors discriminate poorly and have no threshold to tune, so their remedy is another detector or another frame aggregation rule.»
+- *Texto desde el v14.* «the taggers' scores carry the information needed to discriminate live speech from household sounds, and a lack of discrimination explains little of their error. The decisions of the decision-only detectors separate live speech from household sounds poorly, and without a score to threshold anew, their remedy is another detector or another frame aggregation rule.»
+- *Antes.* v5 a v13, «The decision-only detectors discriminate poorly and have no threshold to tune». [REFUTADO 2026-11-04, como R1.3.]
 - *No permite concluir.* Nada sobre Silero VAD, que queda fuera de las dos frases.
 
 ## RQ2, umbral de decisión
 
 **R2.1. Lo que cuesta el umbral por defecto.**
-- *Texto.* PaSST pierde 4,8 puntos en 0,5 y PANNs menos de uno. E-PANNs 19,2 y AST 18,0, con tasas de aciertos de 36 y 39 % en 0,5. Silero VAD 12,0, porque en 0,5 clasifica todo como voz.
+- *Texto.* PaSST pierde 4,8 puntos en 0,5 y PANNs menos de uno, «so their default threshold lies near the oracle» desde el v14. E-PANNs 19,2 y AST 18,0, con tasas de aciertos de 36 y 39 % en 0,5. Silero VAD 12,0, porque en 0,5 clasifica todo como voz.
+- *Criterio de «misplaced», desde el v14.* Una brecha grande entre la BA en el umbral por defecto y en el oráculo, la huella de 4.2. Lo cumplen E-PANNs, AST y Silero VAD (de 12 a 19 puntos), no PANNs (menos de uno) ni PaSST (4,8).
 - *Cifras.* `ba05_cmf` y `bamax_cmf` (tabla). `tasa_viva_en_05` 0,358 y 0,393. Silero `ba05_cmf` 0,500 y `tasa_*_en_05` 1,0.
 - *Referente.* La BA en el umbral oráculo, y el 50 % del clasificador trivial.
 
@@ -61,9 +65,10 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada hasta e
 - *No permite concluir.* Que Silero VAD o AST, tal como se publicaron, tengan mal puesto el umbral de 0,5. Las cifras describen el pipeline del benchmark.
 
 **R2.3. El umbral validado entre sesiones recupera la pérdida.**
-- *Texto.* «The cross-validated threshold recovers that loss. It brings AST to 74.4% and E-PANNs to 74.3%, gains over the default threshold of 17.5 [12.1, 23.0] and 19.2 [14.8, 22.9] points, within half a point of the oracle. For Silero VAD the gain is 12.0 points, with an interval of [−3.8, 20.0] that includes zero.» Resumen, «one selected on other recording sessions raises balanced accuracy from about 56% to 74%».
+- *Texto.* «The cross-validated threshold recovers that loss. It brings AST to 74.4% and E-PANNs to 74.3%, gains over the default threshold of 17.5 [12.1, 23.0] and 19.2 [14.8, 22.9] points, within half a point of the oracle. For Silero VAD the gain is 12.0 points, with an interval of [−3.8, 20.0] that includes zero.» Desde el v14 suma «For PANNs and PaSST it changes BA by less than three points», que se lee en la tabla (69,5 contra 71,1 y 72,5 contra 69,7). Resumen del v14, «For two taggers the default threshold costs about 18 balanced-accuracy points, which a threshold selected on other recording sessions recovers».
+- *Antes.* Resumen del v2 al v13, «one selected on other recording sessions raises balanced accuracy from about 56% to 74%». [REFUTADO 2026-11-04 por la evaluación externa del v13 (síntoma 7). La cifra juntaba dos detectores y no decía cuánto quedaba hasta el oráculo. Lo correcto es lo que cuesta el umbral por defecto en cada uno, unos 18 puntos (19,2 y 18,0), y que el umbral validado lo recupera hasta medio punto del oráculo.]
 - *Supervisión.* Usa las etiquetas de las otras seis sesiones de la misma casa. No usa etiquetas de la sesión evaluada.
-- *Cifras.* `baloso_cmf` 0,744 y 0,743, `gan_loso_cmf` con sus intervalos. De 55,1 y 56,9 a 74,3 y 74,4 en el resumen.
+- *Cifras.* `baloso_cmf` 0,744 y 0,743, `gan_loso_cmf` con sus intervalos. Los 18 puntos del resumen son la pérdida de E-PANNs (19,2) y AST (18,0) en 0,5 frente al oráculo.
 - *No permite concluir.* Que funcione sin etiquetas del dominio, ni entre casas. Que mejore a todos los detectores, porque en PANNs la ganancia es −1,6 [−5,0, 2,3] y en PaSST 2,8 [−0,7, 6,3] (no van en el texto, están en la tabla como BA).
 
 **R2.4. Lo que queda en el oráculo nace en los fragmentos con TV.**
@@ -73,10 +78,12 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada hasta e
 
 ## RQ3, fuente de la voz
 
-**R3.1. Las falsas alarmas de los etiquetadores caen en la TV.**
-- *Texto.* «the taggers raise false alarms on 46 to 48% of the TV clips, and these make up 99 to 100% of all their false alarms. Their AUROC between TV and background clips, from 0.71 to 0.85, shows that TV audio raises their speech scores.» Resumen, «At the oracle threshold, nearly all the taggers' false alarms fall on TV clips without live speech, which their scores separate poorly from live-speech clips».
+**R3.1. El audio de la TV sube los puntajes de los etiquetadores.**
+- *Texto desde el v14.* «At their oracle thresholds, the taggers raise false alarms on 46 to 48% of the TV clips, against at most 3% of the background clips, and with about five TV clips per background clip, the TV clips make up 99 to 100% of their false alarms. Their AUROC between TV and background clips, from 0.71 to 0.85, shows that TV audio raises their speech scores.» Resumen del v14, «At the best threshold, the taggers classify about half of the TV clips without live speech as speech, against at most 3% of background clips, and separate them poorly from live-speech clips».
+- *Premisa de la parte.* La parte de las falsas alarmas que cae en la TV depende del tamaño de los grupos (525 contra 107). Lo que no depende es la tasa, 46 a 48 % contra 3 % o menos, y el AUROC entre TV y fondo.
+- *Antes.* Resumen del v5 al v13, «nearly all the taggers' false alarms fall on TV clips without live speech». [REFUTADO 2026-11-04 por la evaluación externa del v13 (síntoma 6). La parte sola puede ser un efecto de la proporción de grupos. Lo correcto es la tasa en cada grupo.]
 - *Cifras.* `tasa_tv_en_umax_cmf` 0,461 a 0,480. Composición de falsos positivos de `informe_analisis.txt`, 0,99 a 1,00. `auroc_tv_nada` 0,710 a 0,851.
-- *Condición.* En el umbral oráculo de cada etiquetador.
+- *Condición.* En el umbral oráculo de cada etiquetador. Las cifras del resumen, «about half» y «at most 3%», son 46 a 48 % y 0 a 2,8 % (`tasa_nada_en_umax_cmf`).
 - *No permite concluir.* Que sea la voz de la TV y no otro audio de la TV lo que sube los puntajes. La anotación marca la fuente, no la voz.
 
 **R3.2. Ningún umbral separa la voz en vivo de la TV.**
@@ -93,19 +100,30 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada hasta e
 - *No permite concluir.* Que los puntajes ignoren el audio de TV sin voz. Es una conjetura.
 
 **R3.5. Respuesta a RQ3.**
-- *Texto desde el v5.* «nearly all the false alarms that remain at the oracle threshold fall on TV clips, and no threshold separates these clips from live-speech clips, because TV audio raises the taggers' speech scores toward those of live speech.»
+- *Texto desde el v14.* «TV audio raises the taggers' speech scores toward those of live speech, so much that no threshold separates TV clips from live-speech clips.»
+- *Antes.* v5 a v13, «nearly all the false alarms that remain at the oracle threshold fall on TV clips, and no threshold separates these clips…». [REFUTADO 2026-11-04 por la evaluación externa del v13 (síntoma 6), como R3.1.]
 - *Premisas.* R3.1 y R3.2.
 - *No permite concluir.* Que casi todo el error caiga en la TV. Las pérdidas de voz en vivo, de 10 a 17 % en el oráculo, también son error y no caen en la TV. Que los puntajes respondan a la voz de cualquier fuente, que depende de la conjetura de R3.4.
 - *Antes.* v1 a v4, «nearly all the error that remains… falls on TV clips… because the scores respond to speech regardless of its source». [REFUTADO 2026-11-04 por la lectura literal del v4. Lo que cae casi todo en la TV son las falsas alarmas, y la causa medida es que el audio de la TV sube los puntajes, no que respondan a la voz de cualquier fuente.]
 
 ## La conclusión y el cierre del resumen
 
-**C1. Remedio para los etiquetadores.** Resumen, «Removing them calls for information about the source of the speech, not for a better detector», donde «them» son las falsas alarmas. Conclusión desde el v6, «The taggers' errors thus call for a threshold chosen in the home and for information about the source of the speech, not for a better detector.» Vale para las falsas alarmas en la TV y para la pérdida en el umbral por defecto. No permite concluir que los etiquetadores no se beneficiarían de un detector mejor en las pérdidas de voz en vivo, ni que un detector de sonido de medios resuelva las falsas alarmas, porque eso no se probó.
+«**C1. Remedio para los etiquetadores.** Resumen, «Removing them calls for information about the source of the speech, not for a better detector», donde «them» son las falsas alarmas. Conclusión desde el v6, «The taggers' errors thus call for a threshold chosen in the home and for information about the source of the speech, not for a better detector.»»
+[REFUTADO 2026-11-04 por la evaluación externa del v13 (síntomas 1, 2 y 5). «the source of the speech» supone que lo que sube los puntajes es voz, y la anotación marca la fuente (R3.1). «not for a better detector» opone dos cosas que no se excluyen, porque un detector que usa la fuente también es mejor. «The taggers' errors… a threshold chosen in the home» le da un umbral mal puesto a los cuatro etiquetadores, y lo tienen dos. Lo correcto es lo que sigue.]
 
-**C2. Los tres controles, desde el v6.** (1) Antes de reemplazar un detector, medir su AUROC entre fragmentos cuya etiqueta no depende de la definición, porque solo un valor bajo ahí muestra que sus puntajes no tienen información sobre la voz. (2) Informar la BA en el umbral por defecto al lado de ese AUROC, porque un AUROC alto con una BA baja apunta a un umbral que sesiones etiquetadas del mismo dominio pueden reestimar. (3) Antes de atribuir las falsas alarmas que quedan a una mala discriminación, contar cuántas caen en fragmentos cuya etiqueta depende de la definición, porque esas piden información sobre la fuente y no un detector mejor.
+**C1 desde el v14. Remedio para las falsas alarmas de los etiquetadores.** Resumen, «These false alarms call for a cue that separates live speech from TV audio, not for better discrimination of speech from household sounds». Conclusión, «Their false alarms on TV clips thus call for a cue that separates live speech from TV audio, not for better discrimination of speech from household sounds.»
+- *Premisas.* R1.1 (ya discriminan la voz en vivo de los sonidos de la casa) y R3.2 (no separan la voz en vivo de la TV).
+- *No permite concluir.* Que un detector de sonido de medios resuelva las falsas alarmas, porque no se probó. Que nada acústico pueda separarlas. Que los etiquetadores no se beneficien de mejor discriminación en sus pérdidas de voz en vivo, que son de 10 a 17 % en el oráculo.
+
+«**C2. Los tres controles, desde el v6.** (1) Antes de reemplazar un detector, medir su AUROC entre fragmentos cuya etiqueta no depende de la definición, porque solo un valor bajo ahí muestra que sus puntajes no tienen información sobre la voz. (2) Informar la BA en el umbral por defecto al lado de ese AUROC, porque un AUROC alto con una BA baja apunta a un umbral que sesiones etiquetadas del mismo dominio pueden reestimar. (3) Antes de atribuir las falsas alarmas que quedan a una mala discriminación, contar cuántas caen en fragmentos cuya etiqueta depende de la definición, porque esas piden información sobre la fuente y no un detector mejor.
 - *Aplicados al propio caso.* El primero dice que los etiquetadores no se reemplazan (AUROC de 0,93 a 0,99) y que WebRTC VAD y Whisper sí son candidatos a reemplazo. El segundo señala a E-PANNs y AST (AUROC 0,93 y 0,96, BA cerca de 56 % en 0,5), y otras sesiones recuperan 17 a 19 puntos. En PANNs no señala nada, y el umbral validado no lo mejora. El tercero lleva las falsas alarmas de los etiquetadores a la TV. Llevan a la conclusión del artículo.
 - *No permite concluir.* Que el segundo control funcione sin etiquetas del dominio, ni entre casas.
-- *Antes.* v1 a v5, el segundo control pedía elegir el umbral en sesiones etiquetadas «since a clip-level and a frame-wise output placed the oracle threshold at 0.05 and 0.80». [REFUTADO 2026-11-04 por la pasada de una idea en un lugar. Repetía cifras del cuerpo, y sin ellas era una práctica de manual. Lo que el artículo agrega es cómo reconocer que el problema es el umbral.]
+- *Antes.* v1 a v5, el segundo control pedía elegir el umbral en sesiones etiquetadas «since a clip-level and a frame-wise output placed the oracle threshold at 0.05 and 0.80». [REFUTADO 2026-11-04 por la pasada de una idea en un lugar. Repetía cifras del cuerpo, y sin ellas era una práctica de manual. Lo que el artículo agrega es cómo reconocer que el problema es el umbral.]»
+[REFUTADO 2026-11-04 por la evaluación externa del v13 (síntoma 3). El cotejo con el propio caso se hizo de memoria. Aplicado fila por fila, el segundo control señala también a PANNs (AUROC 0,972, BA 71,1 en 0,5) y a PaSST (0,985 y 69,7), y el umbral validado no los mejora. La causa es que comparaba el AUROC entre voz en vivo y fondo con una BA que cuenta los fragmentos con TV como negativos, así que un AUROC alto con una BA baja puede venir del umbral o de la TV, que es lo que el artículo separa. El tercer control contaba falsas alarmas, que dependen del tamaño de los grupos (síntoma 6).]
+
+**C2 desde el v14. Los tres controles.** (1) Antes de reemplazar un detector, medir su AUROC entre fragmentos cuya etiqueta no depende de la definición, porque solo un valor bajo ahí muestra que sus puntajes no tienen información sobre la voz. Ese AUROC necesita puntajes, porque un solo punto de operación mezcla discriminación y umbral. (2) Juzgar el umbral por defecto por la brecha de BA hasta el oráculo, y no por un AUROC alto al lado de una BA baja, porque la BA también cuenta los fragmentos cuya etiqueta depende de la definición, y solo una brecha grande apunta a un umbral que otras sesiones etiquetadas pueden reestimar. (3) Antes de atribuir falsas alarmas a una mala discriminación, comparar la tasa de falsas alarmas en los fragmentos cuya etiqueta depende de la definición con la de los otros negativos, porque una tasa mucho mayor ahí pide algo que separe las fuentes del sonido.
+- *Aplicados fila por fila a la tabla.* El primero no reemplaza a los etiquetadores (AUROC de 0,934 a 0,985) y, para WebRTC VAD y Whisper, dice que su AUROC de un punto no basta para juzgar la discriminación. El segundo señala a E-PANNs (19,2 puntos), AST (18,0) y Silero VAD (12,0), no a PANNs (0,8) y apenas a PaSST (4,8). El umbral validado recupera los dos primeros, a Silero VAD le da 12,0 con un intervalo que incluye el cero y a PANNs y PaSST les cambia menos de tres puntos. El tercero, en los etiquetadores, da 46 a 48 % en la TV contra 3 % o menos en el fondo y apunta a la fuente. En WebRTC VAD da 50 % contra 42 %, que no apunta a la fuente, y coincide con su respuesta a RQ1. Llevan a la conclusión del artículo.
+- *No permite concluir.* Que el segundo control funcione sin etiquetas del dominio, ni entre casas. Que el tercero diga qué señal separa las fuentes.
 
 **C3. Límites.** Una casa, siete sesiones, 107 fragmentos de fondo. Umbral validado en la misma casa. AUROC aproximado por 21 umbrales. Etiquetas débiles.
 
@@ -113,13 +131,14 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada hasta e
 
 - **RQ1 (Discrimination).** «Do the scores of each detector discriminate live-speech clips from background clips, or do they lack discriminative information about live speech?»
 - **RQ2 (Decision threshold).** «Does a threshold selected on the other recording sessions of the same home recover the balanced accuracy that the default threshold loses against the oracle threshold?»
-- **RQ3 (Speech source).** «Do the false alarms that remain at the oracle threshold fall on TV clips or on background clips?»
+- **RQ3 (Speech source), desde el v14.** «Does TV audio raise the detectors' scores so much that no threshold separates TV clips from live-speech clips?»
+- *Antes.* v6 a v13, «Do the false alarms that remain at the oracle threshold fall on TV clips or on background clips?». [REFUTADO 2026-11-04 por la evaluación externa del v13 (síntoma 6). La respuesta dependía del tamaño de los grupos.]
 - *Antes.* Hasta el v4, RQ2 y RQ3 tenían dos preguntas cada una (cuánto pierde y cuánto recupera, cuánto cae en la TV y si los puntajes separan). Se partieron por la indicación de una pregunta por parte.
 
 ## Lo que el título pregunta y dónde se responde
 
 - *Título desde el v2.* «Why Do Off-the-Shelf Speech Detectors Err in a Home with a Television?» En el v1 decía «Fail». [REFUTADO 2026-11-04 por la lectura en frío de las aperturas. «Fail» culpaba a los detectores de lo que en parte es un desajuste con la definición del objetivo.]
-- *La respuesta, en el resumen.* Los etiquetadores discriminan la voz en vivo de los sonidos de la casa (no es la discriminación), a dos de ellos el umbral por defecto les cuesta BA que otras sesiones recuperan (el umbral), y en el oráculo casi todas sus falsas alarmas caen en la TV (la fuente). Los VAD y Whisper discriminan peor. La misma respuesta, sin cifras, cierra el primer párrafo de la conclusión.
+- *La respuesta, en el resumen del v14.* Los etiquetadores discriminan la voz en vivo de los sonidos de la casa (no es la discriminación), a dos de ellos el umbral por defecto les cuesta unos 18 puntos que otras sesiones recuperan (el umbral), y en el mejor umbral clasifican como voz la mitad de los fragmentos con TV contra 3 % o menos del fondo, y separan mal la TV de la voz en vivo (la fuente). Los otros detectores separan peor la voz en vivo de los sonidos. La conclusión da la misma respuesta sin cifras, nombra los mismos detectores para RQ2 y limita su última oración a las falsas alarmas.
 - *Lo que un lector no debería llevarse.* Que los etiquetadores sean buenos detectores en esta casa (BA de 72 a 75 % en el oráculo). Que Silero VAD discrimine mal. Que el umbral validado funcione sin etiquetas del dominio o en otra casa. Que un detector de sonido de medios resuelva las falsas alarmas. Que las falsas alarmas en la TV respondan a voz y no a otro audio de la TV. Que el análisis haya sido confirmatorio.
 
 ## Decisiones de método
