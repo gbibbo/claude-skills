@@ -146,3 +146,29 @@ El v6 compiló con el cuerpo en la página 4 y las referencias desde el pie de e
 | 4.3 | «a media-sound detector such as that of Papayiannis et al. [12]» | Hay que volver al trabajo relacionado para saber qué detecta | «such as the media-sound detector of Papayiannis et al. [12], which flags when a TV is on» |
 
 El resumen dice «three errors with different remedies» sin nombrarlos. Se decide en la pasada del largo, con el conteo de palabras, porque nombrarlos cuesta unas ocho.
+
+## Pasada 7, el lenguaje del área (v7)
+
+Antes de leer el PDF se releyeron las introducciones de 2302.10014 y 2602.06823 del corpus del género y `referencias/ejemplo_lenguaje_cientifico.md`. Después, para cada oración del resumen, de la introducción, de las respuestas y de la conclusión, se preguntó qué concepto expresa y si lo dice con el término del área.
+
+| Lugar | Decía | Concepto | Pasa a |
+| --- | --- | --- | --- |
+| Resumen, 2 | «its accuracy does not show whether…» | Una cifra que mezcla causas | «a single accuracy figure conflates…» |
+| Resumen, 3 | «We separate them» | Aislar fuentes de error | «We isolate them» |
+| Intro 1 | «without retraining for the domain where it runs» | Adaptación al dominio | «without adaptation to the target domain» |
+| Intro 2 | «The benchmark scored each detector» | Evaluar. «score» es la salida del detector | «evaluated each detector» |
+| Intro 2 | «does not show where the detectors fall short» | La fuente del error | «does not identify the source of their errors» |
+| Intro 2 | «would therefore come close to the baseline» | | «would therefore approach the baseline» |
+| Intro 3 | «a threshold that does not match the distribution of scores in the home costs accuracy that another threshold would restore» | Umbral mal ubicado para la distribución de puntajes del dominio | «a threshold misplaced for the score distribution of the home costs accuracy that re-estimating it would restore» |
+| Intro 4 | «Its annotation splits the clips» | Partición | «partitions» |
+| Intro 4 | «so how well a detector's scores discriminate them does not depend on the definition» | Invariancia | «so discrimination between them is invariant to the target definition» |
+| RQ1 | «lack information about live speech in this home» | Información discriminativa | «lack discriminative information about live speech in this domain» |
+| Relacionado, umbral | «re-estimated the new class proportions… adjusted the classifier's probabilities», «no model of the class proportions» | Probabilidades a priori y a posteriori | «re-estimated the class priors of the new domain… adjusted the classifier's posterior probabilities», «no model of the class priors» |
+| Método | «a measure of how well the scores discriminate live speech that depends neither on a threshold nor on the target definition» | Independiente del umbral, invariante a la definición | «a measure of discrimination that is threshold-independent and invariant to the target definition» |
+| Método | «the accuracy of decisions, which a misplaced threshold lowers while AUROC stays intact» | Medida que depende del umbral | «a threshold-dependent measure, which a misplaced threshold degrades while leaving AUROC unchanged» |
+| Método | «it serves as a ceiling» | Cota superior | «it serves as an upper bound» |
+| 4.1 | «The four taggers are far from it» | | «The four taggers are well above chance» |
+| 4.1 | «they detect 83 to 90% of the live-speech clips with at most 3% false alarms» | Tasas de aciertos y de falsas alarmas | «they reach hit rates of 83 to 90% on live-speech clips at false-alarm rates of at most 3% on background clips» |
+| 4.1, respuesta | «another rule for aggregating frames» | | «another frame aggregation rule» |
+
+Los nombres de las partes se mantienen. «Discrimination» es el término de la teoría de detección de señales para lo que mide el AUROC, «decision threshold» es el del área y «speech source» nombra lo que falta en los puntajes, la información sobre de dónde viene la voz, que es el término de los trabajos citados (fuente, dispositivo, medios).
