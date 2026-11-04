@@ -47,7 +47,7 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada hasta e
 - *No permite concluir.* Que la causa de las pérdidas de Whisper sea la voz de niños, ni que Whisper small alucine en estos fragmentos. Que sus modelos no tengan información sobre la voz. Su AUROC de un punto no separa discriminación de punto de operación, y el método lo dice desde el v14.
 
 **R1.4. Respuesta a RQ1.**
-- *Texto desde el v14.* «the taggers' scores carry the information needed to discriminate live speech from household sounds, and a lack of discrimination explains little of their error. The decisions of the decision-only detectors separate live speech from household sounds poorly, and without a score to threshold anew, their remedy is another detector or another frame aggregation rule.»
+- *Texto del v15.* «the taggers' scores carry the information to discriminate live speech from household sounds, and a lack of discrimination explains little of their error. The decisions of the decision-only detectors separate live speech from household sounds poorly, and with no score to re-threshold, their remedy is another detector or frame aggregation rule.» El v14 decía lo mismo con otras palabras.
 - *Antes.* v5 a v13, «The decision-only detectors discriminate poorly and have no threshold to tune». [REFUTADO 2026-11-04, como R1.3.]
 - *No permite concluir.* Nada sobre Silero VAD, que queda fuera de las dos frases.
 
@@ -105,7 +105,7 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada hasta e
 - *No permite concluir.* Que los puntajes ignoren el audio de TV sin voz. Es una conjetura.
 
 **R3.5. Respuesta a RQ3.**
-- *Texto desde el v15.* «So, for RQ3, TV audio raises the taggers' speech scores toward those of live speech, and their scores separate TV clips from live-speech clips only weakly.» Conclusión, «TV audio raises the taggers' speech scores, and their scores separate TV clips from live-speech clips only weakly (RQ3).»
+- *Texto desde el v15.* «So, for RQ3, TV audio raises the taggers' speech scores toward those of live speech, and their scores separate TV clips from live-speech clips only weakly.» Conclusión, «TV audio raises the taggers' speech scores, which separate TV clips from live-speech clips only weakly (RQ3).»
 - *Antes.* v14, «TV audio raises the taggers' speech scores so much that no threshold separates TV clips from live-speech clips», también en RQ3 y en la conclusión. [REFUTADO 2026-11-04 por la evaluación externa del v14 (síntoma 3). Con L/TV de 0,64 a 0,71, algún umbral separa algo. Lo correcto es «only weakly», y en el cuerpo, que ningún umbral detecta la mayor parte de la voz en vivo sin muchas falsas alarmas en la TV.]
 - *Antes.* v5 a v13, «nearly all the false alarms that remain at the oracle threshold fall on TV clips, and no threshold separates these clips…». [REFUTADO 2026-11-04 por la evaluación externa del v13 (síntoma 6), como R3.1.]
 - *Premisas.* R3.1 y R3.2.
