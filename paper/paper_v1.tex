@@ -16,6 +16,9 @@
 \usepackage[hidelinks]{hyperref}
 
 \newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
+\makeatletter
+\newcommand{\filas}[1]{\@@input #1 }
+\makeatother
 
 \title{Why Do Off-the-Shelf Speech Detectors Fail in a Home with a Television?}
 \name{Anonymous authors}
@@ -102,7 +105,7 @@ Table~\ref{tab:main} lists each measure per detector, and Fig.~\ref{fig:groups} 
 \cmidrule(lr){2-2}\cmidrule(lr){3-5}\cmidrule(lr){6-7}
 Detector & L/B & 0.5 & CV & Oracle & L/TV & BA$_\mathrm{TV}$ \\
 \midrule
-\input{figs/tabla.tex}
+\filas{figs/tabla.tex}
 \bottomrule
 \end{tabular}
 \end{table}
