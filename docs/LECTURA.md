@@ -182,3 +182,22 @@ Se leyeron solo el título, el resumen, la introducción, la figura con la tabla
 - **Lo que se lleva el revisor.** Del resumen, que los etiquetadores discriminan, que su umbral por defecto puede estar mal y otras sesiones lo corrigen, y que sus falsas alarmas caen en la TV. De la conclusión, las mismas tres respuestas sin cifras y tres controles. Resumen y conclusión dicen lo mismo con la misma fuerza.
 - **¿Suena a un colega?** Sí. Las aperturas no explican lo que el lector sabe, citan desde la primera oración de la introducción y la primera oración del resumen afirma algo preciso.
 - **Algo que la pasada vio en el PDF.** El cuerpo del v8 pasa a la página 5 por unas tres líneas, y hay una línea corta («provide.»). Va a la pasada del largo.
+
+## Pasada 9, el largo (v9 y v10)
+
+**¿Qué dice el artículo?** Dos cosas. Que la cifra agregada de un benchmark doméstico mezcla tres fuentes de error que la anotación separada de voz en vivo y TV aísla, y que en esta casa los etiquetadores discriminan bien la voz en vivo, su umbral por defecto puede estar mal y otras sesiones lo corrigen, y sus falsas alarmas caen en la TV. Los resultados que no sostienen ninguna de las dos son las conjeturas sobre Whisper y WebRTC VAD y la conjetura de la TV sin voz con la definición que incluye la TV. Serían los primeros en salir, pero el contenido es fijo (`docs/CONTENIDO.md`) y se quedan, dichos en pocas oraciones y con su fuerza de conjetura.
+
+**El v9 pasaba a la página 5 por dos líneas** (la conclusión terminaba ahí). Antes de tocar contenido se buscaron con `scripts/lineas_cortas.py --max 22` las líneas cortas del cuerpo y se reescribió cada párrafo para subir esa palabra, cambiando una expresión por otra más corta o más precisa, sin sacar premisas ni referentes.
+
+| Línea corta | Párrafo | Reescritura |
+| --- | --- | --- |
+| «detector.» | Resumen, última | «information on the source of the speech, not a better detector» |
+| «main?» | RQ1 | Sale «in this domain», que los fragmentos ya dicen |
+| «recovers.» | Relacionado, umbral | «class priors», «an off-the-shelf detector», «what this recovers» |
+| «scores.» | 4.3, primero | «between those of the other two groups» |
+| «provide.» | 4.3, segundo | «a media-sound detector that flags when a TV is on [12] could provide», sin el triple «which» |
+| «for the two taggers.» | 4.2, respuesta | «the cross-validated threshold», el término, en vez de describirlo |
+| «concave ROC curve.» | 4.1 | «the range of its rescaled scores» |
+| «the live-only target.» | Método, fuente | La lista de medidas sin «that falls» |
+
+Con eso el v10 terminó el cuerpo en la página 4, con las referencias desde el pie de esa página. Quedaban «target.» (7 caracteres, en el método) y «rate)/2.» (8). El v11 dice «Unless noted» y «through them», y las dos suben.

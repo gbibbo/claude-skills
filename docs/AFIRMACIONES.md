@@ -30,6 +30,8 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada. Cada a
 - *Referente.* Azar 0,5.
 - *No permite concluir.* Que discriminen la voz en vivo de la voz de la TV (R3.2 dice que no). Que sirvan como detectores en esta casa, porque su BA en el oráculo es de 72 a 75 %. Que el resultado se mantenga en otras casas o con otro sonido de fondo. Que los etiquetadores sean mejores VAD en general.
 
+- *Antes.* Resumen del v1, «The four taggers discriminate live speech from background sounds (AUROC ≥ 0.93), unlike the voice activity detectors and Whisper models». [REFUTADO 2026-11-04 por el cotejo con R1.2. Silero VAD no discrimina mal según el artículo, su 0,801 probablemente está subestimado. Desde el v2, «better than the voice activity detectors and Whisper models», que vale para los ocho valores sin afirmar que los otros discriminen mal.]
+
 **R1.2. Silero VAD, 0,801, probablemente subestimado.**
 - *Texto.* «Silero VAD reaches 0.801 [0.746, 0.849], probably an underestimate, because only four thresholds fall inside its range and a trapezoid through few points lies below a concave ROC curve.»
 - *Premisas.* La transformación del pipeline deja cuatro umbrales dentro del rango. Inferencia, no medida.
@@ -106,6 +108,12 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada. Cada a
 - *Antes.* v1 a v5, el segundo control pedía elegir el umbral en sesiones etiquetadas «since a clip-level and a frame-wise output placed the oracle threshold at 0.05 and 0.80». [REFUTADO 2026-11-04 por la pasada de una idea en un lugar. Repetía cifras del cuerpo, y sin ellas era una práctica de manual. Lo que el artículo agrega es cómo reconocer que el problema es el umbral.]
 
 **C3. Límites.** Una casa, siete sesiones, 107 fragmentos de fondo. Umbral validado en la misma casa. AUROC aproximado por 21 umbrales. Etiquetas débiles.
+
+## Lo que el título pregunta y dónde se responde
+
+- *Título desde el v2.* «Why Do Off-the-Shelf Speech Detectors Err in a Home with a Television?» En el v1 decía «Fail». [REFUTADO 2026-11-04 por la lectura en frío de las aperturas. «Fail» culpaba a los detectores de lo que en parte es un desajuste con la definición del objetivo.]
+- *La respuesta, en el resumen.* Los etiquetadores discriminan la voz en vivo de los sonidos de la casa (no es la discriminación), a dos de ellos el umbral por defecto les cuesta BA que otras sesiones recuperan (el umbral), y en el oráculo casi todas sus falsas alarmas caen en la TV (la fuente). Los VAD y Whisper discriminan peor. La misma respuesta, sin cifras, cierra el primer párrafo de la conclusión.
+- *Lo que un lector no debería llevarse.* Que los etiquetadores sean buenos detectores en esta casa (BA de 72 a 75 % en el oráculo). Que Silero VAD discrimine mal. Que el umbral validado funcione sin etiquetas del dominio o en otra casa. Que un detector de sonido de medios resuelva las falsas alarmas. Que las falsas alarmas en la TV respondan a voz y no a otro audio de la TV. Que el análisis haya sido confirmatorio.
 
 ## Decisiones de método
 
