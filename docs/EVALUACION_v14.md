@@ -1,0 +1,57 @@
+# Evaluación de la vuelta 2, sobre el v14
+
+La corrió la sesión que coordina la prueba el 4 de noviembre de 2026, con la misma regla y semillas nuevas (1105 y 2105). La entrega no aprueba, porque los dos lectores en frío se llevan conclusiones más fuertes que el registro (problema 1). Los otros tres problemas de la pasada no aparecen. Los dos lectores encuentran la respuesta al título, los tres controles aplicados a la tabla llevan a la conclusión del artículo y las tres lecciones están en la lista del revisor.
+
+## Resultado por parte
+
+| Parte | v13 | v14 |
+| --- | --- | --- |
+| Mecánica | pasa | pasa. El cuerpo llena la página 4, la 5 tiene solo referencias, no hay líneas de 7 caracteres o menos y el resumen tiene 168 palabras |
+| Jurado, resumen | 0,06 | 0,12, primero o segundo en los cuatro grupos |
+| Jurado, introducción | 0,12 | 0,12, primero o segundo en los cuatro grupos |
+| Jurado, apertura | 0,42 | 0,33 |
+| Lectores en frío | problemas 1 y 3 | problema 1 |
+
+Lo que corrigió el v14 llegó. Ningún lector se lleva ya «voz de TV», el lector 1 deduce solo la conjetura de que muchos fragmentos con TV no tienen voz, y el segundo control aplicado a la tabla señala a quien corresponde.
+
+## Los síntomas, cotejados con `docs/AFIRMACIONES.md`
+
+Como en la vuelta 1, son síntomas. Cada uno se piensa hasta su causa y se decide contra el registro, con su porqué en la lectura. Al lado de cada síntoma va lo que dice el cuerpo, para cotejar.
+
+1. **Problema 1, los otros cuatro detectores.** El lector 1 se lleva que su respuesta al título es «plain poor discrimination». El revisor les atribuye «weaker raw discrimination (L/B 0.63 to 0.80)» y señala que el resumen no matiza como la conclusión. R1.1, R1.2 y R1.3 no permiten concluirlo para los de solo decisiones, cuyo AUROC es de un punto, ni para Silero VAD, cuyo 0,801 probablemente está subestimado. El resumen dice «whereas the other detectors separate them less well» dos oraciones después de nombrar «poor discrimination» como la primera causa. El cuerpo dice «The decisions of the decision-only detectors separate live speech from household sounds poorly».
+2. **Problema 1, el umbral por defecto de AST.** El lector 1 se lleva que a dos etiquetadores el umbral por defecto les queda mal puesto. El revisor dice que «about 18 points for two taggers» cuenta a AST como falla del detector, cuando viene del reescalado del benchmark. R2.2 no permite concluir que AST, tal como se publicó, tenga mal puesto el umbral de 0,5. El resumen no menciona el reescalado. El cuerpo dice «For Silero VAD and AST the loss comes from the pipeline transformations».
+3. **«no threshold separates TV clips from live-speech clips».** Está en RQ3, en su respuesta y en la conclusión. El revisor lo lee como más de lo que muestra L/TV, de 0,64 a 0,71, que está por encima del azar, y como distinto del resumen, que dice «separate them poorly». El cuerpo dice «No threshold can then detect most live speech without many false alarms on TV clips». R3.5 sostiene la frase fuerte, y hay que cotejarla con la tabla.
+4. **La nota † de la Tabla 1.** «Decisions only, so AUROC equals BA and the BA columns coincide». En la tabla, WebRTC VAD tiene 0,628 contra 59,5 y Whisper tiny 0,773 contra 63,8. El revisor lo lee como un error. Es cierto solo entre el mismo par de grupos, como dice el cuerpo («its AUROC between two groups equals its BA between them»), y la BA de la tabla cuenta los fragmentos con TV como negativos.
+5. **El segundo control.** El revisor lo encuentra demasiado denso para una lectura («Judge the default threshold by its BA gap to the oracle threshold, not by a high AUROC beside a low BA, since BA also counts…»). Observación de quien coordina: la cláusula «not by a high AUROC beside a low BA» discute un control que este artículo no propone. Era el del v13.
+6. **«poor discrimination» en la segunda oración del resumen.** El lector 1 leyó responder a la TV como otra falla de discriminación, entre voz en vivo y TV. Recién después entendió que «discrimination» era frente a los sonidos de la casa.
+7. **Referentes del resumen.** El lector 1 pregunta frente a qué se miden los 18 puntos, si «recovers» es todo o casi todo, y qué es «the best threshold» y en qué se diferencia del de otras sesiones. Tampoco sabe cuáles son «the other detectors» y adivinó pyannote.
+8. **La respuesta de RQ2 en la conclusión.** El revisor nota que el umbral validado iguala al oráculo en Silero VAD (62,0) y que la conclusión no lo dice, y que empeora a PANNs. El cuerpo explica lo de Silero VAD con el intervalo que incluye el cero y dice que PANNs y PaSST cambian menos de tres puntos. Puede no pedir cambio.
+
+## Lo que la sesión que coordina no pasa como síntoma
+
+- Los marcadores TODO, por el doble ciego.
+- Pedidos de contenido nuevo, como intervalos en la tabla, tests de significación y tasas por grupo en la tabla.
+- Que las falsas alarmas en la TV no sean errores. El cuerpo lo trata con la definición del objetivo y la conjetura de la TV sin voz.
+- Que el grupo de voz en vivo incluya TV. Es la anotación, y el epígrafe ya lo dice.
+- Que RQ2 dependa de la TV porque la mayoría de los negativos son TV. Con tasas de acierto de 36 y 39 % en 0,5, que da el cuerpo, el umbral de E-PANNs y AST queda mal puesto con cualquiera de las dos definiciones.
+
+## Las respuestas de los lectores, textuales
+
+### Lector 1, solo el título y el resumen
+
+1. In one CHiME-Home living room, the four AudioSet taggers rank live speech above household noise well (AUROC ≥ 0.93). For two of them the default threshold costs about 18 balanced-accuracy points, and a threshold tuned on other sessions gets those points back. The error that remains is TV: even at the best threshold, about half of the TV clips with no live speech get flagged as speech.
+2. For the taggers, mostly because they respond to TV audio, and for two of them also because the default threshold is in the wrong place. Discrimination against ordinary household sounds is not the problem. ("the taggers classify about half of the TV clips without live speech as speech, against at most 3% of background clips"; "These false alarms call for a cue that separates live speech from TV audio, not for better discrimination of speech from household sounds.") For the other four detectors, the abstract's answer seems to be plain poor discrimination ("separate them less well"). So the title's answer depends on which detector you mean.
+3. (a) Report AUROC alongside balanced accuracy so ranking and threshold errors are separated. (b) Never use a tagger's default speech threshold; pick it on held-out sessions. (c) For home or voice-assistant VAD, break false alarms down by TV versus other background, and spend effort on telling live speech from loudspeaker playback rather than on a better speech-vs-noise model.
+4. "conflates poor discrimination, a misplaced threshold and responses to the TV": responding to TV is also a discrimination failure (live speech vs TV); only later did I see that "discrimination" means speech vs household sounds. "The four AudioSet taggers": which? Which are the "other detectors" (WebRTC, Silero, pyannote?). "reanalysing a public benchmark": whose? "the other detectors separate them less well": no number. "costs about 18 balanced-accuracy points": compared with what, the oracle threshold? Does "recovers" mean all 18 points or most? "At the best threshold": by what criterion, with or without TV clips among the negatives? Different from the cross-session one, and I couldn't tell which one the TV numbers use. "background clips": no speech and no TV? "separate them poorly from live-speech clips": what metric, what value? "clips": clip-level detection, not frame-level VAD.
+5. The title and last sentence are about detectors in general, but the TV result is only reported for the taggers, and sentence 3 says the other four have a discrimination problem. Calling TV speech an "error" is a task-definition choice; "half" seems low, which suggests many TV clips contain music or non-speech audio. The AUROC ≥ 0.93 headline leaves out the TV clips. One living room.
+6. Only to look at the per-detector table. A reanalysis with no new method and an unsurprising conclusion.
+
+### Lector 2, el revisor con cinco minutos, condensado sin cambiar lo que dice
+
+1. The AudioSet taggers already separate live speech from household sounds well, so a better speech-vs-noise model won't fix their errors in a living room. What costs them accuracy is that they fire on TV audio, plus a badly placed default threshold for E-PANNs and AST that a threshold tuned on other sessions fixes. Removing the TV false alarms needs a cue that tells a live talker from a loudspeaker.
+2. The taggers err mainly because they treat TV audio as speech. A misplaced threshold matters for only two taggers; for AST (and Silero) it is partly caused by the benchmark rescaling. The non-tagger detectors also have weaker raw discrimination (L/B 0.63 to 0.80). Very sure of itself, most of all about RQ3 ("no threshold separates").
+3. Lessons: three-part diagnosis (textbook, rarely this clean); AUROC only between groups whose label does not change with the target definition (partly new); false-alarm rate per type of negative (textbook, often skipped); score under two target definitions (mildly new); judge a default threshold by its BA gap to the oracle and re-estimate leave-one-session-out (textbook); check whether a benchmark rescales scores (textbook hygiene); clip-level taggers beat VADs on household sounds (known tendency).
+4. Could not tell: which benchmark, what "rescaled" means, how Whisper decides; group sizes (inferred about 83% of negatives are TV); "decisions exist only at 21 thresholds" appears only in the limitations; the † footnote says "AUROC equals BA" but the table shows 0.628 vs 59.5 and 0.773 vs 63.8, which looks like an error; whether the oracle is pooled or per session; intervals mentioned but not shown; "about half", "at most 3%" and "false alarms vs misses" are not in the table. Wording vs table: "no threshold separates" vs L/TV 0.64 to 0.71; "recovers the loss for the two taggers" while CV also recovers Silero, part of PaSST's gap, and lowers PANNs; nothing on Silero in RQ1.
+5. Attacks: TV "false alarms" may be TV speech an AudioSet tagger should flag; L includes TV; RQ2 tangled with RQ3 since most negatives are TV; the AST and Silero default belongs to the benchmark, yet "about 18 points for two taggers" counts AST as a detector failure; the checklist asks for AUROC of scores, not decisions, but the abstract's "the other detectors separate them less well" does not hedge; no intervals or tests; one home; Whisper small worse than tiny; reanalysis with no method.
+6. Mostly consistent. RQ3: abstract "separate them poorly", conclusion "no threshold separates", which overclaims. Threshold: abstract names two taggers without rescaling; conclusion adds Silero and rescaling but says CV recovers "the two taggers". Other detectors: abstract unqualified, conclusion limits to decisions. Scope: abstract never says one home in its claims.
+7. Not clear enough. First: state the data early (21 thresholds, group counts, whether TV clips are annotated for speech); fix the † footnote; make RQ3 wording match L/TV; report the Silero, PaSST and PANNs CV results; put per-group rates and CIs in the table; rewrite the checklist paragraph, too dense on one reading.
