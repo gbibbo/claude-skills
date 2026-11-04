@@ -56,3 +56,21 @@ Se leyó el PDF entero preguntando si cada párrafo sale del anterior y lleva al
 - *Conclusión.* Un control por respuesta.
 
 **Lo que cambió en el esquema.** El residuo en el oráculo pasa de RQ2 a abrir RQ3.
+
+## Pasada 3, lo que el lector tiene (v3)
+
+El v3 compiló con el cuerpo hasta el pie de la página 4 y las referencias solas en la 5. Se leyó entero preguntando, en cada uso de un término, sigla, convención o cita, si el lector ya lo tiene.
+
+| Lugar | Qué usa | Dónde se perdió | Por qué pasó | Qué se hace |
+| --- | --- | --- | --- | --- |
+| Resumen, 3 y 4 | «live and TV speech», «live speech» | «live» aparece sin atarse a «the speech of the people present» de la primera oración | El término se usa sin declararse | La primera oración dice «the live speech of the people present» |
+| Resumen, 2 | «TV speech that the target excludes» | «the target» no tiene referente en el resumen | Una convención del cuerpo usada en el resumen | «that the application excludes», que remite a la primera oración |
+| Intro 2 a 4, método | «live-only target», «TV-inclusive target» | Se usan desde el tercer párrafo y nunca se declaran. El segundo dice «live speech alone or live speech and TV» | El nombre se eligió en el glosario y no en el texto | Se declaran en el segundo párrafo, en cursiva, al presentar las dos definiciones |
+| Intro 2 | «The figure says little» | «figure» se lee como una figura del artículo | Una palabra con dos sentidos en el género | «This result says little about the detectors» |
+| Intro 4 | «how well a detector's scores separate them» | Un nombre nombra dos cosas. «separate» va para la voz en vivo contra la TV y «discriminate» para la parte 1 | El verbo de la parte no se usó donde se define la parte | «discriminate them». En todo el texto, «discriminate» queda para la voz en vivo contra los sonidos de la casa y «separate» para los demás pares |
+| Método, incertidumbre | «the 58 continuous segments», «the other six sessions» | Se usan antes de que la sección de datos los presente | El abordaje va antes de los datos, como pide la skill, y no glosa | «the corpus's 58 continuous recording segments», «the other six recording sessions», que se entienden donde aparecen |
+| Método, puntajes | «decision-only detectors» | El término aparece en la tabla y en 4.1 y no se declara | Nombre del glosario sin declarar | Se declara en la oración que dice que esos tres solo dan decisiones |
+| 4.1 | «only four thresholds fall inside its range» | «its range» es la escala del pipeline, contada en otra sección | Uso sin glosa de algo de otra sección | «inside the range to which the pipeline maps its scores (Sec. 3.2)» |
+| Resumen, 4.1, conclusión, tabla | «background sounds» y «household sounds» | Dos nombres para lo mismo | El fondo se nombró por el grupo y no por lo que contiene | «household sounds» para el sonido y «background clips» para el grupo. El epígrafe de la tabla pasa a «discriminate live speech from household sounds but separate it poorly from TV speech» |
+
+Nada se le explica al lector que ya sepa. AUROC y BA se expanden una vez sin definirse.
