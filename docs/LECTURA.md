@@ -74,3 +74,37 @@ El v3 compiló con el cuerpo hasta el pie de la página 4 y las referencias sola
 | Resumen, 4.1, conclusión, tabla | «background sounds» y «household sounds» | Dos nombres para lo mismo | El fondo se nombró por el grupo y no por lo que contiene | «household sounds» para el sonido y «background clips» para el grupo. El epígrafe de la tabla pasa a «discriminate live speech from household sounds but separate it poorly from TV speech» |
 
 Nada se le explica al lector que ya sepa. AUROC y BA se expanden una vez sin definirse.
+
+## Pasada 4, cada oración en serio (v4)
+
+Se leyó cada oración sola y al pie de la letra. Solo se anotan las que fallan.
+
+| Lugar | Oración | Qué falla | Por qué pasó | Qué se hace |
+| --- | --- | --- | --- | --- |
+| Resumen, 4 | «Its four AudioSet taggers…» | «Its» puede apuntar al corpus, el sustantivo más cercano | Referente lejano | «The four AudioSet taggers…» |
+| Resumen, 4 | «from other household sounds» | «other» hace de la voz en vivo un sonido de la casa | Un adverbio de más | «from household sounds» |
+| Resumen, 6 | «which their scores barely separate» | Con AUROC de 0,64 a 0,71, «barely» exagera | Palabra de fuerza sin número | «separate poorly» |
+| Intro 2 | «eight such detectors, used off the shelf» | Repite lo que dice «such» | Palabra de más | Sale «used off the shelf» |
+| Intro 2 | «Its annotation marks… and the benchmark scored…» | Dos ideas en 40 palabras | Dos hechos unidos por «and» | Dos oraciones |
+| Intro 2 | «This result says little about the detectors» | Falso al pie de la letra, dice que no superan al trivial | La oración quería decir otra cosa | «This result does not show where the detectors fall short» |
+| Intro 2 | «whose threshold or target hides it» | Metáfora. Un objetivo no esconde nada | Se resumió el mecanismo en un verbo | «if its threshold is misplaced or if the target excludes speech it responds to» |
+| Intro 3 | «…errs on TV speech that a live-only target excludes, which only information…» | «which» no tiene un referente claro | Una oración con tres ideas | Se parte. El error se nombra como sujeto del remedio |
+| RQ2 y RQ3 | Dos preguntas en cada una | La skill pide una pregunta por parte (indicación del 3 de noviembre sobre el v10 de ERC-LM) | Cada rótulo juntaba la medida y la intervención | RQ2 pregunta si el umbral validado recupera lo que pierde el umbral por defecto. RQ3 pregunta cuánto del error que queda cae en los fragmentos con TV |
+| Relacionado, umbral | «usually keeps the threshold of its documentation» | «usually» no tiene respaldo | Generalización sin fuente | «Without such an adjustment, a detector used off the shelf runs at the threshold of its documentation» |
+| Relacionado, fuente | «reported… figures that conflate» | «figures» se lee como figuras | Doble sentido | «results» |
+| Método | «each question is measured where its trace shows» | Una pregunta no se mide | Verbo equivocado | «each question is answered with the clips and the measure where that signature shows» |
+| Método | «no better than chance at any threshold» | El ordenamiento no depende del umbral | Mezcla de AUROC con decisiones | Sale «at any threshold» |
+| Método | «adds false alarms only on TV clips» | Vale solo con la definición de voz en vivo | Falta la condición | «Under the live-only target, …» |
+| Método | «measures the positive rate, the percentage…, in each group, the share…» | La aposición dentro de una lista obliga a releer | Lista con incisos | Dos oraciones |
+| 4.1 | «they fail in different ways» | Contradice «err» del título y da por sentada la falla | Verbo heredado del v1 | «they err in different ways» |
+| 4.2 | «their error must come from the threshold or from TV clips» | «must» es falso, también hay etiquetas débiles | Fuerza de más | «should lie in» |
+| 4.2 | «A misplaced threshold would lower BA at the default threshold below BA at the oracle threshold» | Tautología. Ningún umbral supera al oráculo | La huella se dijo como desigualdad y no como tamaño | «would show as a large gap between BA at the default and at the oracle threshold» |
+| 4.3 | «even at their oracle thresholds the taggers miss 34 to 54%» con la TV como voz | «oracle threshold» por defecto es el de la voz en vivo | Falta la definición del oráculo | «at their oracle thresholds for that target» |
+| 4.3, respuesta | «nearly all the error that remains… falls on TV clips» | Falso. En el oráculo, las pérdidas de voz en vivo (10 a 17 %) también son error. Lo que cae casi todo en la TV son las falsas alarmas | Se generalizó de las falsas alarmas al error | «nearly all the false alarms that remain» |
+| 4.3, respuesta | «because the scores respond to speech regardless of its source» | Depende de la conjetura, porque la TV puede subir los puntajes con audio que no es voz | Se cerró con la interpretación y no con lo medido | «because TV audio raises their speech scores toward those of live speech» |
+| Conclusión, 1 | «err for different reasons» | Vacía | Apertura de relleno | Sale. El párrafo abre con la respuesta a RQ1 |
+| Conclusión, 1 | «WebRTC VAD and the Whisper models do not» | Con AUROC de 0,63 a 0,77 discriminan, pero mal | Negación absoluta | «discriminate it poorly» |
+| Conclusión, 1 | «What remains for the taggers is TV speech» | La anotación marca la fuente, no la voz | Se nombró el contenido conjeturado | «TV clips» |
+| Conclusión, 2 | «Before adopting a default threshold…, select it» | Contradictoria, antes de adoptar el umbral por defecto se elige otro | La forma «Before…» forzada | «Instead of adopting…, select one…» |
+
+Cotejado con el registro. Cambian R3.5 (falsas alarmas y no error) y la respuesta de la conclusión. Ninguna cifra cambia.
