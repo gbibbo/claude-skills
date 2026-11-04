@@ -130,6 +130,13 @@ Indicaciones de Gabriel del 27 de octubre. Por qué. Gabriel no entendía «Task
 10. Se cuentan las palabras contra el límite del lugar con `scripts/control_tex.py`. Si el lugar limita el resumen por altura y no por palabras (la plantilla de ICASSP), el control se hace en el PDF y el tope en palabras que resulte se anota en la ficha. El resumen del v7 de ERC-LM tenía 150 palabras.
 11. **Si el rigor alarga el resumen más allá del tope,** se recortan cifras y cláusulas secundarias, nunca exactitud. Queda un hallazgo por oración y una cifra por hallazgo. En el v3 de la prueba, hacer exacta cada oración llevó el resumen de 176 a 197 palabras.
 
+Indicaciones del 3 de noviembre de 2026, con el v18 de ERC-LM (`ejemplo_erclm_v17_v18.md`). Por qué. El resumen del v17 era correcto y aun así un lector en frío salía de él con una conclusión que el artículo rechaza.
+
+12. **Si el título es una pregunta, el resumen la responde,** con la misma fuerza que la conclusión. En el v17 la respuesta estaba solo en la conclusión, y el lector del resumen la dedujo de un «Yet» y la exageró.
+13. **La cifra lleva el referente que la vuelve útil,** de dónde a dónde y frente a lo que el lector compara. «recovers about 30 balanced-accuracy points» pasó a «lifts balanced accuracy from 50 to about 80%, most of the way to the fine-tuned model».
+14. **La recomendación, aplicada al caso del propio artículo, lleva a su conclusión.** Si falta el paso que la sostiene, se suma, o la recomendación promete menos. En el v17, comparar el ordenamiento y calibrar igual le daba el crédito al ajuste fino, y lo que lo cuestionaba era la sonda.
+15. **Una palabra que el área lee de otro modo se cambia por la operación.** «calibrate» se leyó como calibración de probabilidades cuando se reestimaba un umbral. La supervisión de un análisis exploratorio se nombra («cross-validated on the test conditions»), para que el lector no suponga una fuga de datos.
+
 ## Título
 
 El título es corto y directo, de unas diez palabras, porque Gabriel lo pidió así el 29 de octubre y la mediana de 49 títulos de ICASSP es 11. Dice el objeto y lo que se encontró o se pregunta. «El título nombra la pregunta o las partes, para que el lector sepa qué se mide antes de leer el resumen.» [Matizado el 29 de octubre. Nombrar las tres partes alargó el título de la prueba a 18 palabras. Las partes pueden quedar para el resumen.] El de ERC-LM fue «Criterion, readout or representation? Auditing speech detection in an audio-language model as acoustic evidence weakens», que nombra las tres partes, el objeto y la condición. Se escribe al final, junto con el resumen, y se revisa con el glosario.
@@ -202,6 +209,8 @@ Una sola sección final, en tres párrafos, como en el v7 de ERC-LM.
 1. Una respuesta por pregunta, en orden y con su rótulo, en dos o tres frases.
 2. Un control concreto por respuesta, para quien trabaja con sistemas parecidos, en imperativo y con su momento y su porqué («Compare BA with AUROC in each condition before fine-tuning, since…»). Cada control le dice al experto algo que no sabía. Elegir umbrales en datos separados o revisar que el pipeline no aplique dos veces una sigmoide no son lecciones del artículo, son prácticas de manual. Si una respuesta no deja un control así, la conclusión trae menos controles.
 3. Los límites que no se dijeron donde aplicaban.
+
+Indicaciones del 3 de noviembre de 2026, con el v18 de ERC-LM. La respuesta a cada pregunta no achica ni agranda lo encontrado. «near-chance detection of short and noisy speech» sugería que el modelo fallaba en lo degradado, y fallaba en todas las condiciones. Cada pregunta deja su control, y el que va antes de la afirmación que el artículo cuestiona no puede faltar. Un control que repite la definición de una métrica («A gap that remains with the best threshold of each condition is one of ranking») no le enseña nada al experto y sale. La condición de la que depende un control (un lote balanceado) va con el control, porque quien se lleva la receta no lee el método. El epígrafe de una tabla define cada rótulo de sus filas, porque el lector apurado mira la tabla sin el método.
 
 Si el lugar y el espacio lo permiten, los controles pueden ir en su propia sección antes de la conclusión, con el mismo orden.
 
