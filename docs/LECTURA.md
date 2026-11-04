@@ -23,3 +23,36 @@ El v1 compiló en cinco páginas, con el cuerpo hasta los dos tercios de la segu
 **Encabezados.** Introducción, trabajo relacionado, método (abordaje, datos y detectores), resultados por parte con su pregunta, conclusión. Son cortos y dicen de qué trata cada sección.
 
 **En frío.** Un subagente sin contexto leyó solo el título y las dos primeras oraciones del resumen del v2. Lo que dijo y lo que se hizo va debajo.
+
+**Lo que dijo el lector en frío** (título y dos oraciones del v2 en su borrador previo, con «Fail» en el título). Entendió de qué trata y por qué importa. Señaló cinco cosas.
+1. «which a voice-controlled device must ignore» no dice si se refiere a la voz de la TV o también a los sonidos, y la oración no nombra la voz que el detector sí tiene que encontrar. *Causa.* La oración enumera solo lo que hay que rechazar y deja el objetivo implícito. *Se hizo.* «must separate the speech of the people present from household sounds and, for voice-controlled devices, from television (TV) speech».
+2. «its scores lack information about speech» le sonó informal. *Causa.* Palabra de todos los días donde el área dice «discriminate». *Se hizo.* «its scores fail to discriminate speech from other sounds».
+3. «responds to TV speech» solo es un error si la etiqueta excluye la TV. *Causa.* Faltaba el paso que vuelve error a la respuesta. *Se hizo.* «responds to TV speech that the target excludes».
+4. «Fail» en el título culpa al detector de lo que puede ser un desajuste con la definición del objetivo, y da por sentada una falla que dos oraciones no muestran. *Causa.* El verbo afirma más de lo que el artículo sostiene. La respuesta del artículo es que los etiquetadores fallan poco en discriminar y yerran por el umbral y por la voz de la TV. *Se hizo.* «Err», que solo dice que hay errores y deja la causa como pregunta.
+5. Que la exactitud mezcla discriminación y umbral es sabido. *Causa.* La segunda oración tiene que dar el hueco en general, como pide la skill, y lo nuevo es la tercera fuente y cómo se aísla. *Se hizo.* Se mantiene, porque la segunda oración del género trae la limitación dicha en general, y la tercera nombra el corpus con anotación separada, que es lo que permite aislar. No se adopta nombrar los remedios en la segunda oración, porque cuesta unas 15 palabras y el resumen ya está en el tope. La última oración dice el remedio que importa.
+
+## Pasada 2, la línea (v2)
+
+Se leyó el PDF entero preguntando si cada párrafo sale del anterior y lleva al siguiente.
+
+| Lugar | Qué sabe el lector ahora | Qué espera | Dónde se perdió | Por qué pasó | Qué se hace |
+| --- | --- | --- | --- | --- | --- |
+| Intro 1 | Qué hace un detector de voz, que la casa es difícil y que la TV cuenta o no según la aplicación | Saber qué detectores se usan | La última oración salta a «several kinds of model» sin bisagra, después de hablar de aplicaciones | Las herramientas llegan al final, lejos del benchmark que las prueba, y la dificultad de la casa queda en el medio | Se reordena. Papel de la tarea, herramientas que la hacen sin reentrenar, la casa como dominio difícil para ellas, la TV según la aplicación. Así el párrafo termina donde empieza el benchmark |
+| Intro 2 | El benchmark, las dos definiciones y que el F1 no supera al trivial | Por qué | Nada en la línea | | |
+| Intro 3 | Tres puntos donde entra el error | Cómo se separan | Nada | | |
+| Intro 4 y RQ | Los tres grupos y las tres preguntas | | Nada | | |
+| Relacionado, umbral | Silero recomienda 0,5, Saerens, nuestro umbral | | El párrafo abre con un hecho (el umbral de la documentación) y no con el problema que estudiaron los antecedentes | Falta el primer paso del orden del trabajo relacionado | Abre con el problema, un umbral elegido en un dominio puede no servir en otro porque cambian las proporciones de clases y los puntajes |
+| Método | Huellas, medidas, datos, detectores, pipeline | | Nada | | |
+| 4.1 | Los etiquetadores discriminan, los de solo decisiones no | | Nada | | |
+| 4.2, último párrafo | El oráculo de los etiquetadores con las dos definiciones y la respuesta a RQ2 en el mismo párrafo | | El párrafo hace dos cosas, cierra RQ2 y abre RQ3 | El residuo en el oráculo es premisa de RQ3 y está antes de la respuesta a RQ2 | La respuesta a RQ2 cierra el párrafo del umbral validado. El residuo pasa a abrir 4.3 como la observación que plantea la pregunta |
+| 4.3 | Falsas alarmas en la TV, AUROC entre voz en vivo y TV, la figura | | «Every detector classifies 35 to 50%…» llega después de la conclusión sobre la fuente y trata de otra cosa, de los ocho detectores | La figura muestra la expectativa del primer párrafo y quedó al final del segundo | La oración de la figura va después de la expectativa, antes de las cifras de los etiquetadores |
+
+**Imagen del problema al final de cada sección.**
+- *Resumen.* Detectores sin reentrenar yerran en una casa con TV, y el reanálisis separa tres causas. Los etiquetadores discriminan, su umbral puede estar mal, y lo que queda es la voz de la TV.
+- *Introducción.* El F1 del benchmark no dice por qué yerran los detectores. El error puede venir del puntaje, del umbral o de la comparación con una etiqueta que excluye la TV, y tres grupos de fragmentos aíslan cada una.
+- *Trabajo relacionado.* Nadie midió la discriminación de la voz en vivo apartada de la TV, ni cuánto del error explica la TV.
+- *Método.* Cada fuente se mide en los fragmentos donde deja su huella.
+- *Resultados.* Los etiquetadores discriminan, el umbral por defecto cuesta mucho a tres detectores y se recupera en otras sesiones, y lo que queda son falsas alarmas en la TV que ningún umbral separa.
+- *Conclusión.* Un control por respuesta.
+
+**Lo que cambió en el esquema.** El residuo en el oráculo pasa de RQ2 a abrir RQ3.
