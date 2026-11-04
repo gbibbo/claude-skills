@@ -1,35 +1,37 @@
-# Revisión de la versión entregada (v13)
+# Revisión de la versión entregada (v14)
 
-Leído entero el 4 de noviembre de 2026, de corrido, en el PDF del v11, como lo leería un revisor exigente de ICASSP y como lo va a leer Gabriel, sin una lista en la mano. Lo escribió y lo leyó la misma sesión, un escritor sin contexto previo que siguió `redactar-articulo/SKILL.md`. La lectura encontró tres defectos chicos que el v12 corrige («although» donde la lógica pide «yet», «evaluated» dos veces seguidas, y el cierre del párrafo de RQ3 en el trabajo relacionado, que hablaba de error cuando la pregunta es por las falsas alarmas). Ese cierre dejó una línea corta («for.»), y el v13 lo reescribe como «RQ3 measures how many of the detectors' false alarms fall on TV clips». El resto de esta revisión vale para el v13, que es el v11 con esos cambios, y se controló en su PDF.
+Leído entero el 4 de noviembre de 2026, de corrido, en el PDF del v14, como lo leería un revisor exigente de ICASSP y como lo va a leer Gabriel. Lo escribió y lo leyó la misma sesión, un escritor sin contexto previo que siguió `redactar-articulo/SKILL.md`. El v14 responde a la evaluación externa del v13 (`docs/EVALUACION_v13.md`), cuyos síntomas, causas y decisiones están en `docs/LECTURA.md`, «Vuelta 1 de la evaluación externa». La revisión del v13 queda resumida al final.
 
 ## Veredicto
 
-Se entiende y se sigue como una línea. El problema (una cifra agregada que no dice por qué yerran los detectores) lleva a tres fuentes de error derivadas del camino de una decisión, la anotación separada las aísla, cada pregunta se contesta al final de su sección y la conclusión vuelve a las tres con un control cada una. Suena a un colega del área. Lo más débil es la densidad de cifras en los resultados, que viene del contenido fijo, y que dos de los ocho detectores se midieron a través de transformaciones del pipeline del propio benchmark.
+Se entiende y se sigue como una línea, y ahora el resumen y la conclusión dicen lo que el registro sostiene con la misma fuerza. La evaluación del v13 mostró que el resumen y la conclusión hablaban de la voz de la TV donde lo medido es el audio de la TV, que su remedio oponía la fuente a «a better detector» y que el segundo control, aplicado a la tabla, contradecía el argumento del artículo. Las tres cosas tenían la misma causa, decir el resultado con su interpretación y no con la medida que lo sostiene. El v14 lo corrige en todo el artículo, no solo donde los lectores lo vieron. Lo más débil sigue siendo la densidad de cifras en los resultados, que viene del contenido fijo, y que dos detectores se miden con transformaciones del pipeline del propio benchmark.
 
 ## Lo que funciona
 
-- **Las aperturas.** La primera oración del resumen nombra la tarea, dice dónde importa y qué exige. La segunda da el hueco en general, sin cifras ni el resultado del benchmark. La introducción abre desde otro lugar, el papel del detector en los sistemas que lo usan, con citas, y llega a la casa y a la TV en su propio orden.
-- **El título pregunta y el resumen responde.** Los etiquetadores discriminan bien, a dos de ellos el umbral por defecto les cuesta BA que otras sesiones recuperan, y sus falsas alarmas caen en la TV. La conclusión da la misma respuesta con la misma fuerza y sin cifras.
-- **Las tres partes salen del mecanismo.** Puntaje, umbral y comparación con la etiqueta, y el texto no llama etapa del detector a la tercera. Los nombres (discrimination, decision threshold, speech source) se mantienen de la introducción a la conclusión, en el trabajo relacionado, el método, los encabezados de resultados y la tabla.
-- **Cada resultado lleva su causa y su fuerza.** Las causas medidas van como evidencia y las demás con «we conjecture», «probably» o «possibly», con la prueba que las separaría.
-- **Los epígrafes se leen solos.** El de la tabla define cada columna y cada marca, y el título de la figura dice la conclusión.
-- **Los controles de la conclusión, aplicados al propio caso, llevan a su conclusión.** El primero no reemplaza a los etiquetadores, el segundo señala a E-PANNs y AST, y el tercero lleva las falsas alarmas a la TV.
+- **El resumen responde el título con lo medido.** Los etiquetadores discriminan la voz en vivo de los sonidos de la casa (AUROC de 0,93 o más), a dos de ellos el umbral por defecto les cuesta unos 18 puntos de BA que otras sesiones recuperan, y en el mejor umbral clasifican como voz la mitad de los fragmentos con TV contra 3 % o menos del fondo. La tasa reemplaza a la parte de las falsas alarmas, que dependía del tamaño de los grupos.
+- **La conclusión y el resumen dicen lo mismo.** Nombran los mismos detectores para RQ2, y la última oración de las dos se limita a las falsas alarmas de los etiquetadores y a lo que el artículo puede decir de ellas, que mejor discriminación entre voz y sonidos de la casa no las quitaría.
+- **Los controles, aplicados fila por fila, llevan a la conclusión del artículo.** El primero pide el AUROC de los puntajes y no de las decisiones. El segundo juzga el umbral por la brecha hasta el oráculo, que señala a E-PANNs, AST y Silero VAD y no a PANNs ni, con fuerza, a PaSST. El tercero compara tasas, que en los etiquetadores apuntan a la TV y en WebRTC VAD no.
+- **El revisor apurado encuentra los términos donde mira.** El epígrafe de la tabla define los grupos, las dos definiciones, los tres umbrales y las marcas, y el título de la figura dice lo que el texto saca de ella.
+- **Las aperturas, las tres partes y la fuerza de cada causa** siguen como en el v13 (ver abajo).
 
 ## Lo que no, y por qué
 
-1. **Los resultados 4.1 y 4.2 son densos.** En 4.2 el lector cruza unas quince cifras en cuatro párrafos. *Causa.* El contenido es fijo y no admite apéndice, así que las ramas laterales (el cálculo por cuadro de WebRTC VAD, las conjeturas sobre Whisper, la conjetura de la TV sin voz) se quedan en el cuerpo. La pasada del largo las habría sacado. Se las dejó en pocas oraciones y con su fuerza de conjetura.
-2. **Silero VAD y AST se miden con el pipeline del benchmark, que les cambia la escala.** Un revisor va a preguntar por qué no se volvió a correr. *Causa.* Solo están las decisiones guardadas. El texto lo dice en el método y en cada resultado afectado, y aclara que esas cifras no describen a los detectores publicados. Es la pregunta 4 de `docs/PREGUNTAS.md`.
-3. **Silero VAD queda sin respuesta en RQ1.** La respuesta habla de los etiquetadores y de los tres detectores que solo dan decisiones. *Causa.* El registro dice que su 0,801 probablemente está subestimado, y afirmar que discrimina bien o mal sería agrandar el resultado. Es honesto, y un lector puede echarlo en falta.
-4. **El umbral validado empeora a PANNs** (69,5 contra 71,1 % en la tabla). El texto dice que recupera la pérdida de E-PANNs y AST, que es cierto, y no comenta PANNs. Un revisor que lea la tabla puede preguntarlo. No se agregó porque el contenido no lo trae como resultado.
-5. **La tabla flota al pie del método.** Se imprime arriba de la página 3, antes del párrafo de resultados que la presenta. El epígrafe define todos sus términos, así que se lee sola.
-6. **Las referencias al benchmark y al código son marcas rojas** (`\todo{cita del benchmark}` y `\todo{enlace anónimo}`), como pide la ficha para el doble ciego.
+1. **Los resultados 4.1 y 4.2 siguen densos.** *Causa.* El contenido es fijo y sin apéndice, así que las ramas laterales (el cálculo por cuadro de WebRTC VAD, las conjeturas sobre Whisper, la de la TV sin voz) se quedan en el cuerpo, en pocas oraciones y con su fuerza de conjetura.
+2. **Silero VAD y AST se miden con el pipeline del benchmark, que les cambia la escala.** El texto lo dice en el método, en cada resultado afectado y en la conclusión («through rescaled scores»). Es la pregunta 4 de `docs/PREGUNTAS.md`.
+3. **La página 4 queda llena hasta el pie.** Cualquier oración que se sume obliga a sacar otra. Las referencias empiezan en la página 5.
+4. **El resumen está en 168 palabras**, con cuatro cifras (0,93, 18, la mitad y 3 %), una más que la mediana del género y dentro del 90 %. Cada una lleva su referente.
+5. **Las marcas rojas del benchmark y del código** siguen, como pide la ficha para el doble ciego.
 
 ## Lo que se leyó y cómo
 
-Nueve pasadas sobre el PDF compilado (aperturas y título, la línea, lo que el lector tiene, cada oración en serio, una idea en un lugar, cada enunciado se explica a sí mismo, el lenguaje del área, el revisor apurado y el largo), cada una anotada en `docs/LECTURA.md` con las causas. Un lector en frío leyó solo el título y las dos primeras oraciones del resumen, y sus cinco observaciones cambiaron el título y las dos oraciones. El jurado y el lector apurado en frío no se corrieron, porque son la evaluación externa de esta prueba.
+Nueve pasadas sobre el PDF compilado hasta el v13, cada una anotada en `docs/LECTURA.md`, y la lectura de entrega. Después, la evaluación externa del v13 (jurado y dos lectores en frío, corridos por la sesión que coordina) y la vuelta que produjo el v14, pensada síntoma por síntoma hasta su causa y cotejada con `docs/AFIRMACIONES.md`, donde quedaron marcadas como refutadas las entradas equivocadas (R1.3, C1, C2, R3.1, R3.5 y la RQ3 anterior). El hueco de la página 3 no aparece en el v14.
 
 ## Para Gabriel
 
-- **El PDF.** `entrega/paper.pdf`, copia del `paper/paper_v13.pdf` del artefacto de la corrida. El `.tex` es `entrega/paper.tex`.
-- **Los controles.** El cuerpo termina en la página 4 y las referencias en la 5. `lineas_cortas.py --hasta 4 --max 7` no encuentra ninguna. El resumen tiene 168 palabras, debajo del tope provisorio de 170.
+- **El PDF.** `entrega/paper.pdf`, copia del `paper/paper_v14.pdf` del artefacto de la corrida. El `.tex` es `entrega/paper.tex`.
+- **Los controles.** El cuerpo termina en la página 4 y las referencias en la 5. `lineas_cortas.py --hasta 4 --max 7` no encuentra ninguna. El resumen tiene 168 palabras.
 - **Qué decide él.** Las seis preguntas de `docs/PREGUNTAS.md`. La que más pesa es la 4, si se pueden volver a correr Silero VAD y AST sin las transformaciones del pipeline. La 1, si el reanálisis es nuevo frente a lo publicado, decide si el artículo se puede enviar.
+
+## La revisión del v13, resumida
+
+El v13 se leyó entero en el PDF del v11 y se corrigieron tres defectos chicos («although» por «yet», «evaluated» repetido y el cierre del párrafo de RQ3 en el trabajo relacionado). Su veredicto fue que se entendía y se seguía como una línea. No vio lo que la evaluación externa encontró, porque quien escribe lee en el resumen lo que quiso decir, y porque el cotejo de los controles con el propio caso se hizo de memoria y no sobre la tabla.
