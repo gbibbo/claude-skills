@@ -222,6 +222,8 @@ Un borrador que explica más ocupa más. En el v7 de ERC-LM el primer borrador s
 5. El tamaño de las figuras.
 6. Las frases, con la prueba de borrar cada palabra.
 
+Antes que todo eso van las líneas cortas, porque no cuestan contenido. `scripts/lineas_cortas.py` lista los renglones del cuerpo con pocos caracteres, casi siempre la última línea de un párrafo («rion.», «more.») o la que queda antes de una ecuación («when»). Se reescribe el párrafo para que esa palabra suba a la línea anterior y cada una gana un renglón. La reescritura cambia una palabra por otra más precisa o saca una que sobra, y se lee de corrido como la anterior. Si la única forma es sacar una premisa o un referente, la línea se queda (indicación de Gabriel del 3 de noviembre de 2026, con el v18 de ERC-LM).
+
 No se recortan las definiciones, la explicación de las preguntas, las causas de los resultados ni las bisagras. No se tocan márgenes, fuentes ni espacios del formato del lugar. Si después de todo no entra, se le pregunta a Gabriel qué sale.
 
 ## Cómo estudiar artículos de ejemplo
