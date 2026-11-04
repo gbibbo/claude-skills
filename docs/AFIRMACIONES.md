@@ -1,6 +1,6 @@
 # Registro de afirmaciones
 
-Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada. Cada afirmación del artículo tiene sus premisas, la fuente de cada número, sobre qué se midió, si es confirmatoria o exploratoria, qué no permite concluir y cómo estuvo escrita en cada versión. Las decisiones de método van al final, cada una con el requisito de la pregunta que la justifica y el documento donde consta el motivo.
+Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada hasta el v13, la versión entregada. Cada afirmación del artículo tiene sus premisas, la fuente de cada número, sobre qué se midió, si es confirmatoria o exploratoria, qué no permite concluir y cómo estuvo escrita en cada versión. Las decisiones de método van al final, cada una con el requisito de la pregunta que la justifica y el documento donde consta el motivo.
 
 **Lo común a todas.** Todo el análisis es exploratorio. Los grupos, el umbral validado entre sesiones y el bootstrap se definieron después de conocer las cifras agregadas del benchmark (`docs/CONTENIDO.md`, «Cómo se midió»). Nada se fijó antes de ver los datos. Datos, CHiME-Home, 1946 fragmentos de 4 s de una sola casa, 7 sesiones y 58 segmentos continuos. Detectores sin reentrenar, con las decisiones que el benchmark guardó en 21 umbrales. Salvo que se diga otra cosa, BA, umbral oráculo y falsas alarmas son con la definición de solo voz en vivo. Los intervalos son del 95 %, por bootstrap de 2000 remuestreos de los 58 segmentos, con los umbrales oráculo y validado reelegidos en cada remuestreo. Las cifras salen de `tools/salida/partes.csv` e `informe_partes.txt`, y las del clasificador trivial de `informe_analisis.txt`. `tools/verificar_cifras.py` las recalcula desde `metricas.csv` y coincide hasta el tercer decimal, salvo dos AUROC de la tabla (PREGUNTAS 5). Lo que cada trabajo citado sostiene sale de `docs/CONTENIDO.md`, «Trabajo previo», y de la verificación contra la fuente primaria que declara `paper/refs.bib`. No se volvió a verificar.
 
@@ -25,7 +25,7 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada. Cada a
 ## RQ1, discriminación
 
 **R1.1. Los etiquetadores discriminan la voz en vivo del fondo.**
-- *Texto.* «AUROC from 0.934 (E-PANNs) to 0.985 [0.976, 0.992] (PaSST). At their oracle thresholds they detect 83 to 90% of the live-speech clips with at most 3% false alarms on background clips.» Resumen, «The four taggers discriminate live speech from background sounds (AUROC ≥ 0.93)».
+- *Texto.* «AUROC from 0.934 (E-PANNs) to 0.985 [0.976, 0.992] (PaSST). At their oracle thresholds they reach hit rates of 83 to 90% on live-speech clips at false-alarm rates of at most 3% on background clips.» Resumen, «The four AudioSet taggers discriminate live speech from household sounds better than the voice activity detectors and Whisper models, with an AUROC of at least 0.93».
 - *Cifras.* `auroc_viva_nada` 0,934, 0,972, 0,956, 0,985. `tasa_viva_en_umax_cmf` 0,870, 0,833, 0,901, 0,877. `tasa_nada_en_umax_cmf` 0,009, 0, 0,028, 0.
 - *Referente.* Azar 0,5.
 - *No permite concluir.* Que discriminen la voz en vivo de la voz de la TV (R3.2 dice que no). Que sirvan como detectores en esta casa, porque su BA en el oráculo es de 72 a 75 %. Que el resultado se mantenga en otras casas o con otro sonido de fondo. Que los etiquetadores sean mejores VAD en general.
@@ -44,7 +44,7 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada. Cada a
 - *No permite concluir.* Que la causa de las pérdidas de Whisper sea la voz de niños, ni que Whisper small alucine en estos fragmentos.
 
 **R1.4. Respuesta a RQ1.**
-- *Texto.* «the taggers' scores carry the information needed to discriminate live speech from background sounds, and a lack of discrimination explains little of their error. The decision-only detectors discriminate poorly and have no threshold to tune, so their remedy is another detector or another rule for aggregating frames.»
+- *Texto.* «the taggers' scores carry the information needed to discriminate live speech from background sounds, and a lack of discrimination explains little of their error. The decision-only detectors discriminate poorly and have no threshold to tune, so their remedy is another detector or another frame aggregation rule.»
 - *No permite concluir.* Nada sobre Silero VAD, que queda fuera de las dos frases.
 
 ## RQ2, umbral de decisión
@@ -61,7 +61,7 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada. Cada a
 - *No permite concluir.* Que Silero VAD o AST, tal como se publicaron, tengan mal puesto el umbral de 0,5. Las cifras describen el pipeline del benchmark.
 
 **R2.3. El umbral validado entre sesiones recupera la pérdida.**
-- *Texto.* «The cross-validated threshold recovers the loss without labels from the evaluated session. It brings AST to 74.4% and E-PANNs to 74.3%, gains over the default threshold of 17.5 [12.1, 23.0] and 19.2 [14.8, 22.9] points, within half a point of the oracle. For Silero VAD the gain is 12.0 points, with an interval of [−3.8, 20.0] that includes zero.» Resumen, «one selected on other recording sessions raises balanced accuracy from about 56% to 74%».
+- *Texto.* «The cross-validated threshold recovers that loss. It brings AST to 74.4% and E-PANNs to 74.3%, gains over the default threshold of 17.5 [12.1, 23.0] and 19.2 [14.8, 22.9] points, within half a point of the oracle. For Silero VAD the gain is 12.0 points, with an interval of [−3.8, 20.0] that includes zero.» Resumen, «one selected on other recording sessions raises balanced accuracy from about 56% to 74%».
 - *Supervisión.* Usa las etiquetas de las otras seis sesiones de la misma casa. No usa etiquetas de la sesión evaluada.
 - *Cifras.* `baloso_cmf` 0,744 y 0,743, `gan_loso_cmf` con sus intervalos. De 55,1 y 56,9 a 74,3 y 74,4 en el resumen.
 - *No permite concluir.* Que funcione sin etiquetas del dominio, ni entre casas. Que mejore a todos los detectores, porque en PANNs la ganancia es −1,6 [−5,0, 2,3] y en PaSST 2,8 [−0,7, 6,3] (no van en el texto, están en la tabla como BA).
@@ -74,7 +74,7 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada. Cada a
 ## RQ3, fuente de la voz
 
 **R3.1. Las falsas alarmas de los etiquetadores caen en la TV.**
-- *Texto.* «the taggers raise false alarms on 46 to 48% of the TV clips, and these make up 99 to 100% of all their false alarms. Their AUROC between TV and background clips, from 0.71 to 0.85, shows that TV audio raises their speech scores.» Resumen, «nearly all false alarms of the taggers fall on clips with TV and no live speech».
+- *Texto.* «the taggers raise false alarms on 46 to 48% of the TV clips, and these make up 99 to 100% of all their false alarms. Their AUROC between TV and background clips, from 0.71 to 0.85, shows that TV audio raises their speech scores.» Resumen, «At the oracle threshold, nearly all the taggers' false alarms fall on TV clips without live speech, which their scores separate poorly from live-speech clips».
 - *Cifras.* `tasa_tv_en_umax_cmf` 0,461 a 0,480. Composición de falsos positivos de `informe_analisis.txt`, 0,99 a 1,00. `auroc_tv_nada` 0,710 a 0,851.
 - *Condición.* En el umbral oráculo de cada etiquetador.
 - *No permite concluir.* Que sea la voz de la TV y no otro audio de la TV lo que sube los puntajes. La anotación marca la fuente, no la voz.
@@ -108,6 +108,13 @@ Abierto el 4 de noviembre de 2026 con el v1 y actualizado en cada pasada. Cada a
 - *Antes.* v1 a v5, el segundo control pedía elegir el umbral en sesiones etiquetadas «since a clip-level and a frame-wise output placed the oracle threshold at 0.05 and 0.80». [REFUTADO 2026-11-04 por la pasada de una idea en un lugar. Repetía cifras del cuerpo, y sin ellas era una práctica de manual. Lo que el artículo agrega es cómo reconocer que el problema es el umbral.]
 
 **C3. Límites.** Una casa, siete sesiones, 107 fragmentos de fondo. Umbral validado en la misma casa. AUROC aproximado por 21 umbrales. Etiquetas débiles.
+
+## Las preguntas tal como quedaron
+
+- **RQ1 (Discrimination).** «Do the scores of each detector discriminate live-speech clips from background clips, or do they lack discriminative information about live speech?»
+- **RQ2 (Decision threshold).** «Does a threshold selected on the other recording sessions of the same home recover the balanced accuracy that the default threshold loses against the oracle threshold?»
+- **RQ3 (Speech source).** «Do the false alarms that remain at the oracle threshold fall on TV clips or on background clips?»
+- *Antes.* Hasta el v4, RQ2 y RQ3 tenían dos preguntas cada una (cuánto pierde y cuánto recupera, cuánto cae en la TV y si los puntajes separan). Se partieron por la indicación de una pregunta por parte.
 
 ## Lo que el título pregunta y dónde se responde
 

@@ -32,12 +32,12 @@ Las partes salen del camino de una decisión por fragmento. El detector lleva el
 
 | Sección | Columnas previstas | Columnas reales en el PDF |
 | --- | --- | --- |
-| Título y resumen | 0,6 | |
-| Introducción | 1,1 | |
-| Trabajo relacionado | 0,6 | |
-| Método | 1,5 | |
-| Resultados, con tabla y figura | 2,7 | |
-| Conclusión | 0,7 | |
+| Título y resumen | 0,6 | 0,6 |
+| Introducción | 1,1 | 1,5 |
+| Trabajo relacionado | 0,6 | 0,6 |
+| Método | 1,5 | 1,6 |
+| Resultados, con tabla y figura | 2,7 | 2,6 |
+| Conclusión | 0,7 | 0,6 |
 
 ## Cifras del cuerpo
 
@@ -104,4 +104,8 @@ Todas salen de `tools/salida/partes.csv` e `informe_partes.txt` (salida del aná
 
 ## Cambios del esquema en las pasadas
 
-Se anotan en `docs/LECTURA.md`, en la pasada que los pidió.
+El detalle está en `docs/LECTURA.md`, en la pasada que los pidió.
+- **Pasada 1.** La introducción abre desde el papel del detector en los sistemas que lo usan y no desde la casa, para no repetir la primera oración del resumen.
+- **Pasada 2.** En el primer párrafo de la introducción las herramientas van antes que la dificultad de la casa. El residuo en el oráculo con las dos definiciones pasa de RQ2 a abrir RQ3. En 4.3 la figura va después de la expectativa.
+- **Pasadas 4 y 5.** RQ2 y RQ3 pasan a ser una pregunta cada una. El abordaje del método dice el requisito de cada pregunta y la decisión que sale de él, y la huella de cada fuente pasa a la expectativa que abre cada resultado. Las respuestas y la conclusión ya no repiten cifras. El segundo control de la conclusión pasa a pedir la BA en el umbral por defecto al lado del AUROC.
+- **El glosario** no cambió de términos. Se fijó que «discriminate» va solo para la voz en vivo contra los sonidos de la casa y «separate» para los demás pares, y que «household sounds» nombra el sonido y «background clips» el grupo.

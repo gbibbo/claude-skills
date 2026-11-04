@@ -201,3 +201,7 @@ Se leyeron solo el título, el resumen, la introducción, la figura con la tabla
 | «the live-only target.» | Método, fuente | La lista de medidas sin «that falls» |
 
 Con eso el v10 terminó el cuerpo en la página 4, con las referencias desde el pie de esa página. Quedaban «target.» (7 caracteres, en el método) y «rate)/2.» (8). El v11 dice «Unless noted» y «through them», y las dos suben.
+
+## Lectura de entrega (v11)
+
+Se leyó el v11 entero, de corrido, sin una pregunta de pasada. No se encontró dónde volver atrás, qué no entender ni qué no creer. Quedaron tres defectos chicos, que el v12 corrigió. En el resumen, «although each calls for a different remedy» decía una concesión donde la lógica es un contraste, y pasa a «yet». En la introducción, «evaluated» aparecía en dos oraciones seguidas, y la segunda pasa a «It reported results for each detector». En el trabajo relacionado, el cierre del párrafo de RQ3 hablaba del error y la pregunta es por las falsas alarmas. Ese cierre nuevo dejó una línea de cuatro caracteres, y el v13 lo reescribe como «RQ3 measures how many of the detectors' false alarms fall on TV clips». El veredicto y lo que queda débil están en `docs/REVISION.md`.
