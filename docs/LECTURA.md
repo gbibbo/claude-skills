@@ -108,3 +108,26 @@ Se leyó cada oración sola y al pie de la letra. Solo se anotan las que fallan.
 | Conclusión, 2 | «Before adopting a default threshold…, select it» | Contradictoria, antes de adoptar el umbral por defecto se elige otro | La forma «Before…» forzada | «Instead of adopting…, select one…» |
 
 Cotejado con el registro. Cambian R3.5 (falsas alarmas y no error) y la respuesta de la conclusión. Ninguna cifra cambia.
+
+## Pasada 5, una idea en un lugar (v5)
+
+El v5 compiló con el cuerpo en la página 4 y las referencias en la 5. Se listaron las ideas del texto con cada lugar donde aparecen y se eligió el lugar donde mejor sirven.
+
+| Idea | Dónde aparecía | Dónde queda | Por qué ahí |
+| --- | --- | --- | --- |
+| Voz en vivo y fondo tienen la misma etiqueta con las dos definiciones | Intro 4, RQ1, método (discriminación) | Intro 4. El método y RQ1 la usan sin volver a explicarla | Ahí se deriva cómo la anotación aísla las tres fuentes |
+| Las definiciones difieren solo en los fragmentos con TV | Intro 4, RQ3, método (fuente), 4.3 | Intro 4, y 4.3 como premisa breve de su inferencia | En 4.3 sostiene un «so». En RQ3 y el método repetía |
+| 67,5 y 94,5 % de positivos | Intro 2 y datos | Intro 2 | Ahí explica el F1 del clasificador trivial. Datos da solo los conteos |
+| Silero VAD recomienda 0,5 | Relacionado (umbral) y método | Método | Es una decisión de método. El trabajo relacionado dice solo que sin ajuste se usa el umbral de la documentación |
+| La huella de cada fuente («scores without information would rank… no better than chance», «a misplaced threshold lowers accuracy…», «a response to TV speech adds false alarms only on TV clips») | Método y la primera oración de cada subsección de resultados | Resultados, como expectativa | El método pasa a decir el requisito de cada pregunta y la decisión que sale de él. Lo que se esperaría ver, si una causa fuera cierta, abre cada resultado |
+| El umbral validado no usa etiquetas de la sesión evaluada | Método y 4.2 | Método | Es la definición |
+| El oráculo es el mejor umbral para los fragmentos evaluados | RQ2 y método | Método | «oracle threshold» es un término del área y RQ2 lo usa sin glosa |
+| Un fragmento es voz si lo es alguno de sus cuadros | Método y 4.1 (WebRTC) | Método. 4.1 remite («with max-pooling over its 400 frames») | |
+| El benchmark mezcla discriminación y respuesta a la TV | Intro 2 y relacionado (fuente) | Intro 2. El relacionado remite | |
+| Cifras en las respuestas y en la conclusión | «12 to 19 points» en la respuesta a RQ2 y en la conclusión, 0,05 y 0,80 en un control | Solo en el párrafo que las mide | La skill pide que las respuestas y la conclusión no repitan cifras del cuerpo |
+
+**El segundo control de la conclusión.** Al sacarle las cifras quedó a la vista que era una práctica de manual, elegir el umbral en datos etiquetados del dominio. Lo que el artículo agrega es cómo reconocer que el problema es el umbral, un AUROC alto con una BA baja en el umbral por defecto. El control pasa a pedir que se informe la BA en el umbral por defecto al lado del AUROC, con lo que esa combinación indica y quién la corrige. Aplicado al propio caso lleva a la conclusión, porque E-PANNs y AST tienen AUROC de 0,93 y 0,96 y BA cercana a 56 % en 0,5, y otras sesiones lo corrigen.
+
+**La conclusión** gana una última oración que responde el título para los etiquetadores, sin cifras.
+
+**Lo que cambió en el esquema.** El abordaje del método dice requisito y decisión. Las huellas pasan a la expectativa que abre cada resultado.
