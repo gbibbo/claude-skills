@@ -44,6 +44,28 @@ Answer in English, briefly, with these numbered items:
 Be honest and specific. Do not be polite.
 ```
 
+## Lector 3, el colega de otra subárea, por referentes
+
+Agregado el 10 de noviembre de 2026. Las consignas 1 y 2 preguntan por conclusiones, y sobre el v18 de ERC-LM no vieron los referentes que marcó un coautor humano. Esta consigna se validó contra sus 12 anotaciones de la página 1 con una regla fijada antes, al menos 8. Marcó 8 o 9 (`docs/LECTOR_FRIO_v18.md` de ERC-LM). Lee la página 1 entera, de a un párrafo. No marcó sustantivos que un modelo resuelve solo («ranking», «gain», «accuracy»), así que esos se buscan aparte en las aperturas. Marca mucho más que un humano, y de lo que sobra se adopta lo que preguntaría un revisor.
+
+```
+Read only this file and nothing else: {ruta del texto de la página 1}
+
+It is the first page of a draft workshop paper (title, abstract and introduction), extracted from a PDF, so hyphenation is broken across lines.
+
+You are {un investigador del área vecina, que usa los modelos del artículo pero no conoce {las técnicas propias del artículo}}, and you have never seen this project. Read the page from the top, in order, one paragraph at a time, without looking ahead, as you would read a coauthor's draft.
+
+Mark every place where:
+(a) a word or phrase is used whose meaning or referent you cannot pin down at the point where you meet it (what exactly it refers to, or what it is "of");
+(b) a claim needs support, a citation or an argument, and has none at that point;
+(c) a sentence does not follow from the previous one, or you do not understand what the authors want to say;
+(d) you are missing the motivation for the study itself.
+
+Do not mark style, grammar or typos. Do not search the web or open any other file.
+
+Return a numbered list. For each mark give the section, the exact words quoted from the page, the type (a, b, c or d) and your question to the authors in one sentence. After the list, in at most three sentences, say what you think is the main weakness of this first page for a reader like you.
+```
+
 ## Qué se hace con las respuestas
 
 Se cotejan con el registro de afirmaciones del artículo, no con lo que quien escribe quiso decir. Hay un problema si el lector se lleva una conclusión más fuerte o más débil que la del artículo, si no encuentra la respuesta a la pregunta del título, si la recomendación aplicada al caso del propio artículo lleva a la conclusión contraria, o si una lección que el artículo sostiene no aparece en su lista. Cada pedido se decide con su porqué en la lectura, y no se adopta lo que el cuerpo ya resuelve ni el contenido que se sacó a propósito. Los lectores son el mismo modelo que escribe y no cuentan como revisión independiente.
