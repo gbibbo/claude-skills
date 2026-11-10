@@ -161,6 +161,8 @@ Indicaciones de Gabriel del 27 de octubre. Por qué. Las cifras del primer párr
 - **Rigor terminológico antes que brevedad** (sección «Prosa»).
 - **Cada pregunta de investigación se explica.** Una pregunta de una línea con términos sin definir («Is the LoRA's own criterion well placed?») no alcanza.
 
+Comentarios de Arshdeep Singh, coautor, sobre el v18 de ERC-LM, 10 de noviembre de 2026. El título preguntaba si el ajuste fino hace oír mejor, y su primera marca fue «why we need to fine-tune the ALMs?». Si el artículo examina una práctica, la introducción la presenta antes de cuestionarla, con dónde se usa, qué gana y qué cuesta, con citas. Sin eso, la pregunta del título no tiene suelo para quien no comparte el proyecto. En el esquema esa práctica tiene su propia oración. La literatura que el artículo ya tenía sobre ella servía de apoyo en resultados y se fue con un recorte, así que nadie notó que faltaba en la introducción. Otras once de sus doce marcas en la página 1 preguntaban por el referente de una palabra («hear», «gain», «evidence», «ranking», «re-estimating it», «accuracy of what?»). Cada término de las aperturas se define donde aparece, con lo que significa en este artículo, incluso cuando el título lo usa como metáfora. El v19 lo resolvió con un párrafo para la práctica y otro que define oír más antes de usarlo (`docs/COMENTARIOS_AS_v18.md` de ERC-LM).
+
 ## Trabajo relacionado
 
 Indicación de Gabriel del 26 de octubre. Va en una sección propia, inmediatamente después de la introducción, ordenada por parte con el rótulo de su pregunta en negrita («**Criterion (RQ1).**»).
