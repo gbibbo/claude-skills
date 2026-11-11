@@ -1,39 +1,77 @@
 name: paper
 
 # Plantilla de la skill redactar-articulo. Copiar a .github/workflows/paper.yml del repo del artículo.
-# Compila cada paper/*.tex en cada cambio, sin LaTeX local, y guarda en el artefacto paper-pdf los PDF,
-# una imagen por página y el texto por página, para leer el PDF y controlar el largo.
-# Se baja con: gh run download <id> -n paper-pdf -D <carpeta>
+# Compila sin LaTeX local el borrador vigente, que es el último paper/*.tex en orden de versión, y
+# guarda por un día en el artefacto paper-pdf el PDF, una imagen por página y el texto por página,
+# para leer el PDF y controlar el largo.
+# Se baja apenas termina con: gh run download <id> -n paper-pdf -D <carpeta>
+# Otra versión se compila a mano con: gh workflow run paper --ref <rama> -f root=<archivo sin .tex>
+#
+# Costo por corrida. Unos 2 minutos de los 2000 que una cuenta gratuita tiene por mes, y menos de
+# 2 MB por 24 horas, unos 0,05 GB hora de los 360 que incluye el mes.
+#
+# Por qué tan poco. El almacenamiento de artefactos se cobra por GB hora contra 0,5 GB mes, que
+# comparten todos los repos privados de la cuenta. Hasta el 11 de noviembre de 2026 esta plantilla
+# compilaba cada .tex en cada push y guardaba todo por 90 días, el plazo por defecto. Con 16
+# versiones eran hasta 27 MB y 58 GB hora por corrida, y tres repos agotaron la cuota en 11 días.
+# No corre en main ni en el PR, porque el mismo paper/ ya se compiló en la rama de trabajo.
+# Los cambios se juntan antes de subir. Un push por pasada de lectura y no uno por párrafo.
 on:
   push:
+    branches-ignore: [main]
     paths: ["paper/**", ".github/workflows/paper.yml"]
   workflow_dispatch:
+    inputs:
+      root:
+        description: "Archivo a compilar, sin .tex. Vacío compila el último en orden de versión."
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: paper-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   pdf:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: Elegir el borrador
+        id: borrador
+        env:
+          PEDIDO: ${{ inputs.root }}
+        run: |
+          v="$PEDIDO"
+          if [ -z "$v" ]; then v=$(ls paper/*.tex | xargs -n1 basename | sed 's/\.tex$//' | sort -V | tail -1); fi
+          test -f "paper/$v.tex" || { echo "no existe paper/$v.tex"; exit 1; }
+          echo "v=$v" >> "$GITHUB_OUTPUT"
+          echo "se compila $v"
       - uses: xu-cheng/latex-action@v3
         with:
-          root_file: "*.tex"
+          root_file: ${{ steps.borrador.outputs.v }}.tex
           working_directory: paper
       - name: Páginas en imagen y en texto
+        env:
+          V: ${{ steps.borrador.outputs.v }}
         run: |
-          sudo apt-get update -qq >/dev/null
-          sudo apt-get install -y -qq poppler-utils >/dev/null
-          mkdir -p pages
-          for t in paper/*.tex; do
-            v=$(basename "$t" .tex)
-            f="paper/$v.pdf"
-            [ -f "$f" ] || continue
-            echo "$v: $(pdfinfo "$f" | grep Pages)"
-            pdftoppm -r 80 -png "$f" "pages/$v"
-            pdftotext -layout "$f" "pages/$v.txt"
+          for i in 1 2 3; do
+            sudo apt-get install -y -qq poppler-utils >/dev/null && break
+            sudo apt-get update -qq >/dev/null || true; sleep 5
           done
+          command -v pdftoppm
+          mkdir -p pages
+          echo "$V: $(pdfinfo "paper/$V.pdf" | grep Pages)"
+          pdftoppm -r 80 -png "paper/$V.pdf" "pages/$V"
+          pdftotext -layout "paper/$V.pdf" "pages/$V.txt"
       - uses: actions/upload-artifact@v4
         with:
           name: paper-pdf
+          retention-days: 1
+          if-no-files-found: error
           path: |
-            paper/*.pdf
+            paper/${{ steps.borrador.outputs.v }}.pdf
             pages/
