@@ -2,23 +2,28 @@ name: paper
 
 # Plantilla de la skill redactar-articulo. Copiar a .github/workflows/paper.yml del repo del artículo.
 # Compila sin LaTeX local el borrador vigente, que es el último paper/*.tex en orden de versión, y
-# guarda por un día en el artefacto paper-pdf el PDF, una imagen por página y el texto por página,
-# para leer el PDF y controlar el largo.
-# Se baja apenas termina con: gh run download <id> -n paper-pdf -D <carpeta>
-# Otra versión se compila a mano con: gh workflow run paper --ref <rama> -f root=<archivo sin .tex>
+# deja en la rama pdf el PDF, una imagen por página y el texto por página, para leer el PDF y
+# controlar el largo. La rama pdf tiene un solo commit, que cada corrida reemplaza, y source.txt dice
+# de qué commit salió el PDF.
+# Se baja cuando termina la corrida, desde Git Bash, con
+#   git fetch origin +refs/heads/pdf:refs/remotes/origin/pdf && git show origin/pdf:source.txt
+#   mkdir -p <carpeta> && git archive origin/pdf | tar -x -C <carpeta>
+# Otra versión se compila a mano con
+#   gh workflow run paper --ref <rama> -f root=<archivo sin .tex>
 #
-# Costo por corrida. Unos 2 minutos de los 2000 que una cuenta gratuita tiene por mes, y menos de
-# 2 MB por 24 horas, unos 0,05 GB hora de los 360 que incluye el mes.
+# Costo por corrida. Unos 2 minutos de los 2000 que una cuenta gratuita tiene por mes. No sube
+# artefactos, así que no gasta almacenamiento de Actions.
 #
-# Por qué tan poco. El almacenamiento de artefactos se cobra por GB hora contra 0,5 GB mes, que
-# comparten todos los repos privados de la cuenta. Hasta el 11 de noviembre de 2026 esta plantilla
-# compilaba cada .tex en cada push y guardaba todo por 90 días, el plazo por defecto. Con 16
-# versiones eran hasta 27 MB y 58 GB hora por corrida, y tres repos agotaron la cuota en 11 días.
+# Por qué una rama y no un artefacto. El almacenamiento de artefactos se cobra por GB hora contra
+# 0,5 GB mes, que comparten todos los repos privados de la cuenta. Hasta el 11 de noviembre de 2026
+# esta plantilla compilaba cada .tex en cada push y guardaba todo por 90 días, el plazo por defecto.
+# Con 16 versiones eran hasta 27 MB y 58 GB hora por corrida, y tres repos agotaron la cuota en 11
+# días. Desde ese momento GitHub rechazó toda subida, también una de 200 KB.
 # No corre en main ni en el PR, porque el mismo paper/ ya se compiló en la rama de trabajo.
 # Los cambios se juntan antes de subir. Un push por pasada de lectura y no uno por párrafo.
 on:
   push:
-    branches-ignore: [main]
+    branches-ignore: [main, pdf]
     paths: ["paper/**", ".github/workflows/paper.yml"]
   workflow_dispatch:
     inputs:
@@ -28,7 +33,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: paper-${{ github.ref }}
@@ -67,11 +72,21 @@ jobs:
           echo "$V: $(pdfinfo "paper/$V.pdf" | grep Pages)"
           pdftoppm -r 80 -png "paper/$V.pdf" "pages/$V"
           pdftotext -layout "paper/$V.pdf" "pages/$V.txt"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: paper-pdf
-          retention-days: 1
-          if-no-files-found: error
-          path: |
-            paper/${{ steps.borrador.outputs.v }}.pdf
-            pages/
+      - name: Dejar el resultado en la rama pdf
+        env:
+          V: ${{ steps.borrador.outputs.v }}
+          FILE: ${{ steps.borrador.outputs.v }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          # One orphan commit, pushed by force, so the branch never grows. source.txt says which
+          # commit the PDF comes from, and the laptop refuses a PDF of another commit.
+          name=$(git log -1 --format=%an); mail=$(git log -1 --format=%ae)
+          mkdir out
+          cp "paper/$FILE.pdf" out/
+          cp -r pages out/pages
+          printf '%s\n' "branch=$GITHUB_REF_NAME" "sha=$GITHUB_SHA" "version=$V" > out/source.txt
+          cd out
+          git init -q -b pdf
+          git add -A
+          git -c user.name="$name" -c user.email="$mail" commit -q -m "$V from $GITHUB_REF_NAME at $GITHUB_SHA"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" pdf
