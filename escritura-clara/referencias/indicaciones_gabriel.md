@@ -7,7 +7,7 @@ Las preferencias de Gabriel sobre cómo se escribe. Mandan sobre el catálogo de
 Estas reglas valen para la prosa que escribe la skill. No tocan nada de lo que sigue, aunque lo contradiga.
 
 - Citas textuales, de una persona o de un documento.
-- Código, comandos, rutas, nombres de archivos y salidas de programas.
+- Código, comandos, rutas, nombres de archivos y salidas de programas. Los comentarios dentro del código no entran en esta excepción. Son prosa para el lector y van en el idioma del texto (aclarado el 2026-11-12, porque en el piloto del día anterior una versión dejó los comentarios en inglés dentro de un texto en español y los repitió en prosa).
 - Términos técnicos o jurídicos establecidos y nombres propios.
 - Formatos cuya sintaxis es obligatoria (YAML, BibTeX, una plantilla oficial, los rangos con `--` de un `.tex`).
 - El texto de otra persona que Gabriel pide revisar en grado `pulir`, salvo que pida aplicar su estilo.
@@ -20,11 +20,11 @@ Por qué. Al acordar el diseño de la skill, el 11 de noviembre de 2026, quedó 
 | --- | --- | --- | --- |
 | Anterior al 2026-11-11 | Prosa sobria y directa. Sin frases de relleno. Cada palabra tiene que sobrevivir a la prueba de borrarla | Regla de escritura del proyecto ERC-LM (`CLAUDE.md`), que Gabriel usa en todos sus documentos | Español. En inglés, a confirmar |
 | Anterior al 2026-11-11 | Sin guiones largos, sin punto y coma y sin dos puntos en prosa expositiva. Tampoco el guion corto como puntuación ni en rangos. Se escribe «de 20 a 40 ms» | Misma regla del proyecto. Los dos puntos sí van donde la sintaxis los pide (una hora, una clave de un formato) | Español. En inglés, a confirmar |
-| Anterior al 2026-11-11 | En mails, PR y textos para terceros se escribe la versión final y no el diario de cómo se llegó. Va solo el contenido. Los saludos y las formalidades los pone Gabriel | Misma regla del proyecto | Los dos idiomas |
+| Anterior al 2026-11-11 | En mails, PR y textos para terceros se escribe la versión final y no el diario de cómo se llegó. Va solo el contenido. Los saludos y las formalidades los pone Gabriel | Misma regla del proyecto | Los dos idiomas, en lo que envía Gabriel. Un texto completo que firma otra persona lleva el saludo y el cierre de su género (alcance aclarado el 2026-11-12, porque en el piloto dos agentes no supieron si un correo de una empresa a su clienta los llevaba) |
 | Anterior al 2026-11-11 | Un texto para terceros se entrega listo para pegar, sin huecos como `<LINK>`. Si falta un dato, se pide antes de escribir | Misma regla del proyecto | Los dos idiomas |
 | 2026-11-03 | Se entrega una sola versión, la definitiva. Las variantes son pruebas internas y no opciones para que Gabriel elija | «no quiero tener que elegir, ya que quiero que el resultado sea único, correcto y definitivo para entregar» (registro de `redactar-articulo`) | Los dos idiomas |
 | 2026-10-28 | Quien entrega lee antes el texto entero, con espíritu crítico. Un contador o el informe de otro agente no reemplazan esa lectura | «¿Lees tú las distintas versiones? Quiero que tú mismo tengas espíritu crítico» (registro de `redactar-articulo`) | Los dos idiomas |
-| 2026-10-26 | Si el lector tiene que volver atrás para recordar un concepto, el texto no fue claro. Cada concepto con su porqué y cada afirmación sostenida donde aparece | Lectura incremental del artículo de ERC-LM (registro de `redactar-articulo`) | Los dos idiomas |
+| 2026-10-26 | Si el lector tiene que volver atrás para recordar un concepto, el texto no fue claro. Cada concepto con su porqué y cada afirmación sostenida donde aparece | Lectura incremental del artículo de ERC-LM (registro de `redactar-articulo`) | Los dos idiomas. Se cumple sin repetir lo que el lector acaba de leer, con un nombre corto que ya tiene (nota del 2026-11-12, porque en el piloto una versión escribió tres veces el mismo propósito para no remitir atrás) |
 | 2026-11-11 | Cuando Gabriel dicta un texto, se escribe como lo dio. Como mucho una línea de reparo, nunca una sustitución | Preferencia asentada antes de crear esta skill | Los dos idiomas |
 
 ## Pendiente de confirmar con Gabriel

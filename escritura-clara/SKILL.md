@@ -5,7 +5,7 @@ description: Procedimiento para redactar o revisar, en español o en inglés, te
 
 # Escritura clara
 
-**Estado. En desarrollo, sin validar.** El piloto del 11 de noviembre de 2026 dio que esta versión no mejora los textos frente a pedirlos sin skill (ganó 3 casos, perdió 7 y empató 2, `referencias/piloto_20261111.md`). No se instala ni se usa como skill aprobada hasta que una prueba nueva pase y Gabriel la apruebe. Lo que falta hacer está en `CONTINUAR.md`.
+**Estado. En desarrollo, sin validar.** El piloto del 11 de noviembre de 2026 dio que la primera versión no mejora los textos frente a pedirlos sin skill (ganó 3 casos, perdió 7 y empató 2, `referencias/piloto_20261111.md`). El 12 de noviembre se corrigió el procedimiento con las causas que mostró ese piloto. Falta repetir la prueba con casos nuevos. No se instala ni se usa como skill aprobada hasta que una prueba nueva pase y Gabriel la apruebe. Lo que falta hacer está en `CONTINUAR.md`.
 
 Creada el 11 de noviembre de 2026 a pedido de Gabriel, a partir de las guías de lenguaje claro que cita el proyecto de ley uruguayo de Lenguaje Claro (Carpeta 544/2026) y de las que se sumaron al buscarlas. Es independiente de `redactar-articulo`. La copia canónica está en el repo privado `gbibbo/claude-skills`, carpeta `escritura-clara`.
 
@@ -31,24 +31,28 @@ El catálogo de `referencias/` sirve para ese «entender por qué». Le pone nom
 
 ## El tamaño del trabajo
 
-El procedimiento se achica con el texto. Para un mensaje de pocas líneas, la ficha se piensa y no se escribe, hay un solo borrador y una sola lectura como el lector. Para un documento de varias páginas, cada paso deja sus notas en un archivo de trabajo. Lo que no se saltea nunca es fijar el lector antes de escribir, leer el texto entero como ese lector antes de entregar y, si se revisó un texto ajeno, el control de fidelidad.
+El procedimiento se achica con el texto. Para un mensaje de pocas líneas, la ficha se piensa y no se escribe, hay un solo borrador y una sola lectura como el lector. Para un documento de varias páginas, cada paso deja sus notas en un archivo de trabajo. Las notas sirven para controlar después y no para mostrar el razonamiento, así que van en pocas líneas. Lo que no se saltea nunca es fijar el lector y su pregunta antes de escribir, leer el texto entero como ese lector antes de entregar y, si se revisó un texto ajeno, el control de fidelidad.
+
+El control de fidelidad cuida que el texto no cambie lo que dice la fuente. No es el objetivo. Un texto fiel que no contesta lo que el lector vino a buscar está mal.
 
 ## 1. La ficha
 
 Antes de escribir o de tocar un texto se responden cinco preguntas.
 
-1. **Quién lee** y qué sabe ya del tema. Si hay varios lectores, cuál decide o actúa.
-2. **Para qué lee.** Qué tiene que poder hacer, decidir o saber al terminar. Se escribe como una acción («decidir si acepta la entrega parcial», «configurar la cola sin ayuda»).
+1. **Quién lee** y qué sabe ya del tema. Si hay varios lectores, cuál decide o actúa. Lo que ya sabe es de donde arranca el texto.
+2. **Para qué lee.** La pregunta con que llega, en sus palabras («¿esto afecta a mi empresa?», «¿cuándo me llega el pedido?»), y lo que tiene que poder hacer, decidir o saber al terminar, escrito como una acción («decidir si acepta la entrega parcial», «configurar la cola sin ayuda»).
 3. **Cómo lee.** De corrido una vez, de apuro en el teléfono, o como consulta a la que vuelve.
 4. **Idioma, registro y trato.** Español o inglés, la variedad, y cómo se le habla (vos, tú, usted, you).
 5. **El modo y su límite.**
    - `redactar`. El texto se escribe desde notas, datos o una conversación. La fuente de verdad son esas notas.
    - `revisar`. Hay un texto y se mejora. La fuente de verdad es ese texto, y el grado de intervención es uno de tres.
      - `pulir`. Se tocan oraciones y palabras. No se mueve, no se saca y no se agrega nada.
-     - `reescribir`. Se puede reordenar, partir, titular y pasar a lista o a tabla. Todo el contenido se conserva. Es el grado por defecto.
-     - `adaptar`. Además se puede sacar lo que ese lector no necesita y agregar la explicación que le falta. Lo que se saca y lo que se agrega se le informa a Gabriel.
+     - `reescribir`. Se puede reordenar, partir, titular y pasar a lista o a tabla. Todo el contenido se conserva, y se agrega lo que ese lector necesita para entender o para actuar. Es el grado por defecto.
+     - `adaptar`. Además se puede sacar lo que ese lector no necesita. Lo que se saca se le informa a Gabriel.
 
-Si Gabriel no dijo quién lee y se puede inferir del texto o del pedido, se infiere y se le dice en una línea al entregar. Se le pregunta solo cuando dos lectores posibles pedirían textos distintos y nada permite elegir. Si falta un dato que el texto necesita (una fecha, un link, un nombre), se pide antes de escribir.
+**Lo que se agrega.** En `redactar`, `reescribir` y `adaptar` se agrega lo que ese lector necesita para entender o para actuar y que el original o las notas dan por sabido. Puede ser una definición, la explicación de un mecanismo («por qué el ejemplo tarda 3 segundos»), un ejemplo, una cifra calculada desde la fuente o una respuesta directa armada con lo que la fuente dice. Cada agregado es correcto, no cambia lo que dice el original y se informa en la entrega. Lo que sale del conocimiento propio y no de la fuente se informa como algo a verificar. En un texto que obliga, lo agregado explica y nunca suma una obligación, un plazo ni una excepción. Por qué. En el piloto del 11 de noviembre la regla anterior prohibía agregar en `reescribir`, y los textos con skill dejaron sin explicar justo lo que el lector más necesitaba.
+
+Si Gabriel no dijo quién lee y se puede inferir del texto o del pedido, se infiere y se le dice en una línea al entregar. Se le pregunta solo cuando dos lectores posibles pedirían textos distintos y nada permite elegir. Si falta un dato que el texto necesita (una fecha, un link, un nombre), se pide antes de escribir. Si no hay a quién pedírselo, no se inventa. El texto dice qué falta donde el lector lo necesita («la norma no dice desde cuándo rige») y la entrega lo avisa. Lo mismo vale para lo que la fuente no dice y el lector va a preguntar.
 
 Una versión clara de un texto que obliga (una ley, un contrato, una resolución) explica el original y no lo reemplaza. Se dice así en la entrega, y el grado por defecto es `reescribir` con todas las condiciones y excepciones adentro.
 
@@ -56,11 +60,11 @@ Una versión clara de un texto que obliga (una ley, un contrato, una resolución
 
 Primero se trabaja el todo. Corregir oraciones de un documento mal ordenado no lo arregla.
 
-1. **El inventario.** En modo `revisar`, antes de cambiar nada se listan las afirmaciones del original, numeradas, cada una con sus cifras, sus condiciones, sus excepciones y quién hace qué. En modo `redactar` se hace lo mismo con las notas. Esa lista es contra lo que se controla la fidelidad al final. Donde el original admite dos lecturas, se anotan las dos.
-2. **Lo principal.** Se escribe en una o dos oraciones lo que ese lector tiene que saber o hacer. Si no sale, todavía no se sabe qué quiere decir el texto, y se piensa más o se le pregunta a Gabriel. Lo principal va al comienzo del documento, salvo que el género pida otra cosa.
-3. **El orden.** Se arma un esquema de una línea por bloque, en el orden de las preguntas o de los pasos del lector, no en el orden en que las cosas pasaron ni en el que se le ocurrieron a quien escribe. Se lee el esquema solo. ¿Cada bloque sale del anterior? ¿El lector necesita en algún bloque algo que llega después?
-4. **Lo que sobra y lo que falta.** Para cada bloque, si ese lector lo necesita. Para cada término, sigla o referencia, si ese lector lo tiene. En `redactar` y en `adaptar` se saca y se agrega. En `reescribir` no se saca. Se mueve al final lo secundario.
-5. **La forma.** Títulos que dicen lo que hay debajo, una lista para pasos o para elementos paralelos, una tabla cuando hay casos con su consecuencia. Solo donde ayudan a ese lector y donde el formato de destino los admite. Un correo de tres párrafos no lleva títulos.
+1. **La respuesta.** Se escribe en una o dos oraciones la respuesta a la pregunta de la ficha, en las palabras del lector y arrancando de lo que ya sabe. No es un resumen del original. Si el lector pregunta «¿esto me afecta?», la respuesta empieza con sí, con no o con de qué depende. En `revisar` sale de leer el original entero una vez. Si no sale, todavía no se sabe qué quiere decir el texto, y se piensa más o se le pregunta a Gabriel. La respuesta va al comienzo del documento, salvo que el género pida otra cosa. Por qué. En el piloto del 11 de noviembre este paso venía después del inventario, y los textos con skill abrieron con un resumen de la norma mientras los que ganaron abrían contestando la pregunta del lector.
+2. **El inventario.** En modo `revisar`, antes de cambiar nada se listan las afirmaciones del original, numeradas, cada una con sus cifras, sus condiciones, sus excepciones y quién hace qué. En modo `redactar` se hace lo mismo con las notas. Es una lista corta para controlar la fidelidad al final, no un análisis. Donde el original admite dos lecturas y el resto del texto no decide entre ellas, se anotan las dos.
+3. **El orden.** Se arma un esquema de una línea por bloque, en el orden de las preguntas o de los pasos del lector, no en el orden en que las cosas pasaron ni en el que se le ocurrieron a quien escribe. Lo que el lector necesita para decidir o actuar va antes que la explicación de cómo se llegó. Se lee el esquema solo. ¿Cada bloque sale del anterior? ¿El lector necesita en algún bloque algo que llega después? Si es así, eso se dice en una frase donde hace falta, sin mover la respuesta del comienzo.
+4. **Lo que sobra y lo que falta.** Para cada bloque, si ese lector lo necesita. Para cada término, sigla o referencia, si ese lector lo tiene. Para cada decisión o acción del lector, si tiene el dato en la forma en que lo va a usar. Quien elige entre opciones necesita cada una con su consecuencia. Quien planifica necesita la fecha más tardía posible y no solo la más probable. Lo que se puede calcular desde la fuente se calcula. Se agrega según «Lo que se agrega», en la ficha. Solo en `redactar` y en `adaptar` se saca. Lo secundario va al final.
+5. **La forma.** Títulos que dicen lo que hay debajo, una lista para pasos o para elementos paralelos, una tabla cuando hay casos con su consecuencia. Solo donde ayudan a ese lector y donde el formato de destino los admite. Un correo de tres párrafos no lleva títulos. Si el destino no admite formato (un correo en texto plano, un formulario), el título va en una línea sola con una línea en blanco antes y después, cada ítem de una lista empieza su propia línea con un número o un guion, y una tabla se vuelve una lista de casos.
 
 Las reglas de este nivel están en `referencias/reglas_comunes.md`, secciones «Proceso» y «Documento».
 
@@ -74,17 +78,21 @@ Se escribe o se reescribe siguiendo el esquema, y después se lee.
    - No sabe quién hace la acción, o a qué se refiere un «esto», un «lo anterior» o un «dicho».
    - No sabe qué tiene que hacer, o si algo es obligatorio u optativo.
    - No sabe por qué le están contando eso.
-2. **Nombrar la causa antes de tocar.** Para cada tropiezo se busca por qué pasó, con el catálogo a mano (`reglas_comunes.md`, y `reglas_es.md` o `reglas_en.md` según el idioma del texto, solo la que corresponde). Si varios tropiezos tienen la misma causa, se arregla la causa. Si la causa está en el orden, se vuelve al paso 2.
+   - Le falta algo para entender o para hacer lo que vino a hacer (una explicación, un ejemplo, un dato que tendría que calcular él).
+   - Lee otra vez algo que ya leyó.
+
+   Un tropiezo se anota siempre, aunque parezca que no se puede arreglar. Si de verdad no se puede, se avisa en la entrega. Por qué. En el piloto del 11 de noviembre una lectura final dio «sin tropiezos» y en la misma línea anotó dos términos que el lector no tenía.
+2. **Nombrar la causa antes de tocar.** Para cada tropiezo se busca por qué pasó, con el catálogo a mano (`reglas_comunes.md`, y `reglas_es.md` o `reglas_en.md` según el idioma del texto, solo la que corresponde). Si varios tropiezos tienen la misma causa, se arregla la causa. Si la causa está en el orden, se vuelve al paso 2. Una regla del catálogo o una indicación de Gabriel se aplica mirando su efecto. Si cumplirla produce otro tropiezo, como repetir lo que el lector acaba de leer, se busca la forma que evita los dos (nombrar el concepto con un nombre corto que el lector ya tiene, o acercar la definición al lugar donde se usa).
 3. **Reescribir** lo que tropezó, y volver a leer ese tramo.
 4. **Cada oración, sola.** Una segunda lectura, oración por oración. ¿Se ve quién hace qué? ¿Tiene una idea principal? ¿Cada palabra sobrevive a la prueba de borrarla? ¿El mismo concepto lleva siempre el mismo nombre?
 
-No se simplifica el contenido para que el texto parezca fácil. Lo difícil se explica o se ordena. Un término técnico que el lector necesita se conserva y se define la primera vez.
+No se simplifica el contenido para que el texto parezca fácil. Lo difícil se explica o se ordena. Un término técnico que el lector necesita se conserva y se define la primera vez. Los comentarios dentro del código son prosa para el lector y van en el idioma del texto. El código mismo no se toca.
 
 ## 4. La fidelidad
 
 Vale siempre en modo `revisar`, y en modo `redactar` contra las notas. Tiene dos controles y los dos son obligatorios, porque cada uno ve lo que el otro no.
 
-1. **El control mecánico.** `python -I scripts/fidelidad.py original.txt revisado.txt` compara cifras, citas textuales, direcciones, código, siglas, nombres propios, negaciones, condiciones, verbos de obligación y cuantificadores. Lo que marca como falta o sobra se corrige o se justifica. Los avisos se leen uno por uno. Un «salvo» o un «no» que desapareció casi siempre es un cambio de sentido.
+1. **El control mecánico.** `python -I scripts/fidelidad.py original.txt revisado.txt` compara cifras, citas textuales, direcciones, código, siglas, nombres propios, negaciones, condiciones, verbos de obligación y cuantificadores. Lo que marca como falta o sobra se corrige o se justifica. Los avisos se leen uno por uno. Cuando da una cifra como posible cuenta, se verifica que sea la cuenta que se hizo, porque con muchas cifras en la fuente la coincidencia puede ser casual. Un «salvo» o un «no» que desapareció casi siempre es un cambio de sentido.
 2. **La comparación de afirmaciones.** Con el inventario del paso 2 en la mano, para cada afirmación numerada se busca dónde quedó en el texto nuevo y se marca igual, cambió o falta. Después se recorre el texto nuevo buscando afirmaciones que no están en el inventario, que son agregados. En cada una se miran estas relaciones, que una lista de palabras no ve.
    - Quién hace qué y a quién.
    - Obligación, permiso o posibilidad (debe, puede, podría).
@@ -93,7 +101,7 @@ Vale siempre en modo `revisar`, y en modo `redactar` contra las notas. Tiene dos
    - El orden en el tiempo y los plazos, con su punto de partida.
    - El alcance (todos, algunos, solo) y el grado de certeza (es, suele, estimamos).
 
-Lo que cambió o falta se repone, salvo lo que el grado `adaptar` permite sacar. **Lo dudoso se marca y no se resuelve en silencio.** Si el original es ambiguo, el texto nuevo no elige una lectura por su cuenta. Conserva la ambigüedad o se le llevan a Gabriel las dos lecturas. Si el original tiene un error de contenido, se le avisa y no se corrige por lo bajo.
+Lo que cambió o falta se repone, salvo lo que el grado `adaptar` permite sacar. **Lo dudoso se marca y no se resuelve en silencio.** Si el original es ambiguo y nada en el mismo texto decide entre las lecturas, el texto nuevo no elige una por su cuenta. Conserva la ambigüedad o se le llevan a Gabriel las dos lecturas. Si otra parte del texto decide (el alcance que fija, una definición, la oración anterior), se escribe la lectura que el texto da y se informa en la entrega. Por qué. En el piloto del 11 de noviembre una versión dejó abierta una duda que el propio original resolvía y por eso no pudo contestar con un sí o un no lo que el lector preguntaba. Si el original tiene un error de contenido, se le avisa y no se corrige por lo bajo.
 
 Este control lo hace el mismo modelo que escribió, y por eso es un piso. En un texto que obliga o que lleva cifras que importan, se le dice a Gabriel qué afirmaciones conviene que mire él.
 
@@ -105,9 +113,11 @@ Se entrega una sola versión, la definitiva. Debajo, y solo si hay algo que deci
 
 - El lector que se supuso, si se infirió.
 - Los cambios que tocan el sentido y las dudas (ambigüedades del original, posibles errores, datos que faltaban).
-- En `adaptar`, qué se sacó y qué se agregó.
+- Lo que se agregó, marcando lo que viene del conocimiento propio para que se verifique.
+- Lo que la fuente no dice y el lector va a preguntar.
+- En `adaptar`, qué se sacó.
 
-No va la lista de cada cambio de estilo ni el relato de cómo se llegó. Un texto para terceros se entrega listo para pegar, sin saludos ni cierres que Gabriel no pidió.
+No va la lista de cada cambio de estilo ni el relato de cómo se llegó. Un texto que Gabriel va a enviar se entrega listo para pegar, sin saludo ni cierre, porque los pone él. Un texto completo que firma otra persona, como el correo de una empresa a su clienta, lleva el saludo y el cierre que pide su género.
 
 ## 6. Cuando Gabriel corrige
 

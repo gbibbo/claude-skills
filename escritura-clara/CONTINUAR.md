@@ -33,6 +33,8 @@ El piloto dio que **la skill no mejora**. Ganó 3 casos, perdió 7 y empató 2, 
 
 ## Qué hacer, en orden
 
+**Avance al 12 de noviembre de 2026.** Los pasos 1 y 2 están hechos, salvo la regla del error en el original, que espera la decisión de Gabriel. La hipótesis se cumplió en parte y aparecieron cuatro causas más (`referencias/piloto_20261111.md`, «Prueba de la hipótesis»). `SKILL.md` las corrige, `fidelidad.py` ya no da los falsos positivos del piloto y las pruebas son 21. Sigue el paso 3.
+
 ### 1. Probar la hipótesis antes de cambiar nada
 
 Es barato. Leé las notas de trabajo del brazo skill en `pruebas\piloto_20261111\salidas\skill\trabajo\` para dos o tres casos perdidos (`es_tecnico`, `en_technical`, `en_admin`) y compará cada salida con la del base. Buscá si el agente descartó una explicación por la línea de `reescribir`, o si la causa es otra. Las otras explicaciones posibles están en el informe del piloto. Anotá lo que encuentres en ese informe, con fecha, marcado como evidencia o como hipótesis. Si la hipótesis cae, decilo así y marcala con `[REFUTADO fecha por qué]` sin borrarla.
