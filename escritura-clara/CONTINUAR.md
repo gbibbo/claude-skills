@@ -33,7 +33,7 @@ El piloto dio que **la skill no mejora**. Ganó 3 casos, perdió 7 y empató 2, 
 
 ## Qué hacer, en orden
 
-**Avance al 12 de noviembre de 2026.** Los pasos 1 y 2 están hechos, salvo la regla del error en el original, que espera la decisión de Gabriel. La hipótesis se cumplió en parte y aparecieron cuatro causas más (`referencias/piloto_20261111.md`, «Prueba de la hipótesis»). `SKILL.md` las corrige, `fidelidad.py` ya no da los falsos positivos del piloto y las pruebas son 21. Sigue el paso 3.
+**Avance al 12 de noviembre de 2026.** Los pasos 1 y 2 están hechos. La hipótesis se cumplió en parte y aparecieron cuatro causas más (`referencias/piloto_20261111.md`, «Prueba de la hipótesis»). `SKILL.md` las corrige, `fidelidad.py` ya no da los falsos positivos del piloto y las pruebas son 21. Gabriel decidió la regla del error en el original y confirmó su puntuación en inglés. **El paso 3 espera su OK.** Se le presupuestó en unos 1,1 millones de tokens en agentes (4 con skill a unos 150 mil, 4 sin skill a unos 60 mil y 4 jueces a unos 70 mil) y unos 250 mil de la sesión, y el 12 de noviembre contestó «todavía no». No se lanza hasta que lo pida.
 
 ### 1. Probar la hipótesis antes de cambiar nada
 
@@ -48,7 +48,7 @@ Con lo que salga del paso 1. Esto es lo que ya se sabe que hay que resolver en `
 - **El peso del procedimiento.** Si el paso 1 muestra que el inventario, los controles y las notas vuelven cauteloso el texto, hay que alivianar. El procedimiento sirve si el texto sale mejor.
 - **Dato que falta y nadie a quien preguntar.** Los cuatro agentes lo pidieron. Propuesta. Se escribe sin inventar, se dice el hueco en el texto si el lector lo necesita y se avisa en la entrega.
 - **Saludos.** La indicación de Gabriel de no poner saludos vale para lo que él va a enviar. Un correo completo que firma otra persona lleva lo que el género pide.
-- **Error en el original.** No dice si se puede corregir avisando. Es una decisión de Gabriel. Preguntale.
+- **Error en el original.** No dice si se puede corregir avisando. Es una decisión de Gabriel. Preguntale. [RESUELTO 2026-11-12. Se corrige y se avisa, salvo en un texto que obliga, donde solo se avisa.]
 - **Texto plano.** Falta decir cómo se marcan títulos y listas cuando el destino no admite formato.
 
 Y en `scripts\fidelidad.py`, los falsos positivos que lista el informe del piloto. Cada arreglo con su prueba en `tests\test_fidelidad.py`.
@@ -94,6 +94,7 @@ No toques el catálogo salvo que una regla esté mal. Si lo tocás, corré `veri
 
 ## Preguntas abiertas para Gabriel
 
-1. Si su regla de puntuación (sin guion largo, sin punto y coma, sin dos puntos) rige también cuando escribe en inglés.
-2. Si un error de contenido del original se puede corregir avisando, o solo se avisa.
+1. Si su regla de puntuación (sin guion largo, sin punto y coma, sin dos puntos) rige también cuando escribe en inglés. [RESUELTO 2026-11-12. Rige en los dos idiomas.]
+2. Si un error de contenido del original se puede corregir avisando, o solo se avisa. [RESUELTO 2026-11-12. Se corrige y se avisa, salvo en un texto que obliga.]
 3. Si quiere la prueba de escribir el procedimiento en inglés contra escribirlo en español. Se le ofreció y no contestó.
+4. Cuándo lanzar el piloto nuevo. El 12 de noviembre dijo «todavía no».

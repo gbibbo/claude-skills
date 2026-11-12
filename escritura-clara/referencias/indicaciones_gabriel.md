@@ -18,8 +18,9 @@ Por qué. Al acordar el diseño de la skill, el 11 de noviembre de 2026, quedó 
 
 | Fecha | Indicación | Por qué | Vale para |
 | --- | --- | --- | --- |
-| Anterior al 2026-11-11 | Prosa sobria y directa. Sin frases de relleno. Cada palabra tiene que sobrevivir a la prueba de borrarla | Regla de escritura del proyecto ERC-LM (`CLAUDE.md`), que Gabriel usa en todos sus documentos | Español. En inglés, a confirmar |
-| Anterior al 2026-11-11 | Sin guiones largos, sin punto y coma y sin dos puntos en prosa expositiva. Tampoco el guion corto como puntuación ni en rangos. Se escribe «de 20 a 40 ms» | Misma regla del proyecto. Los dos puntos sí van donde la sintaxis los pide (una hora, una clave de un formato) | Español. En inglés, a confirmar |
+| Anterior al 2026-11-11 | Prosa sobria y directa. Sin frases de relleno. Cada palabra tiene que sobrevivir a la prueba de borrarla | Regla de escritura del proyecto ERC-LM (`CLAUDE.md`), que Gabriel usa en todos sus documentos | Los dos idiomas (confirmado por Gabriel el 2026-11-12) |
+| Anterior al 2026-11-11 | Sin guiones largos, sin punto y coma y sin dos puntos en prosa expositiva. Tampoco el guion corto como puntuación ni en rangos. Se escribe «de 20 a 40 ms» | Misma regla del proyecto. Los dos puntos sí van donde la sintaxis los pide (una hora, una clave de un formato) | Los dos idiomas (confirmado por Gabriel el 2026-11-12). En inglés, «from 20 to 40 ms» |
+| 2026-11-12 | Un error de contenido del original se corrige y se avisa en la entrega. En un texto que obliga (una ley, un contrato, una resolución) no se corrige. Se avisa, con la lectura que parece correcta | Respuesta de Gabriel a una pregunta del piloto del 11 de noviembre, en que un agente corrigió avisando y la skill no decía si podía | Los dos idiomas |
 | Anterior al 2026-11-11 | En mails, PR y textos para terceros se escribe la versión final y no el diario de cómo se llegó. Va solo el contenido. Los saludos y las formalidades los pone Gabriel | Misma regla del proyecto | Los dos idiomas, en lo que envía Gabriel. Un texto completo que firma otra persona lleva el saludo y el cierre de su género (alcance aclarado el 2026-11-12, porque en el piloto dos agentes no supieron si un correo de una empresa a su clienta los llevaba) |
 | Anterior al 2026-11-11 | Un texto para terceros se entrega listo para pegar, sin huecos como `<LINK>`. Si falta un dato, se pide antes de escribir | Misma regla del proyecto | Los dos idiomas |
 | 2026-11-03 | Se entrega una sola versión, la definitiva. Las variantes son pruebas internas y no opciones para que Gabriel elija | «no quiero tener que elegir, ya que quiero que el resultado sea único, correcto y definitivo para entregar» (registro de `redactar-articulo`) | Los dos idiomas |
@@ -29,4 +30,7 @@ Por qué. Al acordar el diseño de la skill, el 11 de noviembre de 2026, quedó 
 
 ## Pendiente de confirmar con Gabriel
 
-- Si la regla de puntuación (sin guion largo, sin punto y coma, sin dos puntos) rige también cuando escribe en inglés. El inglés usa más el guion largo y los dos puntos, y el artículo de ERC-LM mantiene los rangos con `--`. Hasta que conteste, en inglés se evita el guion largo y el punto y coma donde una oración aparte dice lo mismo, y los dos puntos se usan con normalidad.
+Nada por ahora.
+
+- «Si la regla de puntuación (sin guion largo, sin punto y coma, sin dos puntos) rige también cuando escribe en inglés. Hasta que conteste, en inglés se evita el guion largo y el punto y coma donde una oración aparte dice lo mismo, y los dos puntos se usan con normalidad.»
+  [RESUELTO 2026-11-12 por respuesta de Gabriel. La regla rige igual en inglés. Los rangos con `--` de un `.tex` siguen afuera, por el alcance de este archivo.]
