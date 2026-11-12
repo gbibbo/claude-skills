@@ -1,0 +1,12 @@
+Notes for a how-to page for new staff: getting travel expenses reimbursed
+- you need approval BEFORE booking. form T1 in the staff portal, your line manager approves, usually 2 working days. trips over 1,500 EUR also need the head of department, add 3 more days
+- book flights and trains through the travel desk (traveldesk@example.org), they pay directly so you don't claim those. if you book yourself without approval from the travel desk it is not reimbursed, except if the travel desk told you in writing to do so
+- hotels: you book and pay yourself. limit 140 EUR per night, 180 in capital cities. above the limit you pay the difference unless approved on the T1
+- meals: no receipts needed. flat daily allowance 45 EUR, reduced by 20% for each meal provided (conference lunch etc). travel days count as half days
+- local transport: receipts needed for anything over 10 EUR. taxis only if no public transport or you carry equipment, say why on the claim
+- claim with form T2 within 30 days after you return. after 30 days needs finance director sign-off, after 90 days it is not paid
+- attach receipts as PDF or photo. original paper receipts keep for 12 months, auditors may ask
+- foreign currency: we use the rate on your card statement if you attach it, otherwise the ECB rate on the day of the expense
+- money arrives with the next salary payment if the T2 is approved by the 10th of the month, otherwise the month after
+- personal days added to a trip: allowed, but hotel and allowance for those days are not covered and the flight comparison quote must show it did not cost more
+- help: finance-help@example.org

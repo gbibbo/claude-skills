@@ -1,0 +1,57 @@
+Qué exige el decreto de accesibilidad digital y en qué plazo
+
+Lo principal
+
+Para asegurar la accesibilidad digital, el decreto exige tres acciones a las entidades que se enumeran más abajo. Tienen que cumplir los requisitos mínimos del anexo del decreto en toda solución tecnológica nueva, elaborar un plan de mejora para las soluciones tecnológicas que ya están operativas y adoptar una política de accesibilidad digital.
+
+El decreto fija un plazo para elaborar el plan de mejora. Es de un año a contar de la publicación del decreto. Ese plazo es obligatorio para las entidades de la Administración Central. A las demás entidades el decreto las exhorta a elaborar el plan en ese mismo plazo.
+
+A quién obliga
+
+El artículo 2 obliga a estas entidades.
+
+- El Estado.
+- Los gobiernos departamentales.
+- Los entes autónomos.
+- Los servicios descentralizados.
+- Las personas de derecho público no estatales.
+
+El Poder Ejecutivo puede ampliar este alcance para incluir a los sectores específicos de la actividad privada que se determinen oportunamente.
+
+Qué tiene que hacer cada entidad
+
+Las dos primeras acciones se refieren a soluciones tecnológicas. Según el artículo 1, que se explica más abajo, una solución tecnológica puede ser de tecnología web o móvil. Por eso alcanzan al sitio web de su organismo.
+
+1. Cumplir los requisitos mínimos en las soluciones nuevas. Al implementar toda solución tecnológica nueva, la entidad tiene que cumplir los requisitos mínimos anexos al decreto y sus correspondientes actualizaciones.
+
+2. Elaborar un plan de mejora para las soluciones que ya están operativas. El plan abarca todas las soluciones tecnológicas ya operativas. Tiene que contemplar el diagnóstico de la situación actual y las acciones necesarias para cumplir los requisitos mínimos del punto anterior. Las entidades de la Administración Central deben elaborar el plan en el plazo de un año a contar de la publicación del decreto. A las demás entidades el decreto las exhorta a elaborarlo en ese mismo plazo.
+
+3. Adoptar una política de accesibilidad digital. La entidad la adopta en el marco del plan de mejora, en base a las condiciones mínimas definidas por Agesic.
+
+Qué entiende el decreto por accesibilidad digital
+
+El artículo 1 entiende por accesibilidad digital la posibilidad de que el usuario tenga disponibles y pueda utilizar toda la información y los contenidos que se ofrecen a través de soluciones tecnológicas. La definición trae estas precisiones.
+
+- Vale para cualquier canal de implementación, ya sea tecnología web o móvil.
+- Vale en internet, en intranets o en cualquier tipo de red informática.
+- Supone que el usuario usa equipamiento adecuado.
+- Vale cualquiera sea el contexto y las condiciones personales del usuario, y contempla especialmente a las personas con discapacidad.
+
+Qué papel tiene Agesic
+
+Agesic es la Agencia para el Desarrollo del Gobierno de Gestión Electrónica y la Sociedad de la Información y del Conocimiento. El decreto parte de lo dispuesto por el artículo 88 de la Ley N° 19.924, de 18 de diciembre de 2020. Ese artículo le encomienda a Agesic determinar la aplicación de las normas, los requisitos y las exigencias técnicas para asegurar la accesibilidad para contenidos web. El encargo abarca al Estado, los gobiernos departamentales, los entes autónomos, los servicios descentralizados y las personas de derecho público no estatales, y también a aquellos sectores específicos de la actividad privada que el Poder Ejecutivo determine.
+
+A Agesic le corresponden además estas tareas.
+
+- Asesorar en la materia a los organismos que lo soliciten.
+- Ejercer el contralor de lo establecido en ese artículo.
+- Procurar el reconocimiento público de los organismos que cumplan con las recomendaciones realizadas.
+
+Por qué se dictó el decreto
+
+El decreto se funda en estas consideraciones.
+
+- Las tecnologías de la información surgen como un factor que contribuye a la integración social y al desarrollo en condiciones de igualdad de todas las personas, en especial de quienes están en los sectores más vulnerables.
+- Entre los objetivos de Agesic está impulsar el desarrollo de la Sociedad de la Información en Uruguay, con énfasis en la inclusión de la práctica digital de sus habitantes y en el fortalecimiento de las habilidades de la sociedad para utilizar las tecnologías.
+
+Por lo expuesto y por lo previsto en las normas citadas, el presidente de la República, actuando en Consejo de Ministros, dictó el decreto.

@@ -1,0 +1,41 @@
+git rebase: the --onto and --fork-point options
+
+A plain `git rebase <upstream>` decides two things for you. It decides which commits to replay, which are the ones your branch has and `<upstream>` does not. It also decides where to recreate them, which is on top of `<upstream>`. `--onto` changes where the commits go. `--fork-point` changes how git works out which commits to replay.
+
+In what follows, `<branch>` is the branch being rebased.
+
+
+--onto <newbase>
+
+`<newbase>` is the starting point at which the new commits are created. If you do not give `--onto`, the starting point is `<upstream>`.
+
+`<newbase>` may be any valid commit. It does not have to be the name of an existing branch.
+
+For example, `git rebase --onto main topicA topicB` takes the commits that topicB has and topicA does not, and recreates them on top of main.
+
+There is one special case. You may write `A...B` as a shortcut for the merge base of A and B, which is their common ancestor. This works only if A and B have exactly one merge base. You can leave out at most one of A and B, and the one you leave out defaults to HEAD. So `--onto main...` means the merge base of main and HEAD.
+
+For examples, see the section TRANSPLANTING A TOPIC BRANCH WITH --ONTO earlier in this manual page.
+
+
+--fork-point
+--no-fork-point
+
+To work out which commits `<branch>` has introduced, git needs a common ancestor of `<upstream>` and `<branch>`. With `--fork-point`, git uses the reflog to find a better common ancestor. The reflog is git's local record of where a branch has pointed in the past.
+
+When `--fork-point` is active, git computes a commit called fork_point and uses it instead of `<upstream>` to calculate the set of commits to rebase. fork_point is the result of this command (see git-merge-base(1)).
+
+    git merge-base --fork-point <upstream> <branch>
+
+If fork_point turns out to be empty, git falls back to `<upstream>`.
+
+The default depends on what you type.
+
+- If you give `<upstream>` or `--keep-base` on the command line, the default is `--no-fork-point`.
+- Otherwise the default is `--fork-point`.
+
+See also `rebase.forkpoint` in git-config(1).
+
+The option helps in this situation. Your branch was based on `<upstream>`. Then `<upstream>` was rewound, meaning it was moved back and lost commits it used to contain. Your branch still contains those dropped commits. Use `--fork-point` together with `--keep-base` to drop them from your branch.
+
+See also INCOMPATIBLE OPTIONS later in this manual page.

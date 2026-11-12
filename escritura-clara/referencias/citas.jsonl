@@ -1,0 +1,510 @@
+{"regla": "P-01", "fuente": "sec", "loc": "pdf-pág 15", "cita": "Knowing your audience is the most important step in assuring that your document is understandable"}
+{"regla": "P-01", "fuente": "agesic", "loc": "sección comprender-personas-usuarias/identificar-necesidades", "cita": "Estas preguntas permiten anticipar las dudas y dificultades que pueden tener las personas y tomar mejores decisiones sobre qué información incluir, cómo explicarla y en qué orden presentarla."}
+{"regla": "P-01", "fuente": "federal", "loc": "archivo audience/index.md", "cita": "Think about what your audience knows about the situation or topic you're writing about. Then, guide them through the information they need to know."}
+{"regla": "P-01", "fuente": "federal", "loc": "archivo audience/index.md", "cita": "Use language your audience understands and feels comfortable with. Take your audience's current level of knowledge into account."}
+{"regla": "P-01", "fuente": "ec_es", "loc": "pdf-pág 3", "cita": "Para escribir con claridad no hay más que empezar pensando con claridad. Pregúntese: ¿Quién va a leer el documento?"}
+{"regla": "P-01", "fuente": "ec_es", "loc": "pdf-pág 4", "cita": "¿Quiénes son? ¿Qué es lo que ya saben? ¿Qué es lo que tendría que explicarles?"}
+{"regla": "P-01", "fuente": "rae", "loc": "pdf-pág 59", "cita": "recibir información clara, suficiente y adecuada a su capacidad de comprensión"}
+{"regla": "P-01", "fuente": "agesic", "loc": "sección comprender-personas-usuarias/son-personas-usuarias", "cita": "No existe una persona usuaria promedio. Las personas que utilizan los sitios, trámites y servicios del Estado tienen distintos conocimientos, experiencias, capacidades y contextos."}
+{"regla": "P-01", "fuente": "sec", "loc": "pdf-pág 8", "cita": "Write with a specific person in mind. When writing Berkshire Hathaway’s annual report, I pretend that I’m talking to my sisters."}
+{"regla": "P-01", "fuente": "govuk", "loc": "sección meet-user-needs", "cita": "Before you start writing, identify a user need."}
+{"regla": "P-01", "fuente": "govuk", "loc": "sección clear-language", "cita": "Even when writing for a specialist audience, you still need to make sure everyone can understand what the content is about."}
+{"regla": "P-02", "fuente": "agesic", "loc": "sección introduccion-lenguaje-claro/comunicar-lenguaje-claro", "cita": "Es necesario identificar qué se quiere comunicar y qué se espera que haga la persona después de recibir el mensaje."}
+{"regla": "P-02", "fuente": "ec_es", "loc": "pdf-pág 3", "cita": "¿Cuál es el objetivo de su documento? Después de leerlo, ¿qué tienen que hacer sus lectores?"}
+{"regla": "P-02", "fuente": "agesic", "loc": "sección introduccion-lenguaje-claro/principios-del-lenguaje", "cita": "La información debe permitir que las personas puedan actuar a partir de ella. Es decir, no basta con comprender un contenido, también debe ser útil"}
+{"regla": "P-02", "fuente": "agesic", "loc": "sección introduccion-lenguaje-claro/elementos-tener-cuenta", "cita": "deja claro qué debe hacer la persona para alcanzar su objetivo"}
+{"regla": "P-02", "fuente": "sec", "loc": "pdf-pág 11", "cita": "analyzing and deciding what information investors need to make informed decisions, before words, sentences, or paragraphs are considered"}
+{"regla": "P-02", "fuente": "federal", "loc": "archivo audience/index.md", "cita": "Tell your audience why the material is important to them."}
+{"regla": "P-03", "fuente": "sec", "loc": "pdf-pág 16", "cita": "your least sophisticated investors have the greatest need for a disclosure document they can understand"}
+{"regla": "P-03", "fuente": "federal", "loc": "archivo audience/address-separate-audiences-separately.md", "cita": "By addressing different audiences in the same place, you make it harder for each audience to find the material that applies to them."}
+{"regla": "P-03", "fuente": "sec", "loc": "pdf-pág 16", "cita": "making basic educational information visually distinctive from the rest of the text so that sophisticated investors can easily recognize and scan it"}
+{"regla": "P-03", "fuente": "govuk", "loc": "sección clear-language", "cita": "many people who will need to read GOV.UK will struggle unless language is kept simple"}
+{"regla": "P-04", "fuente": "sec", "loc": "pdf-pág 15", "cita": "Will they read it straight through or skip around to the sections that interest them?"}
+{"regla": "P-04", "fuente": "agesic", "loc": "sección leen-buscan-personas-entorno", "cita": "las personas buscan pistas visuales y palabras clave para orientarse, en lugar de leer todo el contenido de principio a fin"}
+{"regla": "P-04", "fuente": "agesic", "loc": "sección comprender-personas-usuarias/identificar-momentos", "cita": "conviene presentar primero qué situación se está produciendo, qué se recomienda hacer y cuándo consultar o solicitar ayuda, y dejar la información complementaria para después"}
+{"regla": "P-04", "fuente": "agesic", "loc": "sección introduccion-lenguaje-claro/comunicar-lenguaje-claro", "cita": "El contenido debe adaptarse al medio en el que se comunica. No todos los canales tienen las mismas características ni se utilizan de la misma manera."}
+{"regla": "P-04", "fuente": "federal", "loc": "archivo web/index.md", "cita": "This means you need to cut whatever you have in print form by 50 percent!"}
+{"regla": "P-05", "fuente": "agesic", "loc": "sección leen-buscan-personas-entornos-digitales/seleccionar", "cita": "La claridad no debe lograrse a costa de eliminar información necesaria."}
+{"regla": "P-05", "fuente": "sec", "loc": "pdf-pág 11", "cita": "It does not mean deleting complex information to make the document easier to understand."}
+{"regla": "P-05", "fuente": "rae", "loc": "pdf-pág 145", "cita": "Las expresiones indeterminadas carecen de referencialidad, no proporcionan la información que necesita y reclama el oyente"}
+{"regla": "P-05", "fuente": "agesic", "loc": "sección leen-buscan-personas-entornos-digitales/seleccionar", "cita": "Para que una persona pueda tomar decisiones informadas o completar correctamente una gestión, necesita acceder a información exacta, actualizada y suficiente."}
+{"regla": "P-05", "fuente": "sec", "loc": "pdf-pág 72", "cita": "Complex information copied directly from legal documents without any clear and concise explanation of the provision(s)"}
+{"regla": "P-06", "fuente": "sec", "loc": "pdf-pág 63", "cita": "no formula can tell you if you have conveyed the information clearly"}
+{"regla": "P-06", "fuente": "agesic", "loc": "sección introduccion-lenguaje-claro/principios-del-lenguaje", "cita": "el lenguaje claro no debe evaluarse mediante fórmulas mecánicas de legibilidad, sino en función de si las personas efectivamente pueden comprender y utilizar la información"}
+{"regla": "P-06", "fuente": "sec", "loc": "pdf-pág 63", "cita": "The final test of whether any piece of writing meets its goal of communicating information comes when humans read it."}
+{"regla": "P-06", "fuente": "rae", "loc": "pdf-pág 188", "cita": "los lectores a los que se dirige pueden encontrar lo que necesitan, entender lo que encuentran y aplicar esa información"}
+{"regla": "P-06", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/escribir-oraciones", "cita": "Una oración larga no es necesariamente una oración difícil. Lo importante es que tenga una estructura clara y una relación lógica entre sus partes."}
+{"regla": "P-06", "fuente": "ec_es", "loc": "pdf-pág 14", "cita": "tenga en cuenta que no detecta todos los errores"}
+{"regla": "P-06", "fuente": "govuk", "loc": "sección clear-language", "cita": "If you write only a single paragraph but it’s full of jargon, then it’s too long."}
+{"regla": "P-07", "fuente": "sec", "loc": "pdf-pág 27", "cita": "we are presenting guidelines, not hard and fast rules you must always follow"}
+{"regla": "P-07", "fuente": "ec_es", "loc": "pdf-pág 2", "cita": "Lo que sigue son consejos, más que reglas, y al ponerlos en práctica deberá tener en cuenta a sus posibles lectores y también el objetivo de su documento"}
+{"regla": "P-08", "fuente": "agesic", "loc": "sección introduccion-lenguaje-claro/elementos-tener-cuenta", "cita": "Antes de publicar o enviar un contenido, es importante realizar una revisión completa. La relectura permite detectar información innecesaria, problemas de organización, errores de redacción"}
+{"regla": "P-08", "fuente": "ec_es", "loc": "pdf-pág 14", "cita": "Relea su documento con espíritu crítico, ponién- dose en el lugar del lector."}
+{"regla": "P-08", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/evitar-rodeos", "cita": "Una forma sencilla de detectar rodeos es releer el texto después de terminarlo."}
+{"regla": "P-08", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/evitar-rodeos", "cita": "¿Cada palabra de este texto ayuda a las personas a comprender o utilizar la información?"}
+{"regla": "P-08", "fuente": "federal", "loc": "archivo concise/index.md", "cita": "become more critical of your own writing, and consider whether you need every word."}
+{"regla": "P-08", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "Sea implacable; asegúrese de que cada capítulo y cada palabra son realmente necesarios."}
+{"regla": "P-08", "fuente": "sec", "loc": "pdf-pág 36", "cita": "You only need to read the paragraph once to understand it."}
+{"regla": "P-08", "fuente": "ec_es", "loc": "pdf-pág 14", "cita": "¿Sus frases y párrafos siguen una sucesión lógica?"}
+{"regla": "P-09", "fuente": "sec", "loc": "pdf-pág 65", "cita": "Ask others who have some distance from the project to read it. A fresh pair of eyes often picks up the “obvious” problems"}
+{"regla": "P-09", "fuente": "agesic", "loc": "sección introduccion-lenguaje-claro/elementos-tener-cuenta", "cita": "es recomendable que otra persona revise el contenido, especialmente alguien que no esté familiarizado con el tema"}
+{"regla": "P-09", "fuente": "agesic", "loc": "sección evaluar-mejorar-contenidos/probar-contenido-personas", "cita": "Las pruebas pueden ser tan simples como pedir a una persona ajena al equipo que lea un texto y explique qué entendió"}
+{"regla": "P-09", "fuente": "federal", "loc": "archivo test/paraphrase-testing.md", "cita": "Each time the participant reaches a cue, ask the participant to tell you in his or her own words what that section means."}
+{"regla": "P-09", "fuente": "federal", "loc": "archivo test/usability-testing.md", "cita": "Don't use members of your own team, but employees from a different team down the hall may be fine."}
+{"regla": "P-09", "fuente": "agesic", "loc": "sección comprender-personas-usuarias/conocer-se-comportan", "cita": "Dos o tres personas pueden ayudar a detectar problemas evidentes antes de publicar un contenido."}
+{"regla": "P-09", "fuente": "sec", "loc": "pdf-pág 36", "cita": "someone outside the industry to check your work for incomprehensible words"}
+{"regla": "P-09", "fuente": "ec_es", "loc": "pdf-pág 14", "cita": "Pida opinión a sus colegas, incluyendo algunos no consultados antes."}
+{"regla": "P-09", "fuente": "agesic", "loc": "sección evaluar-mejorar-contenidos/probar-contenido-personas", "cita": "la mejor forma de saber si un contenido funciona es observar cómo lo utilizan las personas para las que fue creado"}
+{"regla": "P-09", "fuente": "sec", "loc": "pdf-pág 65", "cita": "closely resemble your investors to read your draft document and listen closely to their reactions"}
+{"regla": "P-10", "fuente": "sec", "loc": "pdf-pág 62", "cita": "draw a line through it in pencil. This way you’ll be sure to account for all the original content in your rewrite"}
+{"regla": "P-10", "fuente": "sec", "loc": "pdf-pág 17", "cita": "Read the entire document once without making any notes or comments on the text."}
+{"regla": "P-10", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "Tenga cuidado con la terminología confusa e incoherente, las repeticiones o las omisiones"}
+{"regla": "P-10", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "Los viejos modelos pueden estar escritos de manera poco clara y tal vez"}
+{"regla": "D-01", "fuente": "agesic", "loc": "sección leen-buscan-personas-entorno-digital/jerarquia", "cita": "Ya sea en un trámite, un servicio o una noticia, la información más relevante debe aparecer primero."}
+{"regla": "D-01", "fuente": "federal", "loc": "archivo organize/index.md", "cita": "Put the most important information at the beginning and include background information (when necessary) toward the end."}
+{"regla": "D-01", "fuente": "sec", "loc": "pdf-pág 21", "cita": "First, present the big picture before the details. Prospectuses routinely start with a detailed description of the securities."}
+{"regla": "D-01", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/identificar-foco", "cita": "¿Qué es, de todo lo que tenemos para comunicar, lo que más necesitan saber las personas a las que nos dirigimos?"}
+{"regla": "D-01", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/identificar-foco", "cita": "identificar el foco permite evitar que la información comience por los antecedentes, las autoridades que participaron o las características del organismo"}
+{"regla": "D-01", "fuente": "agesic", "loc": "sección leen-buscan-personas-entorno-digital/mobile-first", "cita": "En celular, las introducciones extensas retrasan el acceso a la información."}
+{"regla": "D-01", "fuente": "sec", "loc": "pdf-pág 18", "cita": "giving investors some key facts about your offering, but not telling everything all at once"}
+{"regla": "D-01", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/identificar-foco", "cita": "el foco debe responder qué puede hacer la persona y para qué le sirve ese contenido"}
+{"regla": "D-01", "fuente": "govuk", "loc": "sección clear-structure", "cita": "Put the most important information first. The quicker you get to the point, the greater the chance your users will see the information you want them to."}
+{"regla": "D-01", "fuente": "govuk", "loc": "sección clear-structure", "cita": "You can then taper down to smaller and smaller details as your content goes on."}
+{"regla": "D-02", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/coherencia-cohesion", "cita": "la coherencia implica organizar la información de acuerdo con lo que las personas necesitan saber o hacer"}
+{"regla": "D-02", "fuente": "federal", "loc": "archivo organize/make-it-easy-to-follow.md", "cita": "Think through the questions your users likely have and then organize the material in a logical order."}
+{"regla": "D-02", "fuente": "sec", "loc": "pdf-pág 81", "cita": "Information organized from shareholders’ perspectives– how transactions affect them addressed first."}
+{"regla": "D-02", "fuente": "sec", "loc": "pdf-pág 22", "cita": "review your document by taking a good look at the flow of infor mation from beginning to end"}
+{"regla": "D-02", "fuente": "agesic", "loc": "sección comprender-personas-usuarias/pensar-tareas", "cita": "Siempre que sea posible, presentar la información desde la perspectiva de la tarea que la persona necesita realizar."}
+{"regla": "D-02", "fuente": "ec_es", "loc": "pdf-pág 4", "cita": "Imagine las preguntas  que podrían hacer y asegúrese de que el documento les da res- puesta."}
+{"regla": "D-02", "fuente": "agesic", "loc": "sección comprender-personas-usuarias/identificar-necesidades", "cita": "esa información debería aparecer de forma visible y antes de iniciar el proceso"}
+{"regla": "D-02", "fuente": "rae", "loc": "pdf-pág 187", "cita": "Ordena la inf ormación de forma clara y lógica."}
+{"regla": "D-03", "fuente": "agesic", "loc": "sección introduccion-lenguaje-claro/comunicar-lenguaje-claro", "cita": "Si se explica un procedimiento, los pasos se presentan en el orden en que deben realizarse."}
+{"regla": "D-03", "fuente": "federal", "loc": "archivo organize/make-it-easy-to-follow.md", "cita": "Present the steps chronologically, in the order your user and your agency will follow them."}
+{"regla": "D-03", "fuente": "ec_es", "loc": "pdf-pág 7", "cita": "Nombre al agente de cada acción (véase el consejo 8) y coloque las acciones en el orden en que se producen."}
+{"regla": "D-03", "fuente": "rae", "loc": "pdf-pág 190", "cita": "Elige lo esencial y elimina lo accidental. • Sigue un orden cr onológico."}
+{"regla": "D-04", "fuente": "federal", "loc": "archivo organize/make-it-easy-to-follow.md", "cita": "Another useful organizing principle is to put general information first, and specialized information or exceptions later."}
+{"regla": "D-04", "fuente": "sec", "loc": "pdf-pág 21", "cita": "First, present the big picture before the details. Prospectuses routinely start with a detailed description of the securities."}
+{"regla": "D-04", "fuente": "sec", "loc": "pdf-pág 34", "cita": "it presents complex information without first providing a context for the reader"}
+{"regla": "D-04", "fuente": "federal", "loc": "archivo organize/have-a-topic-sentence.md", "cita": "Establish a context for your audience before you provide them with the details."}
+{"regla": "D-04", "fuente": "sec", "loc": "pdf-pág 36", "cita": "one long sentence became four shorter sentences. The paragraph moves from the general to the specific"}
+{"regla": "D-05", "fuente": "sec", "loc": "pdf-pág 21", "cita": "always group related information together. This helps you identify and eliminate repetitious information."}
+{"regla": "D-05", "fuente": "sec", "loc": "pdf-pág 18", "cita": "Question the need for repeating any information. Reading the same material two or three times can bore and even trouble readers."}
+{"regla": "D-05", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "encontrar la información clave y le eviten a usted tener que repetirla por todo el documento"}
+{"regla": "D-05", "fuente": "rae", "loc": "pdf-pág 190", "cita": "utiliza ejemplos compr ensibles. • Repite cuando sea necesario."}
+{"regla": "D-05", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/tecnica-decir-decir", "cita": "No significa repetir exactamente lo mismo tres veces, sino presentar una misma idea en distintos niveles de detalle"}
+{"regla": "D-06", "fuente": "federal", "loc": "archivo concise/index.md", "cita": "Omit information that the audience doesn't need to know. This can be difficult as a subject matter expert"}
+{"regla": "D-06", "fuente": "sec", "loc": "pdf-pág 18", "cita": "to question the need for everything that appears in the document. “Because it’s always been there” is not reason enough to keep it"}
+{"regla": "D-06", "fuente": "agesic", "loc": "sección leen-buscan-personas-entornos-digitales/seleccionar", "cita": "La información complementaria puede mantenerse disponible, pero separada del contenido principal mediante enlaces, anexos, documentos adjuntos o apartados específicos."}
+{"regla": "D-06", "fuente": "agesic", "loc": "sección comprender-personas-usuarias/pensar-tareas", "cita": "Incluir información que no ayuda a realizar la tarea puede dificultar que las personas encuentren lo que necesitan."}
+{"regla": "D-06", "fuente": "ec_es", "loc": "pdf-pág 4", "cita": "Siempre que pueda, omita los detalles sobre los procedimientos de la Comisión Europea y las formalidades"}
+{"regla": "D-06", "fuente": "rae", "loc": "pdf-pág 190", "cita": "3 Discurso • Elige lo esencial y elimina lo accidental."}
+{"regla": "D-06", "fuente": "ec_es", "loc": "pdf-pág 6", "cita": "No cuente lo que es evidente. Confíe en el sentido común de sus lectores."}
+{"regla": "D-06", "fuente": "govuk", "loc": "sección meet-user-needs", "cita": "Publish only what’s needed to meet that user need and nothing more."}
+{"regla": "D-07", "fuente": "sec", "loc": "pdf-pág 21", "cita": "use descriptive headers and subheaders to break your document up into manageable sections"}
+{"regla": "D-07", "fuente": "agesic", "loc": "sección leen-buscan-personas-entorno", "cita": "Los títulos deben permitir entender rápidamente de qué trata cada sección."}
+{"regla": "D-07", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/dividir-texto-bloques", "cita": "Cada sección debe abordar una idea principal (generalmente separada por subtítulos)."}
+{"regla": "D-07", "fuente": "federal", "loc": "archivo organize/add-useful-headings.md", "cita": "An effective way to reveal your document's organization is to use lots of useful headings."}
+{"regla": "D-07", "fuente": "federal", "loc": "archivo organize/add-useful-headings.md", "cita": "Topic Headings such as \"General,\" \"Application,\" and \"Scope\" are so vague they may confuse the user."}
+{"regla": "D-07", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "Un encabezamiento como «Hay que vigilar más atentamente las fusiones» es más informativo que «Vigilancia de las fusiones»."}
+{"regla": "D-07", "fuente": "agesic", "loc": "sección leen-buscan-personas-entorno-digital/mobile-first", "cita": "Los títulos deben poder entenderse sin contexto. Muchas personas leen solo los títulos mientras hacen scroll."}
+{"regla": "D-07", "fuente": "federal", "loc": "archivo concise/write-short-sections.md", "cita": "When you break up different concepts into short sections, each heading can give the reader a clear picture of what's in that section."}
+{"regla": "D-07", "fuente": "rae", "loc": "pdf-pág 179", "cita": "Cortos y separados por interlineado. 7 títulos. Visibles y jer arquizados."}
+{"regla": "D-07", "fuente": "govuk", "loc": "sección clear-structure", "cita": "Write headings that are: - descriptive – avoid generic headings like ‘Introduction’"}
+{"regla": "D-07", "fuente": "govuk", "loc": "sección clear-titles", "cita": "Titles must be unique and informative so that users know which page they are on."}
+{"regla": "D-07", "fuente": "govuk", "loc": "sección clear-titles", "cita": "by itself – for example ‘Regulations’ does not say much, but ‘Regulations for environmental waste’ does"}
+{"regla": "D-08", "fuente": "federal", "loc": "archivo organize/add-useful-headings.md", "cita": "Question headings are useful if you know what questions your audience will ask."}
+{"regla": "D-08", "fuente": "federal", "loc": "archivo organize/effective-headings.md", "cita": "Single nouns or noun phrases that have no people and no verbs in them do not do well as headings."}
+{"regla": "D-08", "fuente": "federal", "loc": "archivo organize/effective-headings.md", "cita": "It takes more mental energy to switch back and forth in understanding when the structure of the headings keeps changing."}
+{"regla": "D-08", "fuente": "federal", "loc": "archivo organize/add-useful-headings.md", "cita": "Headings should not be so long that they overwhelm the material itself. Avoid headings with one-word answers."}
+{"regla": "D-08", "fuente": "ec_es", "loc": "pdf-pág 4", "cita": "Tal vez incluso utilizando esas preguntas como subtitulares."}
+{"regla": "D-08", "fuente": "govuk", "loc": "sección clear-structure", "cita": "active – for example, start them with a verb when possible, like ‘Apply for a driving licence’ rather than ‘You can apply for a driving licence’"}
+{"regla": "D-08", "fuente": "govuk", "loc": "sección clear-structure", "cita": "be questions – they’re hard to frontload and users want answers, not questions"}
+{"regla": "D-09", "fuente": "sec", "loc": "pdf-pág 19", "cita": "A summary should orient the reader, highlighting the most important points that are presented in greater detail in the prospectus."}
+{"regla": "D-09", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "Colóquelo al principio, ya que eso es lo primero (y a veces lo único) que lee la gente."}
+{"regla": "D-09", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "Si su plan incluye un resumen, empiece por el resumen: ¡tal vez podría ser"}
+{"regla": "D-09", "fuente": "rae", "loc": "pdf-pág 190", "cita": "Escribe párraf os muy cortos (en torno a 6 líneas). • Escribe resumen o conclusión."}
+{"regla": "D-09", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "Después del principio, la parte que más se suele leer es la conclusión."}
+{"regla": "D-09", "fuente": "govuk", "loc": "sección summaries", "cita": "Make sure people can see quickly whether the page will have the information they need."}
+{"regla": "D-09", "fuente": "govuk", "loc": "sección summaries", "cita": "If your summary is longer, make sure you cover the main point of the page in the first 160 characters."}
+{"regla": "D-09", "fuente": "govuk", "loc": "sección clear-structure", "cita": "Do not repeat the summary in the first paragraph."}
+{"regla": "D-10", "fuente": "federal", "loc": "archivo design/minimize-cross-references.md", "cita": "you are forced to resort to a cross-reference because the material isn't organized the way it should be"}
+{"regla": "D-10", "fuente": "federal", "loc": "archivo design/minimize-cross-references.md", "cita": "In this excerpt, the first cross-reference is to brief material, so you can just repeat it here."}
+{"regla": "D-10", "fuente": "federal", "loc": "archivo design/minimize-cross-references.md", "cita": "Be sure that the reference you insert clearly describes the referenced material."}
+{"regla": "D-10", "fuente": "federal", "loc": "archivo design/minimize-cross-references.md", "cita": "If you must include cross-references, consider putting them at the end of the text, like a reference, rather than in the middle."}
+{"regla": "D-10", "fuente": "sec", "loc": "pdf-pág 82", "cita": "Defined below? Where is below? Cross reference not helpful."}
+{"regla": "D-10", "fuente": "sec", "loc": "pdf-pág 80", "cita": "Cross reference to definition disrupts flow of information; meanings of terms in summary must be clear from context."}
+{"regla": "D-10", "fuente": "federal", "loc": "archivo design/minimize-cross-references.md", "cita": "This is the cross-reference that refers the reader to another section containing another cross-reference, which takes the reader to yet another section containing another cross-reference"}
+{"regla": "D-10", "fuente": "rae", "loc": "pdf-pág 126", "cita": "Evitar incisos de r eferencia a disposiciones legales cuando son largos"}
+{"regla": "D-11", "fuente": "federal", "loc": "archivo words/minimize-definitions.md", "cita": "Avoid long sections of definitions at the beginning or end of your document. Rewrite to try to eliminate the need for most definitions."}
+{"regla": "D-11", "fuente": "sec", "loc": "pdf-pág 72", "cita": "Avoid frequent reliance on glossaries or defined terms as the primary means of explaining information in the prospectus."}
+{"regla": "D-11", "fuente": "sec", "loc": "pdf-pág 22", "cita": "You may need to explain industry terms or concepts where they first appear."}
+{"regla": "D-11", "fuente": "federal", "loc": "archivo words/minimize-definitions.md", "cita": "It's better to take the time to rewrite to avoid needing to define a bunch of terms."}
+{"regla": "D-11", "fuente": "federal", "loc": "archivo words/minimize-definitions.md", "cita": "Never define a word to mean something other than its commonly accepted meaning."}
+{"regla": "D-11", "fuente": "federal", "loc": "archivo words/minimize-definitions.md", "cita": "your user doesn't expect substantive material in the definitions section"}
+{"regla": "D-11", "fuente": "sec", "loc": "pdf-pág 19", "cita": "introducing defined terms on the cover page and in the summary discourages many readers from getting beyond the first pages"}
+{"regla": "D-11", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "¿Necesita un glosario o una lista de deﬁ  niciones?"}
+{"regla": "D-11", "fuente": "ec_es", "loc": "pdf-pág 12", "cita": "la primera vez que las use, o añada un glosario, un hipervínculo o una referencia"}
+{"regla": "D-12", "fuente": "federal", "loc": "archivo conversational/use-examples.md", "cita": "Good examples can substitute for long explanations. The more complex the concept you are writing about, the more you should consider using an example."}
+{"regla": "D-12", "fuente": "sec", "loc": "pdf-pág 29", "cita": "You can make complex information more understandable by giving your readers an example using one investor"}
+{"regla": "D-12", "fuente": "rae", "loc": "pdf-pág 190", "cita": "Sigue un orden cr onológico. • utiliza ejemplos compr ensibles."}
+{"regla": "D-13", "fuente": "federal", "loc": "archivo audience/index.md", "cita": "Tell your audience why the material is important to them."}
+{"regla": "D-13", "fuente": "rae", "loc": "pdf-pág 55", "cita": "Deberán ofrecer una información cuidadosa de motivos y fines, acompañada, cuando sea necesario, de una explicación de los términos utilizados"}
+{"regla": "D-13", "fuente": "sec", "loc": "pdf-pág 81", "cita": "Information organized from shareholders’ perspectives– how transactions affect them addressed first."}
+{"regla": "D-14", "fuente": "federal", "loc": "archivo organize/make-it-easy-to-follow.md", "cita": "Crafting documents with four, five, or even more levels makes it difficult for your audience to keep track of where they are in the process."}
+{"regla": "D-14", "fuente": "sec", "loc": "pdf-pág 45", "cita": "there should be no more than six levels in the document, excluding the document’s title"}
+{"regla": "D-14", "fuente": "federal", "loc": "archivo design/index.md", "cita": "Avoid having lists within lists or several levels of information."}
+{"regla": "D-15", "fuente": "sec", "loc": "pdf-pág 29", "cita": "why “question and answer” formats often succeed when a narrative, abstract discussion fails"}
+{"regla": "D-15", "fuente": "federal", "loc": "archivo web/avoid-faqs.md", "cita": "If you write clear web content that is easy to navigate and answers your readers questions, you will not need to create a FAQ."}
+{"regla": "D-15", "fuente": "federal", "loc": "archivo organize/add-useful-headings.md", "cita": "Question headings are useful if you know what questions your audience will ask."}
+{"regla": "D-15", "fuente": "govuk", "loc": "sección clear-structure", "cita": "be questions – they’re hard to frontload and users want answers, not questions"}
+{"regla": "D-16", "fuente": "federal", "loc": "archivo web/write-effective-links.md", "cita": "Make the link meaningful. Don't use \"click here\" or \"read more.\""}
+{"regla": "D-16", "fuente": "govuk", "loc": "sección add-links", "cita": "- make it descriptive and avoid generic text like ‘click here’ or ‘more’ - frontload it with relevant terms"}
+{"regla": "D-16", "fuente": "govuk", "loc": "sección add-links", "cita": "Make sure all links are provided in context, at the point in the content at which they’re useful."}
+{"regla": "D-16", "fuente": "govuk", "loc": "sección add-links", "cita": "- put all the links together at the bottom of the page - use unsorted lists like ‘Further reading’ or ‘More information’"}
+{"regla": "PA-01", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/dividir-texto-bloques", "cita": "Organizar la información en párrafos breves, cada uno dedicado a una única idea principal."}
+{"regla": "PA-01", "fuente": "federal", "loc": "archivo concise/write-short-paragraphs.md", "cita": "Limit each paragraph or section to one topic to make it easier for your audience to understand your information."}
+{"regla": "PA-01", "fuente": "sec", "loc": "pdf-pág 61", "cita": "If you can’t find these points too easily, it may mean the paragraph is a hodgepodge of unrelated topics."}
+{"regla": "PA-02", "fuente": "federal", "loc": "archivo organize/have-a-topic-sentence.md", "cita": "we wind up with the topic sentence at the end of the paragraph. Move it up front and let users know where you're going."}
+{"regla": "PA-02", "fuente": "sec", "loc": "pdf-pág 36", "cita": "one long sentence became four shorter sentences. The paragraph moves from the general to the specific"}
+{"regla": "PA-03", "fuente": "sec", "loc": "pdf-pág 54", "cita": "To reduce dense text, keep paragraphs as short as possible."}
+{"regla": "PA-03", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/dividir-texto-bloques", "cita": "Idealmente entre tres y cinco líneas en pantalla."}
+{"regla": "PA-03", "fuente": "federal", "loc": "archivo concise/write-short-paragraphs.md", "cita": "Writing experts recommend paragraphs of no more than 150 words in three to eight sentences. Paragraphs should never be longer than 250 words."}
+{"regla": "PA-03", "fuente": "rae", "loc": "pdf-pág 190", "cita": "Escribe párraf os muy cortos (en torno a 6 líneas)."}
+{"regla": "PA-03", "fuente": "govuk", "loc": "sección clear-language", "cita": "Paragraphs should have no more than 5 sentences each."}
+{"regla": "PA-04", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/coherencia-cohesion", "cita": "utilizar conectores cuando ayuden a relacionar las ideas (además, por eso, sin embargo, si, porque, por último)"}
+{"regla": "PA-04", "fuente": "federal", "loc": "archivo organize/use-transition-words.md", "cita": "Explicit connectives between sentences and paragraphs can be overdone, but more often we simply overlook using them."}
+{"regla": "PA-04", "fuente": "rae", "loc": "pdf-pág 122", "cita": "utilizar mar cadores y conectores que expliciten las relacio- nes"}
+{"regla": "PA-04", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/coherencia-cohesion", "cita": "evitar dejar implícitas relaciones que las personas necesitan comprender"}
+{"regla": "PA-04", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "Conceda una especial atención a los elementos de enlace que ayudarán a los lectores a seguir la lógica de su razonamiento"}
+{"regla": "PA-04", "fuente": "ec_es", "loc": "pdf-pág 6", "cita": "Pero recuerde incluir palabras de enlace («pero», «así», «aunque») para mantener la coherencia."}
+{"regla": "PA-04", "fuente": "federal", "loc": "archivo organize/use-transition-words.md", "cita": "clearly tells the audience whether the paragraph expands on the paragraph before, contrasts with it, or takes a completely different direction."}
+{"regla": "PA-05", "fuente": "sec", "loc": "pdf-pág 54", "cita": "Use bullets to list information wherever possible. This makes informa tion easier to absorb in one quick glance"}
+{"regla": "PA-05", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/uso-encabezados-vinetas", "cita": "Las viñetas ayudan a identificar información rápidamente. Usá herramientas para diagramar tus textos"}
+{"regla": "PA-05", "fuente": "federal", "loc": "archivo organize/use-lists.md", "cita": "Lists highlight a series of steps, requirements, or pieces of information in a visually clear way."}
+{"regla": "PA-05", "fuente": "rae", "loc": "pdf-pág 127", "cita": "Las enumeraciones con númer os o letras introducen orden, claridad y favorecen la memorización."}
+{"regla": "PA-05", "fuente": "federal", "loc": "archivo organize/use-lists.md", "cita": "Always use a lead-in sentence to explain your lists"}
+{"regla": "PA-05", "fuente": "rae", "loc": "pdf-pág 127", "cita": "Suele ser un término genérico antepuesto cuyo contenido incluy e todos los ítems de la enumeración"}
+{"regla": "PA-05", "fuente": "rae", "loc": "pdf-pág 127", "cita": "La relación de entradas ha de ser coherente. todos los ítems se agrupan bajo un mismo rasgo"}
+{"regla": "PA-05", "fuente": "rae", "loc": "pdf-pág 127", "cita": "Los términos que componen una enu- meración han de pertenecer a la misma categoría"}
+{"regla": "PA-05", "fuente": "sec", "loc": "pdf-pág 40", "cita": "Parallelism simply means ensuring a list or series of items is presented using parallel parts of speech, such as nouns or verbs."}
+{"regla": "PA-05", "fuente": "federal", "loc": "archivo organize/use-lists.md", "cita": "Make sure each of the bullets in a list can make a complete sentence if combined with the lead-in sentence."}
+{"regla": "PA-05", "fuente": "federal", "loc": "archivo organize/place-the-main-idea-before-exceptions-and-conditions.md", "cita": "Use numbers or letters to designate items in a list if future reference or sequence is important (for example, in a regulation). Otherwise, use bullets."}
+{"regla": "PA-05", "fuente": "govuk", "loc": "sección clear-structure", "cita": "Bullet point lists and steps can: - reduce duplication - make lists easier to read"}
+{"regla": "PA-06", "fuente": "federal", "loc": "archivo design/use-tables-to-make-complex-material-easier-to-understand.md", "cita": "Tables help your audience see relationships that are often times hidden in dense text."}
+{"regla": "PA-06", "fuente": "sec", "loc": "pdf-pág 39", "cita": "you’ll probably need to break it down into more than one sentence, taking care to specify which ifs apply to which thens"}
+{"regla": "PA-06", "fuente": "sec", "loc": "pdf-pág 39", "cita": "When there is only one if and more than one then, start with the if and tabulate the thens."}
+{"regla": "PA-06", "fuente": "sec", "loc": "pdf-pág 54", "cita": "Use tables to increase clarity and cut down text. Tables often convey information more quickly and clearly than text."}
+{"regla": "PA-06", "fuente": "federal", "loc": "archivo organize/place-the-main-idea-before-exceptions-and-conditions.md", "cita": "Use a list (like the example above) if your sentence contains multiple conditions or exceptions."}
+{"regla": "O-01", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/escribir-oraciones", "cita": "Evitar acumular varias ideas en una misma oración porque dificulta la comprensión."}
+{"regla": "O-01", "fuente": "federal", "loc": "archivo concise/write-short-sentences.md", "cita": "Express only one idea in each sentence. Long, complicated sentences often mean that you aren't sure about what you want to say."}
+{"regla": "O-01", "fuente": "rae", "loc": "pdf-pág 188", "cita": "Eluden la densidad de contenidos en una misma frase"}
+{"regla": "O-01", "fuente": "sec", "loc": "pdf-pág 34", "cita": "The longer and more complex a sentence, the harder it is for readers to understand any single portion of it."}
+{"regla": "O-01", "fuente": "rae", "loc": "pdf-pág 122", "cita": "Dividir, dividir, dividir el párrafo en varios enunciados."}
+{"regla": "O-01", "fuente": "ec_es", "loc": "pdf-pág 6", "cita": "Uno de los grandes obstáculos para la claridad en los documentos de la Comisión Europea son las frases innecesariamente largas."}
+{"regla": "O-01", "fuente": "ec_es", "loc": "pdf-pág 6", "cita": "1 frase = 20 palabras como media (¡pero intercale también algunas frases más cortas!)"}
+{"regla": "O-01", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/escribir-oraciones", "cita": "Una oración larga no es necesariamente una oración difícil. Lo importante es que tenga una estructura clara y una relación lógica entre sus partes."}
+{"regla": "O-01", "fuente": "sec", "loc": "pdf-pág 37", "cita": "this language, too, can be moved to a separate sentence or another section of the prospectus"}
+{"regla": "O-01", "fuente": "govuk", "loc": "sección clear-language", "cita": "Try to split up sentences that are over 25 words long."}
+{"regla": "O-02", "fuente": "sec", "loc": "pdf-pág 27", "cita": "Use the passive voice only when you have a very good reason for doing so. When in doubt, choose the active voice."}
+{"regla": "O-02", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/preferir-voz-activa", "cita": "Siempre que sea posible, preferir la voz activa, especialmente cuando se redactan instrucciones o información que las personas necesitan utilizar."}
+{"regla": "O-02", "fuente": "federal", "loc": "archivo conversational/use-active-voice.md", "cita": "Active voice makes it clear who is supposed to do what. It eliminates ambiguity about responsibilities."}
+{"regla": "O-02", "fuente": "rae", "loc": "pdf-pág 102", "cita": "Evitar el exceso en la frecuencia de las construcciones pasivas. Su correspondiente activa resultará más cercana y clara"}
+{"regla": "O-02", "fuente": "ec_es", "loc": "pdf-pág 10", "cita": "usar ver- bos en voz activa («el presidente inauguró la sesión») mejor que en pasiva"}
+{"regla": "O-02", "fuente": "ec_es", "loc": "pdf-pág 10", "cita": "se verá obligado a nom- brar al agente (la persona, el organismo o el objeto que realiza la acción)"}
+{"regla": "O-02", "fuente": "sec", "loc": "pdf-pág 26", "cita": "The before example uses the passive with agent deleted. We don’t know who “intended” to assist investors."}
+{"regla": "O-02", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/preferir-voz-activa", "cita": "La diferencia es aún más importante cuando el contenido indica a una persona qué debe hacer."}
+{"regla": "O-02", "fuente": "rae", "loc": "pdf-pág 53", "cita": "ha de ser claro en su redacción, denotativo en la manera de señalar a los agentes y a las realidades referenciadas, y preciso al describir las instrucciones"}
+{"regla": "O-02", "fuente": "govuk", "loc": "sección clear-language", "cita": "The active voice is more direct and puts the focus on the user and the action they need to take."}
+{"regla": "O-02", "fuente": "govuk", "loc": "sección clear-language", "cita": "when the writing is more user-centred – for example, ‘You’ll be told what you need to do when you apply’"}
+{"regla": "O-03", "fuente": "sec", "loc": "pdf-pág 38", "cita": "sentences will be clearer if you follow this order as closely as possible. In disclosure documents, this order is frequently interrupted by modifiers."}
+{"regla": "O-03", "fuente": "federal", "loc": "archivo concise/keep-the-subject-verb-and-object-close-together.md", "cita": "When you put modifiers, phrases, or clauses between two or all three of these essential parts, you make it harder for the user to understand you."}
+{"regla": "O-03", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/escribir-oraciones", "cita": "Esta estructura no es obligatoria en todas las oraciones, pero puede utilizarse como referencia cuando una oración resulta difícil de comprender."}
+{"regla": "O-03", "fuente": "rae", "loc": "pdf-pág 190", "cita": "Sigue un orden lógico sencil lo (sujeto- verbo- complemento)."}
+{"regla": "O-03", "fuente": "rae", "loc": "pdf-pág 126", "cita": "Evitar todo c ambio de orden que introduce confusión, ambi- güedad o indeterminación"}
+{"regla": "O-03", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/escribir-oraciones", "cita": "Si resulta difícil responder estas preguntas, probablemente sea necesario reorganizar la oración, dividirla o reformularla."}
+{"regla": "O-04", "fuente": "rae", "loc": "pdf-pág 125", "cita": "Evitar, dentro de lo posible, la inclusión de incisos marginales (es- pecialmente los largos) para incluir explicaciones marginales que rompen el discurso"}
+{"regla": "O-04", "fuente": "sec", "loc": "pdf-pág 80", "cita": "Parenthetical phrases are legalistic and disrupt flow of information."}
+{"regla": "O-04", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/escribir-oraciones", "cita": "Las oraciones pueden volverse difíciles de comprender cuando tienen demasiadas ideas, incisos, aclaraciones o construcciones pasivas"}
+{"regla": "O-04", "fuente": "rae", "loc": "pdf-pág 126", "cita": "Evitar incisos de r eferencia a disposiciones legales cuando son largos"}
+{"regla": "O-04", "fuente": "sec", "loc": "pdf-pág 37", "cita": "this language, too, can be moved to a separate sentence or another section of the prospectus"}
+{"regla": "O-04", "fuente": "rae", "loc": "pdf-pág 159", "cita": "Son signos dobles que encierran comen- tarios, incisos, elementos intercalados. Aportan claridad porque favo- recen el hilo de la lectura"}
+{"regla": "O-05", "fuente": "sec", "loc": "pdf-pág 33", "cita": "Positive sentences are shorter and easier to understand than their negative counterparts."}
+{"regla": "O-05", "fuente": "federal", "loc": "archivo concise/use-positive-language.md", "cita": "When we write in the negative, we place another stumbling block in audience's way and make it more difficult for them to understand us."}
+{"regla": "O-05", "fuente": "ec_es", "loc": "pdf-pág 7", "cita": "use la forma positiva, mejor que la negativa"}
+{"regla": "O-05", "fuente": "rae", "loc": "pdf-pág 190", "cita": "una fr ase para cada idea. • utiliza or aciones afirmativas."}
+{"regla": "O-05", "fuente": "sec", "loc": "pdf-pág 73", "cita": "(v) No legal jargon or highly technical business terms; and (vi) No multiple negatives."}
+{"regla": "O-05", "fuente": "federal", "loc": "archivo concise/use-positive-language.md", "cita": "When you write a sentence containing two negatives, they cancel each other out. Your sentence sounds negative, but is actually positive."}
+{"regla": "O-05", "fuente": "federal", "loc": "archivo concise/use-positive-language.md", "cita": "An exception that contains an exception is just another form of a double negative."}
+{"regla": "O-05", "fuente": "federal", "loc": "archivo concise/use-positive-language.md", "cita": "Watch out for them when they appear after _not_. Find a positive word to express your meaning."}
+{"regla": "O-05", "fuente": "sec", "loc": "pdf-pág 33", "cita": "replace a negative phrase with a single word that means the same thing"}
+{"regla": "O-06", "fuente": "sec", "loc": "pdf-pág 39", "cita": "When we rewrote the last example as a conditional, we followed the natural English word order very closely. That’s why the sentence is easier to read."}
+{"regla": "O-06", "fuente": "federal", "loc": "archivo organize/place-the-main-idea-before-exceptions-and-conditions.md", "cita": "Make implied conditions explicit by using **if**. Don't say | Say"}
+{"regla": "O-06", "fuente": "sec", "loc": "pdf-pág 39", "cita": "When there is only one if and one then, starting with the if may spare some of your readers from having to read the rest of the sentence."}
+{"regla": "O-06", "fuente": "federal", "loc": "archivo concise/keep-the-subject-verb-and-object-close-together.md", "cita": "If the provision is complex, and especially if there are several different \"if\" provisions, use a different sentence for every \"if,\" or consider using an if-then table."}
+{"regla": "O-06", "fuente": "federal", "loc": "archivo organize/place-the-main-idea-before-exceptions-and-conditions.md", "cita": "Material is much easier to follow if you start with the main idea and then cover exceptions and conditions."}
+{"regla": "O-06", "fuente": "federal", "loc": "archivo organize/place-the-main-idea-before-exceptions-and-conditions.md", "cita": "If an exception or condition is **long** and the main clause is **short**, put the main clause first and then state the exception or condition."}
+{"regla": "O-06", "fuente": "federal", "loc": "archivo organize/place-the-main-idea-before-exceptions-and-conditions.md", "cita": "Avoid using an exception, if you can, by stating a rule or category directly rather than describing that rule or category by stating its exceptions."}
+{"regla": "O-07", "fuente": "federal", "loc": "archivo audience/address-the-user.md", "cita": "If a pronoun could refer to more than one person or object in a sentence, repeat the name of the person or object or rewrite the sentence."}
+{"regla": "O-07", "fuente": "rae", "loc": "pdf-pág 140", "cita": "a una misma expresión se le pueden asignar dos o más referentes. En los textos jurídicos es frecuente con posesivos, demostrativos, personales, reflexivos"}
+{"regla": "O-07", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/coherencia-cohesion", "cita": "utilizar pronombres y expresiones que permitan identificar claramente a qué se refieren palabras como este, esa, ellos, lo anterior"}
+{"regla": "O-07", "fuente": "rae", "loc": "pdf-pág 123", "cita": "Reducir las r eferencias a expresiones lejanas (el mismo, aquel, susodicho…), pues crean indeterminación y ambigüedad"}
+{"regla": "O-07", "fuente": "rae", "loc": "pdf-pág 137", "cita": "Las expr esiones que no nos permiten señalar y reconocer los referentes son enemigas del lenguaje claro"}
+{"regla": "O-08", "fuente": "federal", "loc": "archivo words/place-words-carefully.md", "cita": "Put conditionals such as \"only\" or \"always\" and other modifiers next to the words they modify."}
+{"regla": "O-08", "fuente": "federal", "loc": "archivo words/place-words-carefully.md", "cita": "Still, you must watch how you place words even in short sentences."}
+{"regla": "O-08", "fuente": "rae", "loc": "pdf-pág 140", "cita": "debe evitar a toda costa cualquier tipo de ambigüedad. Cualquier descuido puede ser causa de litigio"}
+{"regla": "O-08", "fuente": "rae", "loc": "pdf-pág 140", "cita": "Distributiva/colectiva: Estos libros cuestan 50 € (¿todos o cada uno?)"}
+{"regla": "O-08", "fuente": "rae", "loc": "pdf-pág 140", "cita": "El defensor de los inmigrantes (¿de todos o de algunos en un juicio concreto"}
+{"regla": "O-08", "fuente": "rae", "loc": "pdf-pág 141", "cita": "en las leyes se procura evitar la vaguedad, por lo que fijan con precisión los límites semánticos de términos y expresiones"}
+{"regla": "O-08", "fuente": "federal", "loc": "archivo audience/address-the-user.md", "cita": "Use singular nouns and verbs to prevent confusion about whether a requirement applies to an individual or several groups."}
+{"regla": "O-09", "fuente": "rae", "loc": "pdf-pág 111", "cita": "evitar la multiplicación de oraciones sustantivas. Se pueden sustituir alternativamente por nombres, por construcciones de infinitivo y, cuando sea posible, introducir pausas"}
+{"regla": "O-09", "fuente": "rae", "loc": "pdf-pág 123", "cita": "Evitar e xpresiones sintácticas complejas. 7 Reducir el númer o de oraciones subordinadas."}
+{"regla": "O-09", "fuente": "rae", "loc": "pdf-pág 109", "cita": "Evitar la r epetición de relativas incrustadas en otras relativas"}
+{"regla": "O-09", "fuente": "rae", "loc": "pdf-pág 106", "cita": "el exceso y abuso de coor- dinaciones y yuxtaposiciones son enemigos del lenguaje claro"}
+{"regla": "O-09", "fuente": "rae", "loc": "pdf-pág 109", "cita": "Evitar que el antecedente quede muy lejos del r elativo, lo que a veces crea dificultades para saber a quién se refiere el relativo"}
+{"regla": "O-09", "fuente": "rae", "loc": "pdf-pág 108", "cita": "A veces es suficiente introducir un punto o una coma, acompañán- dolos, si es necesario de un marcador de su mismo significado"}
+{"regla": "O-09", "fuente": "federal", "loc": "archivo concise/write-short-sentences.md", "cita": "Express only one idea in each sentence. Long, complicated sentences often mean that you aren't sure about what you want to say."}
+{"regla": "O-10", "fuente": "ec_es", "loc": "pdf-pág 7", "cita": "Procure reforzar el ﬁ nal de sus frases, que es la parte que los lectores van a recordar."}
+{"regla": "O-10", "fuente": "ec_es", "loc": "pdf-pág 7", "cita": "No esconda la información importante en mitad de la frase."}
+{"regla": "O-11", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/evitar-rodeos", "cita": "También evitar anunciar lo que se va a decir en lugar de decirlo directamente."}
+{"regla": "O-11", "fuente": "ec_es", "loc": "pdf-pág 6", "cita": "No cuente lo que es evidente. Confíe en el sentido común de sus lectores."}
+{"regla": "O-11", "fuente": "ec_es", "loc": "pdf-pág 6", "cita": "No atiborre su documento de expresiones redun- dantes del tipo «como es sabido»"}
+{"regla": "O-12", "fuente": "federal", "loc": "archivo conversational/use-the-present-tense.md", "cita": "The more you use conditional or future tense, the harder your audience has to work to understand your meaning."}
+{"regla": "L-01", "fuente": "agesic", "loc": "sección introduccion-lenguaje-claro/elementos-tener-cuenta", "cita": "utiliza palabras de uso habitual, y explica los términos técnicos cuando son necesarios"}
+{"regla": "L-01", "fuente": "federal", "loc": "archivo words/use-simple-words-phrases.md", "cita": "When you're making word choices, pick the familiar or commonly used word over the unusual or obscure."}
+{"regla": "L-01", "fuente": "sec", "loc": "pdf-pág 37", "cita": "use end instead of terminate, explain rather than elucidate, and use instead of utilize. When a shorter, simpler synonym exists, use it."}
+{"regla": "L-01", "fuente": "rae", "loc": "pdf-pág 189", "cita": "utiliza palabr as breves, conocidas, empleadas en el uso diario."}
+{"regla": "L-01", "fuente": "rae", "loc": "pdf-pág 80", "cita": "siempre que sea posible, el uso de derivados largos como los que se enumeran. Si es posible, se prefiere el ele- mento más simple"}
+{"regla": "L-01", "fuente": "ec_es", "loc": "pdf-pág 6", "cita": "Siempre que sea posible, utilice palabras sencillas. No por escribir en un estilo sencillo va a parecer usted menos culto ni elegante"}
+{"regla": "L-01", "fuente": "federal", "loc": "archivo words/index.md", "cita": "Prefer the concrete word to the abstraction. - Prefer the single word to the circumlocution. - Prefer the short word to the long."}
+{"regla": "L-01", "fuente": "govuk", "loc": "sección clear-language", "cita": "Do not use formal or long words when easy or short ones will do."}
+{"regla": "L-02", "fuente": "sec", "loc": "pdf-pág 36", "cita": "Ruthlessly eliminate jargon and legalese. Instead, use short, common words to get your points across."}
+{"regla": "L-02", "fuente": "federal", "loc": "archivo words/avoid-jargon.md", "cita": "Try to substitute everyday language for jargon as often as possible."}
+{"regla": "L-02", "fuente": "federal", "loc": "archivo words/avoid-jargon.md", "cita": "When you have no way to express an idea except to use technical language, make sure to define your terms."}
+{"regla": "L-02", "fuente": "rae", "loc": "pdf-pág 129", "cita": "siempre que el cambio no produzca im- precisiones legales, la terminología jurídica por expresiones equivalentes"}
+{"regla": "L-02", "fuente": "ec_es", "loc": "pdf-pág 12", "cita": "asegúrese de que todo documento destinado a no iniciados está libre de jerga en la medida de lo posible"}
+{"regla": "L-02", "fuente": "ec_es", "loc": "pdf-pág 12", "cita": "la primera vez que las use, o añada un glosario, un hipervínculo o una referencia"}
+{"regla": "L-02", "fuente": "agesic", "loc": "sección comprender-personas-usuarias/son-personas-usuarias", "cita": "Cuando una información es necesaria para completar una tarea, debe explicarse de manera clara, aunque parezca obvia para quienes trabajan en el organismo."}
+{"regla": "L-02", "fuente": "rae", "loc": "pdf-pág 35", "cita": "Sustituir por términos equivalentes o incluir una equiv alencia comprensible a los términos opacos"}
+{"regla": "L-02", "fuente": "rae", "loc": "pdf-pág 61", "cita": "En la comunicación ordinaria crean no solo mensajes extraños, sino también ineficaces"}
+{"regla": "L-02", "fuente": "sec", "loc": "pdf-pág 36", "cita": "don’t create new jargon that’s unique to your document in the form of acronyms or other words"}
+{"regla": "L-02", "fuente": "govuk", "loc": "sección clear-language", "cita": "Where you need to use specialist terms, you can. They’re not always jargon. You just need to explain what they mean the first time you use them."}
+{"regla": "L-02", "fuente": "govuk", "loc": "sección clear-language", "cita": "Avoid government ‘buzzwords’ and jargon. Often, these words are too vague and can lead to misinterpretation or empty, meaningless text."}
+{"regla": "L-03", "fuente": "federal", "loc": "archivo words/use-the-same-terms-consistently.md", "cita": "You will confuse your audience if you use different terms for the same concept or object."}
+{"regla": "L-03", "fuente": "rae", "loc": "pdf-pág 190", "cita": "u sa la misma palabra siempre para designar la misma rea lidad."}
+{"regla": "L-03", "fuente": "ec_es", "loc": "pdf-pág 7", "cita": "Tal vez piense que puede hacer menos aburrido su documento usando distintas palabras para referirse a un mismo concepto."}
+{"regla": "L-03", "fuente": "ec_es", "loc": "pdf-pág 7", "cita": "Si usa la misma palabra para referirse a cosas dis- tintas, puede confundir al lector"}
+{"regla": "L-04", "fuente": "sec", "loc": "pdf-pág 27", "cita": "Find the noun and try to make it the main verb of the sentence."}
+{"regla": "L-04", "fuente": "federal", "loc": "archivo words/avoid-hidden-verbs.md", "cita": "Too often, we hide verbs by turning them into nouns, making them less effective and using more words than we need."}
+{"regla": "L-04", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/verbos-precisos-directos", "cita": "una acción se convierte en un sustantivo y se combina con verbos generales como realizar, efectuar, hacer o proceder a, la oración suele hacerse más larga y menos clara"}
+{"regla": "L-04", "fuente": "ec_es", "loc": "pdf-pág 8", "cita": "Los verbos son más directos y menos abstractos que los sustanti- vos."}
+{"regla": "L-04", "fuente": "rae", "loc": "pdf-pág 148", "cita": "Sustituir, siempre que sea posible, estos circunloquios por sus correspondientes verbos simples"}
+{"regla": "L-04", "fuente": "rae", "loc": "pdf-pág 123", "cita": "Reducir nominalizaciones y gerundios de enlace, utilizados para alargar el texto."}
+{"regla": "L-04", "fuente": "rae", "loc": "pdf-pág 37", "cita": "Evitar la cr eación de sustantivos extraños a la lengua común"}
+{"regla": "L-04", "fuente": "ec_es", "loc": "pdf-pág 8", "cita": "Muchos sustantivos terminados en «ción» son simplemente verbos encubiertos."}
+{"regla": "L-05", "fuente": "sec", "loc": "pdf-pág 25", "cita": "When a verb carries more meaning, you can dispense with many of the words used to bolster weak verbs."}
+{"regla": "L-05", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/verbos-precisos-directos", "cita": "No solo se trata de reemplazar sustantivos. También es conveniente revisar los verbos que se utilizan para expresar acciones."}
+{"regla": "L-05", "fuente": "rae", "loc": "pdf-pág 148", "cita": "Sustituir el verbo de apo yo por otro más preciso y selecto"}
+{"regla": "L-05", "fuente": "ec_es", "loc": "pdf-pág 9", "cita": "Procure elegir una palabra concreta y no una imprecisa o polivalente."}
+{"regla": "L-06", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/evitar-rodeos", "cita": "Evitar rodeos significa eliminar palabras, expresiones o frases que alargan el texto sin aportar información."}
+{"regla": "L-06", "fuente": "sec", "loc": "pdf-pág 31", "cita": "Words are superfluous when they can be replaced with fewer words that mean the same thing."}
+{"regla": "L-06", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "Elimine las palabras innecesarias, pero asegúrese de que el mensaje sigue quedando claro"}
+{"regla": "L-06", "fuente": "federal", "loc": "archivo concise/index.md", "cita": "Saying that X and Y worked on a project says it all. \"Joint\" and \"together\" are redundant."}
+{"regla": "L-06", "fuente": "federal", "loc": "archivo concise/index.md", "cita": "if you look closely, you'll find that they're probably not necessary and may even be nonsensical."}
+{"regla": "L-06", "fuente": "federal", "loc": "archivo concise/index.md", "cita": "English writers love to repeat the same concept by using different words that say the same thing."}
+{"regla": "L-06", "fuente": "rae", "loc": "pdf-pág 147", "cita": "Evitar en lo posible estas construcciones reduciendo a uno sus términos"}
+{"regla": "L-06", "fuente": "rae", "loc": "pdf-pág 149", "cita": "Reemplazar estas construcciones dobles eliminando el adverbio o el adjetivo redundantes"}
+{"regla": "L-06", "fuente": "sec", "loc": "pdf-pág 31", "cita": "replace your laundry list of adjectives with a single word or phrase that adequately expresses your intended meaning"}
+{"regla": "L-06", "fuente": "federal", "loc": "archivo concise/index.md", "cita": "Watch out for \"of,\" \"to,\" \"on,\" and other prepositions. They often mark phases you can reduce to one or two words."}
+{"regla": "L-06", "fuente": "rae", "loc": "pdf-pág 81", "cita": "Evitar el abuso de adjetiv os encadenados: cláusulas jurídicas generales"}
+{"regla": "L-07", "fuente": "sec", "loc": "pdf-pág 29", "cita": "Although it is impossible to eliminate all abstractions from writing, always use a more concrete term when you can."}
+{"regla": "L-07", "fuente": "ec_es", "loc": "pdf-pág 9", "cita": "A menos que tenga una buena razón, si puede usar una palabra concreta en lugar de otra más abstracta"}
+{"regla": "L-07", "fuente": "federal", "loc": "archivo words/index.md", "cita": "Prefer the concrete word to the abstraction. - Prefer the single word to the circumlocution. - Prefer the short word to the long."}
+{"regla": "L-07", "fuente": "sec", "loc": "pdf-pág 80", "cita": "Terms like certain and appropriate are vague, not concrete."}
+{"regla": "L-07", "fuente": "sec", "loc": "pdf-pág 72", "cita": "Vague “boilerplate” explanations that are imprecise and readily subject to different interpretations"}
+{"regla": "L-07", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/evitar-rodeos", "cita": "una fecha concreta en lugar de una expresión vaga"}
+{"regla": "L-07", "fuente": "rae", "loc": "pdf-pág 63", "cita": "Multiplica los nombr es abstractos y derivados verbales de difícil concreción"}
+{"regla": "L-07", "fuente": "ec_es", "loc": "pdf-pág 9", "cita": "Como muestra este ejemplo, el problema muchas veces es precisar el signiﬁ  cado exacto."}
+{"regla": "L-07", "fuente": "govuk", "loc": "sección clear-language", "cita": "you can generally get rid of them by breaking the term into what you’re actually doing. Be open and specific."}
+{"regla": "L-08", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-siglas", "cita": "La primera vez que se utiliza una sigla en un texto, es recomendable escribir primero el nombre completo y, a continuación, la sigla entre paréntesis"}
+{"regla": "L-08", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-siglas", "cita": "Si una sigla aparece una sola vez en el contenido, no es necesario incluirla: alcanza con escribir el nombre completo."}
+{"regla": "L-08", "fuente": "ec_es", "loc": "pdf-pág 13", "cita": "escribir los términos sin abreviar si la expresión no aparece más que una o dos veces en el documento"}
+{"regla": "L-08", "fuente": "ec_es", "loc": "pdf-pág 13", "cita": "escribir los términos la primera vez sin abreviar, con la sigla entre paréntesis, y utilizar después la sigla en el resto del documento"}
+{"regla": "L-08", "fuente": "federal", "loc": "archivo words/minimize-abbreviations.md", "cita": "Always define an abbreviation the first time you use it"}
+{"regla": "L-08", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-siglas", "cita": "También conviene evitar acumular varias siglas en una misma oración o párrafo."}
+{"regla": "L-08", "fuente": "federal", "loc": "archivo words/minimize-abbreviations.md", "cita": "The best solution is to find a simplified name for the entity you want to abbreviate."}
+{"regla": "L-08", "fuente": "federal", "loc": "archivo words/minimize-abbreviations.md", "cita": "There's a short list of abbreviations that have entered common usage. When you use them, don't define them"}
+{"regla": "L-08", "fuente": "sec", "loc": "pdf-pág 36", "cita": "don’t create new jargon that’s unique to your document in the form of acronyms or other words"}
+{"regla": "L-08", "fuente": "ec_es", "loc": "pdf-pág 13", "cita": "Una utilización excesiva de siglas puede hacer incom- prensible un documento y tener un efecto soporífero"}
+{"regla": "L-08", "fuente": "ec_es", "loc": "pdf-pág 13", "cita": "Recuerde también que las abreviaturas y los acró- nimos pueden"}
+{"regla": "L-08", "fuente": "federal", "loc": "archivo words/minimize-abbreviations.md", "cita": "Limit the number of abbreviations you use in one document to no more than three, and preferably two. Spell out everything else."}
+{"regla": "L-09", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/evitar-formulas", "cita": "Siempre que sea posible, se recomienda usar expresiones directas y de uso habitual."}
+{"regla": "L-09", "fuente": "federal", "loc": "archivo words/avoid-jargon.md", "cita": "Readers can do without archaic jargon such as \"hereafter,\" \"heretofore,\" and \"therewith.\""}
+{"regla": "L-09", "fuente": "rae", "loc": "pdf-pág 34", "cita": "Evitar en lo posible (o incluir traducción) términos latinos como"}
+{"regla": "L-09", "fuente": "rae", "loc": "pdf-pág 34", "cita": "términos arcaicos que hacen incomprensible un texto como, por ejemplo, los que siguen"}
+{"regla": "L-09", "fuente": "rae", "loc": "pdf-pág 42", "cita": "Evitar o disminuir el uso de formulismos manidos para referirse a personas que intervienen en los documentos"}
+{"regla": "L-09", "fuente": "federal", "loc": "archivo words/avoid-jargon.md", "cita": "Here is a brief list of meaningless filler phrases:"}
+{"regla": "L-09", "fuente": "sec", "loc": "pdf-pág 35", "cita": "So many of these sentences have become “boilerplate” that writers cut and paste them into new documents without thinking about how they can be improved."}
+{"regla": "L-10", "fuente": "rae", "loc": "pdf-pág 188", "cita": "bus- can el valor recto de los mensajes, eludiendo los sentidos fi- gurados que exigen mayor esfuerzo de procesamiento"}
+{"regla": "L-10", "fuente": "rae", "loc": "pdf-pág 144", "cita": "Estos eufemismos constituyen una barrera enemiga contra el lenguaje claro."}
+{"regla": "L-11", "fuente": "sec", "loc": "pdf-pág 41", "cita": "Whenever you use “respectively,” you force your reader to go back and match up what belongs to what."}
+{"regla": "L-11", "fuente": "federal", "loc": "archivo conversational/dont-use-slashes.md", "cita": "Apart from fractions, the slash has almost no good uses. \"And/or\" is a classic example."}
+{"regla": "L-12", "fuente": "agesic", "loc": "sección comprender-personas-usuarias/conocer-se-comportan", "cita": "Las personas no siempre utilizan los mismos términos que el organismo. Conocer esas diferencias permite redactar contenidos que resulten más fáciles de encontrar y de comprender."}
+{"regla": "L-12", "fuente": "agesic", "loc": "sección comprender-personas-usuarias/escribir-para-personas", "cita": "El organismo puede denominar estas situaciones de otra manera, pero el contenido debería ayudar a la persona a reconocer rápidamente que encontró lo que estaba buscando."}
+{"regla": "L-12", "fuente": "govuk", "loc": "sección clear-titles", "cita": "The official or internal name may not be what the public calls it."}
+{"regla": "L-12", "fuente": "govuk", "loc": "sección clear-language", "cita": "You might want to look at common search terms to find what words are more commonly used."}
+{"regla": "L-12", "fuente": "govuk", "loc": "sección clear-titles", "cita": "Titles do not have to reflect the official publication title. Make them user focused, clear and descriptive"}
+{"regla": "T-01", "fuente": "sec", "loc": "pdf-pág 28", "cita": "personal pronouns aid your reader’s comprehension because they clarify what applies to your reader and what applies to you"}
+{"regla": "T-01", "fuente": "federal", "loc": "archivo audience/address-the-user.md", "cita": "More than any other single technique, using \"you\" pulls users into the information and makes it relevant to them."}
+{"regla": "T-01", "fuente": "ec_es", "loc": "pdf-pág 4", "cita": "Haga que se impliquen  dirigiéndose a ellos directamente («usted» es un término infrautili- zado en los documentos de la Comisión Europea)"}
+{"regla": "T-01", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/lenguaje-inclusivo", "cita": "Siempre que sea posible, redactar pensando en las personas y no en categorías abstractas."}
+{"regla": "T-01", "fuente": "federal", "loc": "archivo audience/address-the-user.md", "cita": "Use \"I\" in the questions to refer to the user. Use \"we\" in the responses to represent your agency."}
+{"regla": "T-01", "fuente": "federal", "loc": "archivo audience/address-the-user.md", "cita": "It's especially important to define \"you\" when writing to multiple audiences."}
+{"regla": "T-01", "fuente": "govuk", "loc": "sección right-tone", "cita": "Address the user as ‘you’ where possible. Content on the site often makes a direct appeal to citizens and businesses to get involved or take action."}
+{"regla": "T-01", "fuente": "govuk", "loc": "sección right-tone", "cita": "make sure you’ve already used the full name of your organisation before you use ‘we’. Do not assume the audience will know who the ‘we’ is."}
+{"regla": "T-02", "fuente": "sec", "loc": "pdf-pág 11", "cita": "Its sentence structure is tight. Its tone is welcoming and direct. Its design is visually appealing."}
+{"regla": "T-02", "fuente": "rae", "loc": "pdf-pág 55", "cita": "dotado de una cortesía que desactive miedos y promueva la confianza del ciudadano en la Administración"}
+{"regla": "T-02", "fuente": "rae", "loc": "pdf-pág 26", "cita": "no solo se ha de facilitar la comprensión del lenguaje, sino también disminuir la asimetría de poder que se suele presentar entre los interlocutores"}
+{"regla": "T-02", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/evitar-formulas", "cita": "Usar un lenguaje directo y cercano, similar al que se usaría para explicar el trámite a una persona."}
+{"regla": "T-02", "fuente": "federal", "loc": "archivo conversational/use-contractions.md", "cita": "**Write like you talk** is a common rule of writing readably, and the best way to do that is to use contractions."}
+{"regla": "T-02", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/evitar-formulas", "cita": "¿Diría esta frase de la misma manera si estuviera explicando el trámite a una persona?"}
+{"regla": "T-02", "fuente": "govuk", "loc": "sección right-tone", "cita": "The ‘tone of voice’ for GOV.UK content is: - specific - informative - clear and concise - brisk, but not terse"}
+{"regla": "T-02", "fuente": "govuk", "loc": "sección right-tone", "cita": "Picture your audience and write as if you were talking to them one-to-one, but with the authority of someone who can actively help."}
+{"regla": "V-01", "fuente": "sec", "loc": "pdf-pág 50", "cita": "when everything (background, structure, content) is emphasized, nothing is emphasized"}
+{"regla": "V-01", "fuente": "sec", "loc": "pdf-pág 49", "cita": "Whatever method you choose to highlight information, use it consistently throughout your document so your readers can recognize how you flag important information."}
+{"regla": "V-01", "fuente": "federal", "loc": "archivo design/highlight-important-concepts.md", "cita": "Only emphasize important information, otherwise you'll dilute its impact."}
+{"regla": "V-01", "fuente": "sec", "loc": "pdf-pág 49", "cita": "All uppercase sentences usually bring the reader to a standstill because the shapes of words disappear, causing the reader to slow down and study each letter."}
+{"regla": "V-01", "fuente": "federal", "loc": "archivo design/highlight-important-concepts.md", "cita": "PUTTING EVERYTHING IN CAPITAL LETTERS IS NOT A GOOD EMPHASIS TECHNIQUE."}
+{"regla": "V-01", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-mayusculas-minusculas", "cita": "No se deben utilizar mayúsculas como recurso para destacar palabras o fragmentos de un texto."}
+{"regla": "V-01", "fuente": "federal", "loc": "archivo design/highlight-important-concepts.md", "cita": "Similarly, underlining will draw the user's attention to the section, but it makes it hard to read."}
+{"regla": "V-01", "fuente": "agesic", "loc": "sección ortografia-gramatica/comillas-cursivas", "cita": "No se recomienda utilizar comillas o cursivas solamente para destacar información. Para jerarquizar contenidos, es preferible utilizar títulos, subtítulos, negritas, listas u otros recursos de formato."}
+{"regla": "V-01", "fuente": "rae", "loc": "pdf-pág 190", "cita": "Reducir al máximo las negritas, cursivas y subrayados."}
+{"regla": "V-01", "fuente": "govuk", "loc": "sección right-tone", "cita": "Do not use block capitals for large amounts of text. It’s hard to read and it can be understood as shouting."}
+{"regla": "V-02", "fuente": "agesic", "loc": "sección leen-buscan-personas-entorno-digital/jerarquia", "cita": "La jerarquía no solo es de contenido, también visual:"}
+{"regla": "V-02", "fuente": "sec", "loc": "pdf-pág 50", "cita": "You should fight the impulse to fill up the entire page with text or graphics."}
+{"regla": "V-02", "fuente": "rae", "loc": "pdf-pág 179", "cita": "Cortos y separados por interlineado. 7 títulos. Visibles y jer arquizados."}
+{"regla": "V-02", "fuente": "sec", "loc": "pdf-pág 43", "cita": "Other documents suffer because expensive design features give them artistic appeal, but at the cost of obscuring the text."}
+{"regla": "V-02", "fuente": "federal", "loc": "archivo design/index.md", "cita": "Take a long look at the appearance of the item for eye-appeal."}
+{"regla": "V-03", "fuente": "sec", "loc": "pdf-pág 54", "cita": "Use tables to increase clarity and cut down text. Tables often convey information more quickly and clearly than text."}
+{"regla": "V-03", "fuente": "sec", "loc": "pdf-pág 59", "cita": "You turn to graphics when they stimulate a deeper or quicker understanding and appreciation of a situation than words alone."}
+{"regla": "V-03", "fuente": "sec", "loc": "pdf-pág 56", "cita": "Keep the design of any graphic as simple as possible. Pare away any non-essential design elements so the data stands out."}
+{"regla": "V-03", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "haga que su documento sea fácil de leer: ¿es posible sustituir texto por imágenes,"}
+{"regla": "V-03", "fuente": "federal", "loc": "archivo design/consider-using-visuals.md", "cita": "However, even in these documents, you can use illustrations to good effect."}
+{"regla": "V-03", "fuente": "rae", "loc": "pdf-pág 180", "cita": "Los esquemas gráficos bien diseñados aportan una información gráfica intuitiva en la que se observa en un golpe de vista las relaciones"}
+{"regla": "V-03", "fuente": "sec", "loc": "pdf-pág 59", "cita": "A graphic and its text should be together. You don’t want to break your reader’s concentration by separating the two"}
+{"regla": "V-04", "fuente": "sec", "loc": "pdf-pág 50", "cita": "Research shows that the easiest text to read is left justified, ragged right text."}
+{"regla": "V-04", "fuente": "federal", "loc": "archivo design/index.md", "cita": "Use ragged right margins where possible, rather than centering or justifying your text."}
+{"regla": "V-04", "fuente": "rae", "loc": "pdf-pág 179", "cita": "Justificación solo a la izquierda: crea homogeneidad en la distancia de los caracteres."}
+{"regla": "V-04", "fuente": "sec", "loc": "pdf-pág 52", "cita": "you should allow at least 2pts of leading between lines of type"}
+{"regla": "V-04", "fuente": "federal", "loc": "archivo design/index.md", "cita": "Set the leading (space between lines) to be 2 points larger than the type size."}
+{"regla": "ES-01", "fuente": "rae", "loc": "pdf-pág 83", "cita": "No utilizar el gerundio para expresar acciones posteriores no in- mediatas a la indicada por el verbo"}
+{"regla": "ES-01", "fuente": "rae", "loc": "pdf-pág 83", "cita": "Evitar el uso de gerundios como complementos especific ati- vos de un nombre"}
+{"regla": "ES-01", "fuente": "agesic", "loc": "sección ortografia-gramatica/gerundio", "cita": "Al utilizar un gerundio, es importante comprobar que quede claro quién realiza la acción y en qué momento ocurre."}
+{"regla": "ES-01", "fuente": "agesic", "loc": "sección ortografia-gramatica/gerundio", "cita": "Cuando complementa a un sustantivo y no a un verbo En estos casos, es preferible utilizar una oración con un verbo conjugado."}
+{"regla": "ES-01", "fuente": "agesic", "loc": "sección ortografia-gramatica/gerundio", "cita": "Puede generar confusión cuando la acción expresada por el gerundio corresponde a una persona diferente de la que realiza la acción principal."}
+{"regla": "ES-01", "fuente": "agesic", "loc": "sección ortografia-gramatica/gerundio", "cita": "Conviene evitar el gerundio cuando expresa una acción posterior que no es consecuencia inmediata de la acción principal."}
+{"regla": "ES-01", "fuente": "rae", "loc": "pdf-pág 84", "cita": "Evitar el uso de gerundios de enlace, tan frecuentes en textos judiciales"}
+{"regla": "ES-02", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/verbos-precisos-directos", "cita": "La última versión permite identificar claramente quién hace qué, y además utiliza un verbo preciso."}
+{"regla": "ES-02", "fuente": "rae", "loc": "pdf-pág 103", "cita": "En las pasivas reflejas evitar el uso del complemento agente"}
+{"regla": "ES-02", "fuente": "ec_es", "loc": "pdf-pág 10", "cita": "¿Quién lo considera? ¿quien escribe, la Comisión, el público, los médicos?"}
+{"regla": "ES-02", "fuente": "rae", "loc": "pdf-pág 102", "cita": "Evitar el exceso en la frecuencia de las construcciones pasivas. Su correspondiente activa resultará más cercana y clara"}
+{"regla": "ES-03", "fuente": "rae", "loc": "pdf-pág 40", "cita": "Sustituir los tiempos verbales y e xpresiones arcaizantes por otras formas de uno más actual y menos impersonal"}
+{"regla": "ES-03", "fuente": "rae", "loc": "pdf-pág 40", "cita": "Imperativ o sin referencia al agente: notifíquese, reúnanse, convóquese, dispónganse, particípese, hágase"}
+{"regla": "ES-03", "fuente": "rae", "loc": "pdf-pág 40", "cita": "Futur o de obligación: El notificado se personará…, se hará público…"}
+{"regla": "ES-04", "fuente": "ec_es", "loc": "pdf-pág 6", "cita": "habida cuenta de que como cierto número de algunos la inmensa mayoría de casi todos de conformidad con según"}
+{"regla": "ES-04", "fuente": "rae", "loc": "pdf-pág 42", "cita": "Evitar en lo posible recurrir a giros prepositivos arcaizantes como estos: en aras de, en base a, en calidad de"}
+{"regla": "ES-04", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/evitar-formulas", "cita": "Siempre que sea posible, se recomienda usar expresiones directas y de uso habitual."}
+{"regla": "ES-05", "fuente": "ec_es", "loc": "pdf-pág 8", "cita": "Muchos sustantivos terminados en «ción» son simplemente verbos encubiertos."}
+{"regla": "ES-05", "fuente": "ec_es", "loc": "pdf-pág 8", "cita": "mediante la destrucción de destruyendo para la estimulación de para estimular sin la introducción de sin introducir"}
+{"regla": "ES-05", "fuente": "rae", "loc": "pdf-pág 148", "cita": "Sustituir, siempre que sea posible, estos circunloquios por sus correspondientes verbos simples"}
+{"regla": "ES-06", "fuente": "rae", "loc": "pdf-pág 86", "cita": "Evitar la repetición de preposiciones ante complementos de dife- rente naturaleza que aparecen seguidos"}
+{"regla": "ES-06", "fuente": "rae", "loc": "pdf-pág 104", "cita": "Evitar estas ambigüedades sustituy endo la preposición de por otras preposiciones"}
+{"regla": "ES-07", "fuente": "rae", "loc": "pdf-pág 110", "cita": "Se ha de evitar la sustitución del relativo cuyo por la secuencia que su"}
+{"regla": "ES-07", "fuente": "rae", "loc": "pdf-pág 109", "cita": "Su uso solo es de es- tilo rígido, alejado del lenguaje llano. Es desaconsejable cuan- do se emplea sin preposición"}
+{"regla": "ES-07", "fuente": "rae", "loc": "pdf-pág 109", "cita": "Puntuar de forma adecuada par a no confundir relativas espe- cificativas con relativas explicativas"}
+{"regla": "ES-08", "fuente": "rae", "loc": "pdf-pág 111", "cita": "consiste en introducir de forma anómala la preposición de ante la conjunción completiva que"}
+{"regla": "ES-08", "fuente": "rae", "loc": "pdf-pág 112", "cita": "suprimir de forma anómala la preposición de cuando es regida por el verbo ante la conjunción completiva que"}
+{"regla": "ES-09", "fuente": "rae", "loc": "pdf-pág 126", "cita": "No anteponer adjetivos y participios al nombre: desde la pers- pectiva de la esencial función, el suprimido decreto"}
+{"regla": "ES-09", "fuente": "rae", "loc": "pdf-pág 126", "cita": "No interponer adjetivos o adv erbios entre el nombre y un com- plemento clasificador"}
+{"regla": "ES-09", "fuente": "rae", "loc": "pdf-pág 126", "cita": "No anteponer el agente al participio: «por el usuario ya cum - plimentada»"}
+{"regla": "ES-09", "fuente": "rae", "loc": "pdf-pág 129", "cita": "expresiones reiterativas (debo condenar y condeno), construcciones absolutas (informados los comparecientes)"}
+{"regla": "ES-10", "fuente": "rae", "loc": "pdf-pág 105", "cita": "el recto uso de la concordan- cia tiene grandes repercusiones en el lenguaje claro"}
+{"regla": "ES-11", "fuente": "rae", "loc": "pdf-pág 85", "cita": "Si es posible, sustituirlas por e xpresiones con para, por o el relativo que"}
+{"regla": "ES-12", "fuente": "rae", "loc": "pdf-pág 41", "cita": "en especial cuan- do se forman sobre bases adjetivales largas o extrañas"}
+{"regla": "ES-12", "fuente": "rae", "loc": "pdf-pág 79", "cita": "Evitar el exceso en el empleo de palabras formadas sobre prefi- jos, pues las alargan y su multiplicación otorga al discurso un estilo frío y rígido"}
+{"regla": "ES-12", "fuente": "rae", "loc": "pdf-pág 37", "cita": "Corregir secuencias c acofónicas: la aprobación de una consti tución"}
+{"regla": "ES-13", "fuente": "ec_es", "loc": "pdf-pág 11", "cita": "«to control» en inglés quiere decir normalmente «gobernar/dirigir» o «regular/limitar»"}
+{"regla": "ES-13", "fuente": "ec_es", "loc": "pdf-pág 11", "cita": "realize (EN) realizar «realizar» se dice «accomplish» darse cuenta"}
+{"regla": "ES-14", "fuente": "rae", "loc": "pdf-pág 165", "cita": "Si en la lengua (en este caso el español) existe una voz con el mismo significado, se la ha de promover frente a la voz extranjera"}
+{"regla": "ES-14", "fuente": "rae", "loc": "pdf-pág 166", "cita": "Se escri- ben con tipografía marcada (normalmente, la cursiva)"}
+{"regla": "ES-14", "fuente": "agesic", "loc": "sección ortografia-gramatica/comillas-cursivas", "cita": "Las palabras y expresiones en otros idiomas que no se han incorporado al español: in situ, ad hoc, online."}
+{"regla": "ES-15", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/lenguaje-inclusivo", "cita": "se recomienda utilizar fórmulas inclusivas que favorezcan la representación equilibrada de mujeres y hombres, siempre que estas contribuyan a una comunicación clara, natural y comprensible"}
+{"regla": "ES-15", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/lenguaje-inclusivo", "cita": "Muchas veces es posible evitar referencias exclusivamente masculinas recurriendo a sustantivos colectivos o genéricos."}
+{"regla": "ES-15", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/lenguaje-inclusivo", "cita": "Cuando se hace referencia a una persona concreta, se recomienda utilizar la forma correspondiente a su género."}
+{"regla": "ES-15", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/lenguaje-inclusivo", "cita": "Siempre que sea posible, redactar pensando en las personas y no en categorías abstractas."}
+{"regla": "ES-15", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/lenguaje-inclusivo", "cita": "se recomienda utilizar este recurso de forma moderada y estratégica, especialmente en saludos, convocatorias, agradecimientos"}
+{"regla": "ES-15", "fuente": "rae", "loc": "pdf-pág 92", "cita": "Si son repetidos en exceso, la redacción se hace pesada, es- pecialmente cuando se extienden a los adjetivos"}
+{"regla": "ES-15", "fuente": "rae", "loc": "pdf-pág 93", "cita": "puede ser útil y estilísticamente aconsejable cuando existe equivalencia real"}
+{"regla": "ES-15", "fuente": "rae", "loc": "pdf-pág 91", "cita": "tales propuestas no son agramaticales; pero, cuando se multiplican, van contra el lenguaje claro"}
+{"regla": "ES-15", "fuente": "rae", "loc": "pdf-pág 91", "cita": "La lengua permite la creación de femeninos de profesión"}
+{"regla": "ES-15", "fuente": "rae", "loc": "pdf-pág 94", "cita": "Su uso fuera de estos contextos resulta artificioso, extraño e injustificado"}
+{"regla": "ES-15", "fuente": "rae", "loc": "pdf-pág 95", "cita": "Sin embargo, su supresión afecta a la claridad del lenguaje"}
+{"regla": "ES-16", "fuente": "rae", "loc": "pdf-pág 95", "cita": "La arroba (@) no es un signo lingüístico: no r epresenta ningún sonido"}
+{"regla": "ES-16", "fuente": "rae", "loc": "pdf-pág 95", "cita": "La propuesta rompe el sistema gramatical y no se ha generalizado."}
+{"regla": "ES-17", "fuente": "rae", "loc": "pdf-pág 159", "cita": "La coma no separa el verbo del sujeto, del complemento directo, del complemento indirecto, del atributo y de los circunstanciales pospuestos"}
+{"regla": "ES-17", "fuente": "rae", "loc": "pdf-pág 155", "cita": "Las reglas de la tilde aportan claridad y seguridad a la lectura y, muchas veces, evitan ambi- güedades"}
+{"regla": "ES-17", "fuente": "rae", "loc": "pdf-pág 114", "cita": "No se colocan dos puntos tr as la conjunción que"}
+{"regla": "ES-17", "fuente": "rae", "loc": "pdf-pág 114", "cita": "Carece de sentido introducir la conjunción que y, a continua- ción, reproducir entre comillas la cita literal"}
+{"regla": "ES-17", "fuente": "rae", "loc": "pdf-pág 159", "cita": "Delimita oraciones yuxtapuestas y coordinadas que se oponen, así como segmentos que incluyen comas en su interior"}
+{"regla": "ES-18", "fuente": "agesic", "loc": "sección ortografia-gramatica/se-escriben-numeros", "cita": "es importante mantener el mismo criterio a lo largo de todo el texto"}
+{"regla": "ES-18", "fuente": "agesic", "loc": "sección ortografia-gramatica/se-escriben-numeros", "cita": "Los números que pueden expresarse en una sola palabra: tres días, veinte personas, cien solicitudes."}
+{"regla": "ES-18", "fuente": "agesic", "loc": "sección ortografia-gramatica/se-escriben-numeros", "cita": "Las cantidades exactas, especialmente cuando facilitan la lectura: 34 personas, 125 solicitudes."}
+{"regla": "ES-18", "fuente": "agesic", "loc": "sección ortografia-gramatica/se-escriben-numeros", "cita": "Los números que aparecen al comienzo de una oración: Treinta y seis personas participaron de la actividad."}
+{"regla": "ES-18", "fuente": "agesic", "loc": "sección ortografia-gramatica/se-escriben-numeros", "cita": "Cuando una cantidad se escribe con letras, también se escribe con letras la unidad de medida"}
+{"regla": "ES-18", "fuente": "agesic", "loc": "sección ortografia-gramatica/se-escriben-numeros", "cita": "Los días del mes y los años se escriben con cifras: 3 de setiembre de 2026."}
+{"regla": "ES-18", "fuente": "agesic", "loc": "sección ortografia-gramatica/se-escriben-numeros", "cita": "Los años se escriben sin punto ni espacio entre sus cifras"}
+{"regla": "ES-18", "fuente": "agesic", "loc": "sección ortografia-gramatica/se-escriben-numeros", "cita": "En español, se utiliza la coma para separar la parte entera de la decimal"}
+{"regla": "ES-18", "fuente": "agesic", "loc": "sección ortografia-gramatica/se-escriben-numeros", "cita": "Las cantidades muy grandes pueden combinar cifras y palabras para facilitar la lectura"}
+{"regla": "ES-19", "fuente": "rae", "loc": "pdf-pág 160", "cita": "No es función de las letras mayúsculas marcar respeto, relevan- cia, dignidad de las personas o de realidades"}
+{"regla": "ES-19", "fuente": "rae", "loc": "pdf-pág 161", "cita": "cuando se comportan como nombres comunes se escriben con minúscu- las"}
+{"regla": "ES-19", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-mayusculas-minusculas", "cita": "Los nombres genéricos de organismos e instituciones cuando no forman parte de su denominación oficial: los ministerios, las intendencias, los juzgados, las universidades."}
+{"regla": "ES-19", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-mayusculas-minusculas", "cita": "Los nombres de cargos, títulos y dignidades se escriben con minúscula inicial, tanto cuando acompañan al nombre de una persona como cuando se utilizan solos"}
+{"regla": "ES-19", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-mayusculas-minusculas", "cita": "Cuando se menciona una norma concreta mediante su denominación oficial o su número, se escribe con mayúscula inicial"}
+{"regla": "ES-19", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-mayusculas-minusculas", "cita": "Los días de la semana, los meses y las estaciones del año: lunes, agosto, primavera."}
+{"regla": "ES-19", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-mayusculas-minusculas", "cita": "La mayúscula corresponde cuando estas palabras se utilizan para referirse a la institución y no en sus usos genéricos."}
+{"regla": "ES-20", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-siglas", "cita": "Las siglas se escriben sin puntos ni espacios entre sus letras: BPS, DGI, MSP, OPP."}
+{"regla": "ES-20", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-siglas", "cita": "Las siglas que pueden leerse como una palabra y tienen más de cuatro letras se escriben solo con mayúscula inicial: Mides, Unesco, Unicef."}
+{"regla": "ES-20", "fuente": "agesic", "loc": "sección ortografia-gramatica/uso-siglas", "cita": "Las siglas no agregan s para formar el plural. El plural se indica mediante las palabras que las acompañan: los ISBN, varias ONG."}
+{"regla": "ES-21", "fuente": "agesic", "loc": "sección ortografia-gramatica/comillas-cursivas", "cita": "Las comillas se utilizan principalmente para reproducir palabras o textos de forma literal y para delimitar determinados títulos."}
+{"regla": "ES-21", "fuente": "agesic", "loc": "sección ortografia-gramatica/comillas-cursivas", "cita": "Las palabras y expresiones en otros idiomas que no se han incorporado al español: in situ, ad hoc, online."}
+{"regla": "ES-21", "fuente": "agesic", "loc": "sección ortografia-gramatica/comillas-cursivas", "cita": "No se recomienda utilizar comillas o cursivas solamente para destacar información. Para jerarquizar contenidos, es preferible utilizar títulos, subtítulos, negritas, listas u otros recursos de formato."}
+{"regla": "EN-01", "fuente": "federal", "loc": "archivo conversational/shall-and-must.md", "cita": "Use \"must\" not \"shall\" to impose requirements. \"Shall\" is ambiguous, and rarely occurs in everyday conversation."}
+{"regla": "EN-01", "fuente": "federal", "loc": "archivo conversational/use-must-to-indicate-requirements.md", "cita": "Instead of using \"shall,\" use: - \"must\" for an obligation - \"must not\" for a prohibition - \"may\" for a discretionary action - \"should\" for a recommendation"}
+{"regla": "EN-01", "fuente": "federal", "loc": "archivo conversational/shall-and-must.md", "cita": "Drafters should not use \"must\" and \"shall\" together in the same Act or regulation. It could raise questions about whether different meanings are intended."}
+{"regla": "EN-01", "fuente": "federal", "loc": "archivo conversational/shall-and-must.md", "cita": "prohibitions should be drafted in the form of \"X must not\", rather than \"no X must\"."}
+{"regla": "EN-01", "fuente": "govuk", "loc": "sección clear-language", "cita": "If you’re talking about a legal requirement, use ‘must’."}
+{"regla": "EN-01", "fuente": "govuk", "loc": "sección clear-language", "cita": "If a requirement is legal, but it’s administrative or part of a process that will not have criminal repercussions, then use ‘need’."}
+{"regla": "EN-01", "fuente": "govuk", "loc": "sección clear-language", "cita": "If something is optional, you can use ‘can’. Avoid more complicated terms like ‘You may be able to’."}
+{"regla": "EN-02", "fuente": "federal", "loc": "archivo words/avoid-noun-strings.md", "cita": "Readability suffers when three words that are ordinarily separate nouns follow in succession. Once you get past three, the string becomes unbearable."}
+{"regla": "EN-03", "fuente": "federal", "loc": "archivo words/avoid-hidden-verbs.md", "cita": "Some have endings such as _-ment_, _-tion_, _-sion_, and _-ance_ or link with verbs such as _achieve_, _effect_, _give_, _have_, _make_, _reach_, and _take_."}
+{"regla": "EN-03", "fuente": "sec", "loc": "pdf-pág 27", "cita": "Find the noun and try to make it the main verb of the sentence."}
+{"regla": "EN-03", "fuente": "federal", "loc": "archivo words/avoid-hidden-verbs.md", "cita": "Too often, we hide verbs by turning them into nouns, making them less effective and using more words than we need."}
+{"regla": "EN-03", "fuente": "govuk", "loc": "sección clear-language", "cita": "Words ending in ‘–ion’ and ‘–ment’ tend to make sentences longer and more complicated than they need to be."}
+{"regla": "EN-04", "fuente": "sec", "loc": "pdf-pág 26", "cita": "To recognize the passive voice, ask yourself: Does the sentence use a form of the verb “to be” with:"}
+{"regla": "EN-05", "fuente": "federal", "loc": "archivo organize/place-the-main-idea-before-exceptions-and-conditions.md", "cita": "Use the word **if** for conditions. Use **when** (not **where**), if you need **if** to introduce another clause or if the condition occurs regularly."}
+{"regla": "EN-05", "fuente": "federal", "loc": "archivo organize/place-the-main-idea-before-exceptions-and-conditions.md", "cita": "Make implied conditions explicit by using **if**. Don't say | Say"}
+{"regla": "EN-06", "fuente": "sec", "loc": "pdf-pág 31", "cita": "Sometimes you can use a simpler word for these phrases:"}
+{"regla": "EN-06", "fuente": "federal", "loc": "archivo concise/index.md", "cita": "Watch out for \"of,\" \"to,\" \"on,\" and other prepositions. They often mark phases you can reduce to one or two words."}
+{"regla": "EN-07", "fuente": "sec", "loc": "pdf-pág 37", "cita": "Lawyerisms are words like aforementioned, whereas, res gestae, and hereinafter. They give writing a legal smell, but they carry little or no legal substance."}
+{"regla": "EN-07", "fuente": "federal", "loc": "archivo words/avoid-jargon.md", "cita": "Readers can do without archaic jargon such as \"hereafter,\" \"heretofore,\" and \"therewith.\""}
+{"regla": "EN-07", "fuente": "federal", "loc": "archivo conversational/use-examples.md", "cita": "Avoid using the Latin abbreviations for \"for example\" (e.g.) and \"that is\" (i.e.). Few people know what they mean, and they often confuse the two."}
+{"regla": "EN-08", "fuente": "sec", "loc": "pdf-pág 28", "cita": "first- and second-person pronouns aren’t gender-specific, allowing you to avoid the “he or she” dilemma"}
+{"regla": "EN-08", "fuente": "federal", "loc": "archivo audience/address-the-user.md", "cita": "You can avoid awkwardness by using \"you\" to address the reader directly, rather than using \"he or she\" or \"his or her.\""}
+{"regla": "EN-08", "fuente": "federal", "loc": "archivo audience/address-the-user.md", "cita": "It's especially important to define \"you\" when writing to multiple audiences."}
+{"regla": "EN-08", "fuente": "federal", "loc": "archivo audience/address-the-user.md", "cita": "Use \"I\" in the questions to refer to the user. Use \"we\" in the responses to represent your agency."}
+{"regla": "EN-08", "fuente": "govuk", "loc": "sección right-tone", "cita": "When writing in the third person, make sure text is gender neutral wherever possible."}
+{"regla": "EN-08", "fuente": "govuk", "loc": "sección right-tone", "cita": "Address the user as ‘you’ where possible. Content on the site often makes a direct appeal to citizens and businesses to get involved or take action."}
+{"regla": "EN-09", "fuente": "federal", "loc": "archivo conversational/use-contractions.md", "cita": "Don't use them wherever possible, but wherever they sound natural."}
+{"regla": "EN-09", "fuente": "govuk", "loc": "sección clear-language", "cita": "Use contractions like ‘you’ll’, but avoid negative contractions like ‘can’t’ or ‘don’t’."}
+{"regla": "EN-09", "fuente": "govuk", "loc": "sección clear-language", "cita": "Avoid ‘should’ve’, ‘could’ve’, ‘would’ve’ and ‘they’ve’ too. These can also be hard to read."}
+{"regla": "EN-10", "fuente": "federal", "loc": "archivo words/index.md", "cita": "Prefer the Saxon word to the Romance word."}
+{"regla": "EN-10", "fuente": "federal", "loc": "archivo words/index.md", "cita": "Prefer the concrete word to the abstraction. - Prefer the single word to the circumlocution. - Prefer the short word to the long."}

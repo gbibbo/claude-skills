@@ -1,0 +1,32 @@
+# Indicaciones de Gabriel
+
+Las preferencias de Gabriel sobre cómo se escribe. Mandan sobre el catálogo de las guías. Cada una lleva su fecha y su porqué, para que una sesión futura no la afloje y sepa cuándo se puede levantar. Cada indicación nueva se agrega acá en el mismo turno en que Gabriel la da, con sus palabras si las hay, y si cambia cómo se trabaja, también en `SKILL.md`.
+
+## Alcance
+
+Estas reglas valen para la prosa que escribe la skill. No tocan nada de lo que sigue, aunque lo contradiga.
+
+- Citas textuales, de una persona o de un documento.
+- Código, comandos, rutas, nombres de archivos y salidas de programas.
+- Términos técnicos o jurídicos establecidos y nombres propios.
+- Formatos cuya sintaxis es obligatoria (YAML, BibTeX, una plantilla oficial, los rangos con `--` de un `.tex`).
+- El texto de otra persona que Gabriel pide revisar en grado `pulir`, salvo que pida aplicar su estilo.
+
+Por qué. Al acordar el diseño de la skill, el 11 de noviembre de 2026, quedó asentado que una preferencia de estilo no debe modificar citas, código, expresiones técnicas ni formatos de sintaxis obligatoria.
+
+## Las indicaciones
+
+| Fecha | Indicación | Por qué | Vale para |
+| --- | --- | --- | --- |
+| Anterior al 2026-11-11 | Prosa sobria y directa. Sin frases de relleno. Cada palabra tiene que sobrevivir a la prueba de borrarla | Regla de escritura del proyecto ERC-LM (`CLAUDE.md`), que Gabriel usa en todos sus documentos | Español. En inglés, a confirmar |
+| Anterior al 2026-11-11 | Sin guiones largos, sin punto y coma y sin dos puntos en prosa expositiva. Tampoco el guion corto como puntuación ni en rangos. Se escribe «de 20 a 40 ms» | Misma regla del proyecto. Los dos puntos sí van donde la sintaxis los pide (una hora, una clave de un formato) | Español. En inglés, a confirmar |
+| Anterior al 2026-11-11 | En mails, PR y textos para terceros se escribe la versión final y no el diario de cómo se llegó. Va solo el contenido. Los saludos y las formalidades los pone Gabriel | Misma regla del proyecto | Los dos idiomas |
+| Anterior al 2026-11-11 | Un texto para terceros se entrega listo para pegar, sin huecos como `<LINK>`. Si falta un dato, se pide antes de escribir | Misma regla del proyecto | Los dos idiomas |
+| 2026-11-03 | Se entrega una sola versión, la definitiva. Las variantes son pruebas internas y no opciones para que Gabriel elija | «no quiero tener que elegir, ya que quiero que el resultado sea único, correcto y definitivo para entregar» (registro de `redactar-articulo`) | Los dos idiomas |
+| 2026-10-28 | Quien entrega lee antes el texto entero, con espíritu crítico. Un contador o el informe de otro agente no reemplazan esa lectura | «¿Lees tú las distintas versiones? Quiero que tú mismo tengas espíritu crítico» (registro de `redactar-articulo`) | Los dos idiomas |
+| 2026-10-26 | Si el lector tiene que volver atrás para recordar un concepto, el texto no fue claro. Cada concepto con su porqué y cada afirmación sostenida donde aparece | Lectura incremental del artículo de ERC-LM (registro de `redactar-articulo`) | Los dos idiomas |
+| 2026-11-11 | Cuando Gabriel dicta un texto, se escribe como lo dio. Como mucho una línea de reparo, nunca una sustitución | Preferencia asentada antes de crear esta skill | Los dos idiomas |
+
+## Pendiente de confirmar con Gabriel
+
+- Si la regla de puntuación (sin guion largo, sin punto y coma, sin dos puntos) rige también cuando escribe en inglés. El inglés usa más el guion largo y los dos puntos, y el artículo de ERC-LM mantiene los rangos con `--`. Hasta que conteste, en inglés se evita el guion largo y el punto y coma donde una oración aparte dice lo mismo, y los dos puntos se usan con normalidad.

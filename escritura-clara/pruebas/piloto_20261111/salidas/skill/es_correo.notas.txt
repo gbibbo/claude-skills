@@ -1,0 +1,13 @@
+Lector supuesto. Laura Méndez, de compras, que conoce su pedido y no conoce la causa del atraso ni el stock. Se le habla de usted. Modo redactar, con las notas como fuente.
+
+Cambios que tocan el sentido.
+- El descuento «en cualquier caso» quedó como «si elige la opción 1 o la 2» (entrega parcial o esperar el pedido completo). Si cancela no hay total sobre el que descontar.
+- Se agregaron dos cifras calculadas, que conviene mirar. Los 75 sensores restantes (120 menos 45) y el total con descuento, USD 8.832 (9.600 menos el 8 %).
+- Se agregó una oración de disculpa, un asunto, el saludo y «puede responder este correo». La firma lleva solo el nombre, porque las notas no dicen la empresa ni el cargo.
+- Se sacó la fecha en que hizo el pedido (2 de octubre) y el desglose del plazo (10 a 14 días de viaje y 4 días hábiles de armado y prueba). Queda la fecha de salida de fábrica y la fecha de entrega.
+
+Dudas.
+- Posible error en las notas. Saliendo el 18 de noviembre, con 10 a 14 días de viaje y 4 días hábiles, la cuenta da del 4 al 8 de diciembre, no al 10. El correo dice del 4 al 10, como las notas.
+- «Antes del viernes 14» no dice si el viernes todavía vale. Se dejó igual.
+- Las notas no dicen desde cuándo corren las 48 horas del envío ni los 5 días hábiles de la devolución. Se dejaron igual.
+- El viernes 14 de noviembre y los días de la semana corresponden a 2025.

@@ -1,0 +1,39 @@
+7. Additional Terms.
+
+This part of section 7 says which terms you may attach to material you add to a covered work. There are two kinds. Additional permissions relax the License. Six other kinds of terms, listed at the end, supplement it. The passage does not say what happens to a term that fits neither kind.
+
+"Convey", "covered work", "the Program" and "Appropriate Legal Notices" are defined elsewhere in the License and keep those meanings here.
+
+
+Additional permissions
+
+An additional permission is a term that supplements the License by making an exception to one or more of its conditions.
+
+You may place additional permissions on material that you add to a covered work, as long as you have, or can give, appropriate copyright permission for that material.
+
+The effect of an additional permission depends on how much of the Program it covers.
+
+- If it applies to the entire Program, it is treated as though it were included in the License, to the extent that it is valid under applicable law.
+
+- If it applies only to part of the Program, that part may be used separately under the permission. The entire Program remains governed by the License, without regard to the additional permission.
+
+Additional permissions can be removed. When you convey a copy of a covered work, you may choose to remove any additional permissions from that copy, or from any part of it. An additional permission may also be written so that it requires its own removal in certain cases when you modify the work.
+
+
+Other terms you may add
+
+For material that you add to a covered work, you may supplement the License with terms of the kinds listed below, if the copyright holders of that material authorize you to do so. You may do this even where another provision of the License would say otherwise.
+
+The terms may do any of the following.
+
+a) Disclaim warranty or limit liability in a different way from sections 15 and 16 of the License.
+
+b) Require that specified reasonable legal notices or author attributions be preserved, either in that material or in the Appropriate Legal Notices displayed by works that contain it.
+
+c) Prohibit misrepresenting the origin of that material, or require that modified versions of it be marked in reasonable ways as different from the original version.
+
+d) Limit the use of the names of the material's licensors or authors for publicity purposes.
+
+e) Decline to grant rights under trademark law for the use of some trade names, trademarks or service marks.
+
+f) Require indemnification of the material's licensors and authors. The duty to indemnify, that is, to compensate them, falls on anyone who conveys the material, or a modified version of it, and in doing so assumes liability to the recipient by contract. It covers any liability that those contractual assumptions directly impose on the licensors and authors.

@@ -1,0 +1,15 @@
+Assumed reader. The benefits manager named in the request. I assumed they know what a group health plan and in-network or out-of-network care are, and do not know "grandfathered", "issuer" or "machine-readable file". Grade: rewrite, nothing removed. The text explains the summary of the rules and does not replace it.
+
+Changes that touch meaning.
+- Added three short explanations that are not in the original: what a grandfathered plan is (from my own knowledge of the Affordable Care Act, worth checking), what a machine-readable file is, and "unlikely pairings of a provider with a service" for "unlikely provider-to-service mappings".
+- "Reducing the reporting cadence" is explained as reporting less often. The original does not say in which direction.
+- "These goals", which the five file changes serve, is written out as standardization, accuracy and accessibility. In the original it could also point to the goals of Executive Order 14221.
+- The legal basis and the Executive Order moved to the end. Nothing was dropped.
+- "In- network", "non- grandfathered" and "provider- to-service" had stray spaces in the source and are written without them.
+
+Doubts.
+- The original does not say who inside a plan has to do the reporting (the employer, the insurer or an administrator), nor from when. The reader will ask both. I did not add them.
+- "Increasing the reporting period and lowering the claims threshold for out-of-network historical data" can mean that only the threshold, or both, concern out-of-network historical data. The wording is kept so both readings stay open.
+- "A footer with website URLs" does not say where the footer goes. Kept as written.
+- "Grandfathered ... that are not otherwise subject to these final rules" can mean all grandfathered plans or only those not otherwise covered. Kept as written.
+- Worth a look by Gabriel: the two bullets under "Does this affect your company?", which turn the scope sentence of the original into a direct answer.

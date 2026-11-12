@@ -1,0 +1,40 @@
+Transparency in Coverage: what the final rules change
+
+Does this affect your company?
+
+Yes, if your group health plan is not grandfathered. These final rules apply to non-grandfathered group health plans. They also apply to health insurance issuers, meaning insurers, that offer non-grandfathered group or individual health insurance coverage. A grandfathered plan is one that already existed when the Affordable Care Act was enacted in 2010 and has kept that status since.
+
+If your plan is grandfathered, these rules do not otherwise apply to it. One point still mentions grandfathered plans. It concerns section 114 of the No Surprises Act and is described in part 3 below.
+
+
+What the rules are
+
+They are final rules that amend the regulations under three laws: the Public Health Service Act, the Employee Retirement Income Security Act of 1974 and the Internal Revenue Code. They change the price transparency reporting requirements for the plans and issuers named above.
+
+Their purpose is to make public pricing disclosures more standardized, more accurate and more accessible. This follows the goals of Executive Order 14221, "Making America Healthy Again by Empowering Patients With Clear, Accurate, and Actionable Healthcare Pricing Information."
+
+
+What changes
+
+1. The In-network Rate file and the out-of-network Allowed Amount file
+
+These are two of the machine-readable files, which are pricing data files published in a format that software can process. For these two files the rules aim to meet the goals above through five changes.
+
+- They add new contextual files and additional data elements, such as product type, provider network name and provider network identifier.
+- They change the level at which data is aggregated for reporting.
+- They remove in-network rates for unlikely provider-to-service mappings, that is, rates listed for a provider and a service that the provider is unlikely to perform.
+- For out-of-network historical data, they increase the reporting period and lower the claims threshold.
+- They reduce the reporting cadence, so the files are reported less often.
+
+2. Making the files easier to find
+
+This change covers every publicly disclosed machine-readable file that the Transparency in Coverage rules require, including the prescription drug file. The rules require two things.
+
+- A text file containing contact information for the files.
+- A footer with website URLs.
+
+3. Pricing information by phone
+
+Pricing information that is made available through an online consumer tool, and on paper upon request, must also be made available by phone.
+
+The rules also establish that meeting this phone requirement satisfies the requirements of section 114 of the No Surprises Act. This holds as well for grandfathered group health plans, and for health insurance issuers offering grandfathered group and individual health insurance coverage, which are not otherwise subject to these final rules.

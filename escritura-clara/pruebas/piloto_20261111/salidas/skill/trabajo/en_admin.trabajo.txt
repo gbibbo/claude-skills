@@ -1,0 +1,52 @@
+EN_ADMIN · working notes
+
+FICHA
+1. Reader: benefits manager of a small company with a group health plan. Not a lawyer. Knows the plan, the insurer, in-network and out-of-network. Does not know grandfathered, issuer, machine-readable file.
+2. Purpose: know what the rules change and decide whether they reach the company.
+3. Reads once, then may pass it to the insurer or broker.
+4. English (US), plain, "your company".
+5. Mode revisar, grade reescribir. Explains the summary, does not replace it.
+
+INVENTORY (original)
+1. The final rules set forth requirements that amend the regulations under the Public Health Service Act, ERISA of 1974 and the Internal Revenue Code.
+2. Subject: price transparency reporting requirements for non-grandfathered group health plans and health insurance issuers offering non-grandfathered group and individual health insurance coverage.
+3. Intended to improve standardization, accuracy and accessibility of public pricing disclosures.
+4. In line with the goals of Executive Order 14221 (title quoted).
+5. For the In-network Rate and out-of-network Allowed Amount machine-readable files, the rules aim to achieve these goals by
+ 5a. adding new contextual files and additional data elements like product type, provider network name, provider network identifier
+ 5b. changing the reporting level for aggregation of data
+ 5c. removing in-network rates for unlikely provider-to-service mappings
+ 5d. increasing the reporting period and lowering the claims threshold for out-of-network historical data
+ 5e. reducing the reporting cadence
+6. Also aim to improve findability of all publicly disclosed machine-readable files required under the Transparency in Coverage rules, including the prescription drug file, by requiring a text file with contact information for the files and a footer with website URLs.
+7. Also require pricing information made available through an online consumer tool and on paper (upon request) to also be made available by phone.
+8. Establish that satisfying that requirement also satisfies section 114 of the No Surprises Act.
+9. Including for grandfathered group health plans and issuers offering grandfathered group and individual coverage that are not otherwise subject to these final rules.
+Two readings noted: "these goals" in 5 (the three improvements or the EO goals). Scope of "for out-of-network historical data" in 5d. Direction of "reducing the cadence" in 5e. "that are not otherwise subject" restrictive or not in 9. Where the footer goes in 6.
+Not in the source: dates, who inside the plan reports.
+
+MAIN POINT
+The rules change the price reporting requirements for non-grandfathered plans and insurers. Whether the company is reached depends on whether its plan is grandfathered.
+
+OUTLINE (reader's questions)
+- Lead: what the rules do and for whom, and their aim.
+- Does this affect your company (scope, grandfathered).
+- What changes: two files, findability of all files, phone.
+- Legal basis and Executive Order (secondary, last).
+
+READING AS THE READER (first draft)
+- "price files" was my own name for the machine-readable files and "the rules" sat next to "the Transparency in Coverage rules". Cause L-03. Now "the final rules" everywhere and the files keep their name.
+- "the goals stated above" sent the reader back to the lead. Cause: Gabriel's indication of 2026-10-26. Goals written out in place.
+- "health insurance issuers, that is, insurers, that offer": two interruptions. Cause O-04. Split in two sentences.
+- 5b and 5d stay vague. The source gives no more. Not filled in.
+
+MECHANICAL CHECK (final)
+Exit 0. Figures 1974, 14221, 114 and the quoted Executive Order title present.
+Avisos: Affordable Care Act (added definition). two (count of files). if x2, only, when ("If the plan is", "one place only", "when the Affordable Care Act became law"). required -> "require" (form). all x2 ("all of them", "all the ... files").
+
+CLAIM COMPARISON
+1 same, moved to the end. 2 same: non-grandfathered plans in the lead and first bullet, issuers with "group and individual" in the scope section. 3 same. 4 same, moved to the end, quote exact. 5 same, "aim to ... by" kept, goals written out. 5a to 5d same wording. 5e same plus "less frequent" (reported). 6 same: all files, required under the Transparency in Coverage rules, prescription drug file, text file, footer. 7 same: online tool, on paper upon request, also by phone. 8 same. 9 same, restrictive "that" kept.
+Additions: grandfathered definition, machine-readable definition, pairing gloss, "less frequent", the direct answer bullets, overview sentence under "What changes". All reported.
+Nothing missing.
+
+FINAL READ: no stumble. The reader's two open questions (who reports, from when) are not in the source and go in the notes.

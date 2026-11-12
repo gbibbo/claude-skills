@@ -1,0 +1,117 @@
+## Corrutinas
+
+Código fuente: Lib/asyncio/coroutines.py
+
+La forma preferida de escribir aplicaciones asyncio es con corrutinas declaradas con la sintaxis async/await. Por ejemplo, el siguiente fragmento de código declara una corrutina, main(), que imprime «hello», espera 1 segundo y luego imprime «world».
+
+    >>> import asyncio
+
+    >>> async def main():
+    ...     print('hello')
+    ...     await asyncio.sleep(1)
+    ...     print('world')
+
+    >>> asyncio.run(main())
+    hello
+    world
+
+Llamar a una corrutina, sin más, no hace que quede programada para ejecutarse. La llamada solo devuelve un objeto corrutina.
+
+    >>> main()
+    <coroutine object main at 0x1053bb7c8>
+
+Para ejecutar realmente una corrutina, asyncio proporciona los siguientes mecanismos. Cada uno se explica abajo.
+
+- La función asyncio.run(), para ejecutar la función de punto de entrada.
+- La expresión await, para esperar una corrutina.
+- La función asyncio.create_task(), para ejecutar corrutinas de forma concurrente.
+- La clase asyncio.TaskGroup, una alternativa más moderna a create_task().
+
+### asyncio.run()
+
+La función asyncio.run() ejecuta la función de punto de entrada de nivel superior, que en el primer ejemplo es main().
+
+### await
+
+Otra forma de ejecutar una corrutina es esperarla con await. El siguiente fragmento de código imprime «hello» después de esperar 1 segundo y luego imprime «world» después de esperar otros 2 segundos.
+
+    import asyncio
+    import time
+
+    async def say_after(delay, what):
+        await asyncio.sleep(delay)
+        print(what)
+
+    async def main():
+        print(f"started at {time.strftime('%X')}")
+
+        await say_after(1, 'hello')
+        await say_after(2, 'world')
+
+        print(f"finished at {time.strftime('%X')}")
+
+    asyncio.run(main())
+
+Esta es la salida esperada.
+
+    started at 17:13:52
+    hello
+    world
+    finished at 17:13:55
+
+### asyncio.create_task()
+
+La función asyncio.create_task() ejecuta corrutinas de forma concurrente, como tareas de asyncio (Tasks).
+
+Modifiquemos el ejemplo anterior para ejecutar dos corrutinas say_after de forma concurrente.
+
+    async def main():
+        task1 = asyncio.create_task(
+            say_after(1, 'hello'))
+
+        task2 = asyncio.create_task(
+            say_after(2, 'world'))
+
+        print(f"started at {time.strftime('%X')}")
+
+        # Wait until both tasks are completed (should take
+        # around 2 seconds.)
+        await task1
+        await task2
+
+        print(f"finished at {time.strftime('%X')}")
+
+El comentario del código dice que se espera hasta que las dos tareas terminen y que eso debería tardar unos 2 segundos. La salida esperada muestra que el fragmento de código ahora se ejecuta 1 segundo más rápido que antes.
+
+    started at 17:14:32
+    hello
+    world
+    finished at 17:14:34
+
+### asyncio.TaskGroup
+
+La clase asyncio.TaskGroup proporciona una alternativa más moderna a create_task(). Con esta API, el último ejemplo queda así.
+
+    async def main():
+        async with asyncio.TaskGroup() as tg:
+            task1 = tg.create_task(
+                say_after(1, 'hello'))
+
+            task2 = tg.create_task(
+                say_after(2, 'world'))
+
+            print(f"started at {time.strftime('%X')}")
+
+        # The await is implicit when the context manager exits.
+
+        print(f"finished at {time.strftime('%X')}")
+
+Como dice el comentario del código, el await es implícito cuando termina el gestor de contexto, es decir, al salir del bloque async with. El tiempo y la salida deben ser los mismos que en la versión anterior.
+
+asyncio.TaskGroup se agregó en la versión 3.11.
+
+## Esperables
+
+Decimos que un objeto es esperable (awaitable, en inglés) si se puede utilizar en una expresión await. Muchas API de asyncio están diseñadas para aceptar esperables.
+
+Hay tres tipos principales de objetos esperables, que son las corrutinas, las tareas (Tasks) y los Futures.

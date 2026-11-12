@@ -1,0 +1,59 @@
+Decreto sobre accesibilidad digital: qué le exige a su organismo y en qué plazo
+
+Lo esencial
+
+El decreto le exige tres cosas a su organismo:
+
+1. Que toda solución tecnológica nueva cumpla, al implementarse, los requisitos mínimos de accesibilidad anexos al decreto y sus actualizaciones.
+2. Que elabore un plan de mejora para las soluciones tecnológicas que ya están en funcionamiento.
+3. Que adopte, dentro de ese plan, una política de accesibilidad digital.
+
+El único plazo que fija es el del plan de mejora: un año contado desde la publicación del decreto. Ese plazo es obligatorio para las entidades de la Administración Central. A las demás entidades el decreto las exhorta a elaborar el plan en ese mismo plazo.
+
+A quién obliga
+
+- El Estado.
+- Los Gobiernos Departamentales.
+- Los Entes Autónomos.
+- Los Servicios Descentralizados.
+- Las personas de derecho público no estatales.
+
+El Poder Ejecutivo podrá ampliar esta lista para incluir a sectores específicos de la actividad privada, que se determinarán oportunamente.
+
+Qué abarca: no solo el sitio web
+
+El decreto define la accesibilidad digital (artículo 1) como la posibilidad de que toda la información y los contenidos disponibles a través de soluciones tecnológicas estén disponibles y sean utilizables por el usuario, mediante el uso de equipamiento adecuado, independientemente de su contexto y de sus condiciones personales. Contempla especialmente a las personas con discapacidad.
+
+La definición alcanza a las soluciones tecnológicas cualquiera sea su canal de implementación, sea tecnología web o móvil, y estén en internet, en intranets o en cualquier tipo de redes informáticas.
+
+Las tres obligaciones en detalle (artículo 2)
+
+Las tres tienen por finalidad asegurar la accesibilidad digital.
+
+a) Soluciones nuevas. Al implementar toda nueva solución tecnológica, su organismo debe cumplir los requisitos mínimos que figuran en el anexo del decreto, así como sus correspondientes actualizaciones. Este texto no reproduce el anexo.
+
+b) Soluciones ya operativas. Para todas ellas debe elaborar un plan de mejora que incluya dos cosas:
+- el diagnóstico de la situación actual,
+- las acciones necesarias para cumplir los requisitos mínimos del punto anterior.
+
+Plazo: las entidades de la Administración Central deberán tener elaborado el plan en un año a contar de la publicación del decreto. A las restantes entidades se las exhorta a hacerlo en ese mismo plazo.
+
+c) Política de accesibilidad digital. En el marco del plan de mejora, su organismo debe adoptar una política de accesibilidad digital basada en las condiciones mínimas que defina la Agencia para el Desarrollo del Gobierno de Gestión Electrónica y la Sociedad de la Información y del Conocimiento (AGESIC).
+
+Qué papel tiene AGESIC
+
+El artículo 88 de la Ley N° 19.924, de 18 de diciembre de 2020, le encomienda a AGESIC:
+
+- Determinar la aplicación de las normas, los requisitos y las exigencias técnicas para asegurar la accesibilidad de los contenidos web en el Estado, los Gobiernos Departamentales, los Entes Autónomos, los Servicios Descentralizados, las personas de derecho público no estatales y los sectores específicos de la actividad privada que el Poder Ejecutivo determine.
+- Asesorar en la materia a los organismos que lo soliciten. Su organismo puede pedirle ese asesoramiento.
+- Controlar el cumplimiento de lo que establece ese artículo.
+- Procurar el reconocimiento público de quienes cumplan las recomendaciones realizadas.
+
+En qué se funda el decreto
+
+El decreto se dicta en vista del artículo 88 de la Ley N° 19.924, que asigna a AGESIC las tareas descritas arriba. Además considera dos razones:
+
+- Las tecnologías de la información surgen como un factor que contribuye a la integración social y al desarrollo en condiciones de igualdad de todas las personas, en especial de quienes pertenecen a los sectores más vulnerables.
+- Entre los objetivos de AGESIC está impulsar el desarrollo de la Sociedad de la Información en Uruguay, con énfasis en la inclusión de la práctica digital de sus habitantes y en el fortalecimiento de las habilidades de la sociedad para utilizar las tecnologías.
+
+Atento a lo expuesto y a lo previsto en las normas citadas, lo decreta el Presidente de la República, actuando en Consejo de Ministros.

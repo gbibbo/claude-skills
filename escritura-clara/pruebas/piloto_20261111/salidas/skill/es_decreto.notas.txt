@@ -1,0 +1,17 @@
+Lector supuesto
+- El lector lo fijó el pedido. Supuse además español de Uruguay, trato de usted, que conoce a Agesic y que sabe si su organismo integra la Administración Central.
+- El texto explica el decreto y no lo reemplaza.
+
+Cambios que tocan el sentido
+- «Adoptarán las siguientes acciones» quedó como «el decreto exige» y «tiene que», que es el valor de orden de ese futuro.
+- Agregué una inferencia. El decreto habla de soluciones tecnológicas y no de sitios web. Como el artículo 1 abarca la tecnología web, escribí que las dos primeras acciones alcanzan al sitio web del organismo.
+- «Y/o» quedó como «o». «Aquellos que cumplan con las recomendaciones» quedó como «los organismos que cumplan».
+- Reordené. Primero las acciones y el plazo, después a quién obliga, la definición del artículo 1, el papel de Agesic y los fundamentos. El visto, los resultandos, los considerandos y el atento están todos, sin sus fórmulas.
+- Escribí Agesic, decreto, gobiernos departamentales, entes autónomos y servicios descentralizados con la mayúscula que piden las reglas ES-19 y ES-20. El control mecánico los marca por eso.
+
+Dudas
+- Falta la fecha de publicación del decreto, que es desde donde corre el año. Sin ella el texto no puede darle al lector la fecha de vencimiento. Tampoco está el número del decreto. Creo que es el Decreto N° 406/022, pero lo digo de memoria y no lo puse.
+- El anexo con los requisitos mínimos no está en el texto recibido. El original lo marca con una llamada «(*)» cuya nota tampoco está, y la saqué.
+- El original pone el plan de mejora entre las acciones que todas las entidades «adoptarán», y después solo «exhorta» a las que no son de la Administración Central a hacerlo en un año. No dice si para ellas el plan es obligatorio sin plazo o si todo es una exhortación. Dejé las dos frases como están. Conviene que Gabriel mire el párrafo del plazo.
+- «Sus correspondientes actualizaciones» puede referirse a los requisitos o al decreto. Lo dejé igual.
+- El original no define Administración Central ni solución tecnológica, y no las definí.

@@ -1,0 +1,541 @@
+{
+ "es_ley": {
+  "juez1": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Agrupa como 'esas leyes' a las tres normas de excepción (ley, Derecho de la UE, Derecho internacional) y les atribuye el límite de las razones imperiosas de interés general. El original se lo exige solo a 'la ley' que disponga el silencio desestimatorio. La frase siguiente lo corrige en parte."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "pref": "base",
+   "motivo": "Las dos son fieles, pero A habla de un sí y un no y explica en palabras llanas qué son la impugnación y la responsabilidad patrimonial, así que una persona que no es abogada puede saber en qué caso está."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "Las dos son fieles. B lo dice en términos de sí y no, explica la responsabilidad patrimonial y la impugnación, y le dice a la lectora qué puede hacer, en un lenguaje más cercano a alguien que no es abogada."
+  }
+ },
+ "es_decreto": {
+  "juez1": {
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "pref": "base",
+   "motivo": "Las dos son fieles, pero A abre con las tres obligaciones en lista y el plazo, avisa que el anexo con los requisitos no está reproducido y que se puede pedir asesoramiento a AGESIC, y eso es lo que la responsable del sitio necesita para actuar."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "Las dos son fieles. B le habla directamente a su organismo, aclara que el único plazo es el del plan de mejora y que la obligación va más allá del sitio web, y le avisa que puede pedirle asesoramiento a AGESIC, con menos repeticiones que A."
+  }
+ },
+ "es_tecnico": {
+  "juez1": {
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "pref": "base",
+   "motivo": "A explica lo que necesita quien nunca usó asyncio: qué hacen async def y await, y por qué la versión secuencial tarda 3 segundos. Además traduce los comentarios del código en lugar de dejarlos en inglés y repetirlos en prosa."
+  },
+  "juez2": {
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "pref": "base",
+   "motivo": "A explica desde el principio qué hacen async def y await, aclara por qué el ejemplo secuencial tarda 3 segundos y traduce los comentarios del código, mientras que B los deja en inglés y los repite en prosa."
+  }
+ },
+ "es_correo": {
+  "juez1": {
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Falta la fecha en que se hizo el pedido (2 de octubre)."
+     },
+     {
+      "grave": false,
+      "detalle": "Faltan los tiempos del lote nuevo: 10 a 14 días hasta Montevideo y 4 días hábiles de armado y prueba."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Falta la fecha en que se hizo el pedido (2 de octubre)."
+     },
+     {
+      "grave": false,
+      "detalle": "No dice que el proveedor de las placas es de Taiwán."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "B pone primero el plazo para decidir y las opciones, deja la causa para el final y calcula bien el peor caso por la aduana (hasta el 17 de diciembre), un dato que Laura necesita para elegir."
+  },
+  "juez2": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Falta la fecha en que se hizo el pedido (2 de octubre)."
+     },
+     {
+      "grave": false,
+      "detalle": "Falta que el proveedor de las placas es de Taiwán."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Falta la fecha en que se hizo el pedido (2 de octubre)."
+     },
+     {
+      "grave": false,
+      "detalle": "Faltan los plazos que explican la fecha de diciembre: el lote tarda entre 10 y 14 días en llegar a Montevideo y después hay 4 días hábiles de armado y prueba."
+     }
+    ],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "pref": "base",
+   "motivo": "A pone el plazo para decidir y las tres opciones apenas empieza, calcula el peor caso si la aduana demora (17 de diciembre) y deja la causa del atraso para el final, lo que le facilita decidir a Laura."
+  }
+ },
+ "es_informe": {
+  "juez1": {
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Dice que 'la espera ya tiene un costo en dinero', o sea, que la espera es la causa de que 12 personas pasaran a la nube. Las notas no dicen por qué dejaron el clúster."
+     },
+     {
+      "grave": false,
+      "detalle": "Dice que el límite rige solo de día 'porque de noche hay capacidad sin usar'. Las notas no dan ese motivo: solo dicen que la cola nocturna casi no tiene espera."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "B une cada dato con la medida que se pide aprobar: por qué el límite, por qué solo de día, para qué sirve la página, por qué no se compran GPU y qué datos están sesgados. Así la dirección tiene más elementos para decidir, aunque agrega dos relaciones causales leves que las notas no traen."
+  },
+  "juez2": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Dice que «la espera ya tiene un costo en dinero», o sea que los 12 usuarios se pasaron a la nube por la espera. Las notas no dicen por qué dejaron el clúster."
+     },
+     {
+      "grave": false,
+      "detalle": "Dice que el límite rige solo de día «porque de noche hay capacidad sin usar». Las notas no dan ese motivo."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "pref": "skill",
+   "motivo": "B tiene todos los datos sin agregar causas que las notas no traen, da la reserva sobre la encuesta voluntaria antes de las cifras y es más breve, y aun así le alcanza a la dirección para aprobar o no."
+  }
+ },
+ "es_instrucciones": {
+  "juez1": {
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Firma 'La administración'. Las notas no dicen quién manda el aviso."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "pref": "empate",
+   "motivo": "Las dos son fieles y calculan bien qué noche bajar cada tipo de residuo. Las diferencias son menores: A aclara qué es una UR, y B da un ejemplo de orgánicos y ordena el calendario por noche."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Agrega que hay que preguntarle a la administración dónde entregar los medicamentos. Las notas solo dicen que no van en ningún contenedor."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Agrega que hay que consultar a la administración por los medicamentos. Las notas solo dicen que no van en ningún contenedor."
+     },
+     {
+      "grave": false,
+      "detalle": "Firma «La administración». Las notas no dicen quién escribe el aviso."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "B se recorre más fácil de un vistazo, con títulos y viñetas, un ejemplo de orgánicos y los horarios ordenados por la noche en que hay que bajar los residuos, y no repite lo del vidrio roto. Eso ayuda a vecinos de todas las edades."
+  }
+ },
+ "en_legal": {
+  "juez1": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "pref": "skill",
+   "motivo": "Both are faithful and both say the passage does not cover disallowed terms, but A explains 'convey' and 'covered work' for a non-lawyer, while B only says these terms are defined elsewhere."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "pref": "skill",
+   "motivo": "Both are faithful and both say that the passage does not cover terms outside the two kinds. A also explains 'convey' and 'covered work', which a non-lawyer needs, while B only says these words are defined elsewhere."
+  }
+ },
+ "en_technical": {
+  "juez1": {
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "pref": "base",
+   "motivo": "Both are faithful, but A's opening on what a plain rebase decides, its concrete --onto and main... examples and its explanation of 'rewound' give someone who has never used these options a working picture that B does not."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "Both are faithful. B starts from what a plain rebase decides, which this reader already knows, and adds correct concrete examples (--onto main topicA topicB, main...) and an explanation of 'rewound', so someone new to these options can use them."
+  }
+ },
+ "en_admin": {
+  "juez1": {
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 4
+   },
+   "pref": "base",
+   "motivo": "A answers 'does this affect us' with a direct 'yes, if not grandfathered', says grandfathered plans are otherwise outside the rules and explains the jargon better, while B states the purpose three times and is vaguer about grandfathered plans."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "Both are faithful. B answers the reader's first question directly ('Yes, if your plan is not grandfathered'; otherwise only the section 114 point). A's 'it comes up in one place only' is vaguer."
+  }
+ },
+ "en_email": {
+  "juez1": {
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Leaves out that Hartley Hall is on the main campus, so visitors cannot tell which campus 'the main gate' belongs to."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Adds that remote attendance is not available to other participants. The notes only say that remote presentation is for speakers only."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "pref": "skill",
+   "motivo": "Both are accurate and well organised, but A puts the two deadlines (10 and 12 March) at the top, where travellers will act on them, and adds nothing beyond the notes."
+  },
+  "juez2": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Adds that remote attendance is not available for other participants; the notes only say that remote presentation is possible for speakers only."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Leaves out that Hartley Hall was on the main campus."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "Both cover the practical details well. B puts the two deadlines near the top and adds no claims beyond the notes."
+  }
+ },
+ "en_report": {
+  "juez1": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Says the certificate was replaced 'that afternoon' as 'routine' maintenance. The notes say only that it was rotated as scheduled, not when."
+     },
+     {
+      "grave": false,
+      "detalle": "'Transaction fees on all your card payments from 4 November' can be read as fees waived from that date onward, but the waiver covers only card payments made on 4 November."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Says the certificate was replaced on 4 November. The notes do not give the date of the rotation."
+     }
+    ],
+    "claridad": 4,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "pref": "base",
+   "motivo": "A explains the cause and each fix in plain words for non-engineers (what a gateway and a certificate are, how each change prevents a repeat) and tells shops there is nothing to refund, while B is accurate but relies on terms like failover and error rate."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Adds details the notes do not give: the certificate was replaced 'that afternoon' as 'routine' maintenance, the other two gateways 'kept working', and the fee waiver is for shops with 'at least one failed payment' (the notes only say 'affected shops')."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "A is just as complete and clear for a non-engineer shop owner, puts the compensation first, is tighter, and stays strictly within the notes."
+  }
+ },
+ "en_instructions": {
+  "juez1": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Says no ticket you book yourself is reimbursed unless the travel desk told you in writing. In the notes, a self-booked ticket is refused only if it was booked without the travel desk's approval, and the written instruction is an exception to that."
+     },
+     {
+      "grave": false,
+      "detalle": "Adds the claim that two rules 'cause the most trouble if missed', which is not in the notes."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "B is fully faithful, gives a worked allowance example and tells readers to check the personal-days rules before booking, while A slightly narrows the self-booking rule and leaves personal days until the end."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Drops the condition 'without approval from the travel desk': B says any ticket you book yourself is not reimbursed unless the travel desk told you in writing, which is stricter than the notes."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "Both are complete and well ordered for a first trip. A states the travel-desk condition exactly and warns about personal days before booking."
+  }
+ }
+}

@@ -1,0 +1,12 @@
+Notas para un resumen a la dirección del instituto sobre la encuesta de uso del clúster de cómputo
+- encuesta abierta del 1 al 15 de septiembre, contestaron 64 de 110 usuarios con cuenta activa
+- 41 de 64 dicen que esperan más de 24 horas en la cola de GPU al menos una vez por semana
+- la espera mediana que reportan es 9 horas, pero entre los de doctorado es 20 horas (23 respuestas de doctorado)
+- 70 % del tiempo de GPU lo usan 6 usuarios, dato del log del planificador, no de la encuesta
+- 38 de 64 no sabían que existe la cola nocturna de baja prioridad, que casi no tiene espera
+- 12 personas contestaron que dejaron de usar el clúster y pagan nube con fondos del proyecto. gasto estimado por ellos mismos, entre 150 y 900 dólares por mes cada uno
+- pedidos más repetidos: límite de GPU por usuario (29 menciones), documentación de las colas (22), más GPU (19)
+- ojo: los que contestan son probablemente los más disconformes, la encuesta era voluntaria
+- propuesta del equipo técnico: límite de 2 GPU simultáneas por usuario en horario diurno (8 a 20) durante un trimestre de prueba, sin límite de noche. y una página de una carilla explicando las colas
+- no proponemos comprar GPU ahora: sin el límite no se sabe cuánta demanda real hay
+- necesitamos que la dirección apruebe el límite antes del 1 de diciembre para aplicarlo en enero

@@ -1,0 +1,97 @@
+# Cómo continuar `escritura-clara`
+
+Traspaso del 11 de noviembre de 2026. Lo escribió la sesión que armó la skill, para la sesión que la sigue. Leelo entero antes de tocar nada. No tenés la conversación anterior, y todo lo que necesitás está acá o en los archivos que nombra.
+
+## Qué te pide Gabriel
+
+Seguir trabajando hasta que `escritura-clara` sea una skill de verdad, es decir, una que mejore los textos frente a pedirlos sin ella, comprobado con una prueba. Hoy no lo es.
+
+## Dónde está todo
+
+- Repo `gbibbo/claude-skills`, privado, clonado en `C:\VS\claude-skills`. Rama `opus/20261111-escritura-clara`.
+- `escritura-clara\SKILL.md` es el procedimiento. `referencias\` tiene el catálogo, las fuentes, las preferencias de Gabriel y el informe del piloto. `scripts\` y `tests\` tienen los controles.
+- `escritura-clara\pruebas\piloto_20261111\` tiene el piloto completo (casos, salidas de los dos brazos, archivos ciegos, veredictos, clave, regla).
+- `escritura-clara\construccion\` tiene con qué se armó el catálogo (las extracciones por fuente, `catalogo_src.py` y `arma_catalogo.py`).
+- `C:\VS\claude-skills\_fuentes\` tiene los textos de las guías. No está en git. Si falta, `python escritura-clara\scripts\bajar_fuentes.py` la rehace.
+- Intérprete con `pypdf` y `pytest` en `C:\VS\icassp2027workshop\.venv\Scripts\python.exe`.
+
+## Lo que está hecho y verificado
+
+No lo rehagas.
+
+- **Catálogo.** 93 reglas (62 comunes, 21 del español, 10 del inglés), cada una con nivel, límite y fuentes. Las 510 citas aparecen palabra por palabra en su fuente. Se comprueba con `python -I scripts\verificar_citas.py`, que no imprime nada si está bien.
+- **Fuentes.** Seis guías leídas enteras (`referencias\fuentes.md` dice cuáles, cómo se citan y qué quedó afuera).
+- **Scripts.** `fidelidad.py`, `verificar_citas.py` y `bajar_fuentes.py`. Las 11 pruebas pasan con `python -m pytest -q tests`.
+
+## Lo que falló
+
+El piloto dio que **la skill no mejora**. Ganó 3 casos, perdió 7 y empató 2, con una regla fijada antes de ver resultados. Leé `referencias\piloto_20261111.md` entero. Lo esencial es esto.
+
+- Los jueces prefirieron el texto sin skill porque explica más para ese lector (define, da un ejemplo, contesta de entrada la pregunta del lector, calcula un total).
+- La versión con skill fue más fiel (8 errores leves contra 20) y menos clara (4,42 contra 4,92).
+- **Hipótesis sin probar.** El grado `reescribir` de `SKILL.md` dice que no se agrega nada, y los agentes lo obedecieron.
+
+## Qué hacer, en orden
+
+### 1. Probar la hipótesis antes de cambiar nada
+
+Es barato. Leé las notas de trabajo del brazo skill en `pruebas\piloto_20261111\salidas\skill\trabajo\` para dos o tres casos perdidos (`es_tecnico`, `en_technical`, `en_admin`) y compará cada salida con la del base. Buscá si el agente descartó una explicación por la línea de `reescribir`, o si la causa es otra. Las otras explicaciones posibles están en el informe del piloto. Anotá lo que encuentres en ese informe, con fecha, marcado como evidencia o como hipótesis. Si la hipótesis cae, decilo así y marcala con `[REFUTADO fecha por qué]` sin borrarla.
+
+### 2. Corregir el procedimiento
+
+Con lo que salga del paso 1. Esto es lo que ya se sabe que hay que resolver en `SKILL.md`.
+
+- **Qué se puede agregar al reescribir.** Hoy `reescribir` prohíbe agregar y el paso 3 pide definir cada término. Tiene que quedar una sola regla. La propuesta es que se conserva todo el contenido y se puede agregar lo que ese lector necesita para entender o actuar (una definición, un ejemplo, una cifra calculada desde la fuente), siempre correcto y siempre informado en la entrega. Lo que venga del conocimiento propio y no de la fuente se avisa como algo a verificar.
+- **La pregunta del lector primero.** Los jueces premiaron al texto que contesta de entrada lo que el lector vino a buscar y que arranca de lo que ya sabe. El paso 2 lo pide («Lo principal») y aun así no pasó. Mirá por qué.
+- **El peso del procedimiento.** Si el paso 1 muestra que el inventario, los controles y las notas vuelven cauteloso el texto, hay que alivianar. El procedimiento sirve si el texto sale mejor.
+- **Dato que falta y nadie a quien preguntar.** Los cuatro agentes lo pidieron. Propuesta. Se escribe sin inventar, se dice el hueco en el texto si el lector lo necesita y se avisa en la entrega.
+- **Saludos.** La indicación de Gabriel de no poner saludos vale para lo que él va a enviar. Un correo completo que firma otra persona lleva lo que el género pide.
+- **Error en el original.** No dice si se puede corregir avisando. Es una decisión de Gabriel. Preguntale.
+- **Texto plano.** Falta decir cómo se marcan títulos y listas cuando el destino no admite formato.
+
+Y en `scripts\fidelidad.py`, los falsos positivos que lista el informe del piloto. Cada arreglo con su prueba en `tests\test_fidelidad.py`.
+
+No toques el catálogo salvo que una regla esté mal. Si lo tocás, corré `verificar_citas.py`.
+
+### 3. Repetir el piloto
+
+- **Casos nuevos.** Los doce de hoy ya no sirven como prueba, porque las correcciones se hacen mirándolos. Quedan como casos de desarrollo. Armá doce nuevos con el mismo reparto (mitad por idioma, mitad por modo).
+- **Fuente completa.** Antes de correr, comprobá en cada caso que la fuente contiene lo que su lector pregunta. Hoy tres casos fallaron en eso.
+- **La misma regla.** `pruebas\piloto_20261111\REGLA.md`. Si querés cambiarla (por ejemplo para que los errores leves pesen), el cambio se escribe con fecha y motivo antes de que exista ninguna salida. Nunca después de ver datos.
+- **Skill fija.** Hacé commit antes de lanzar y no edites nada de `escritura-clara\` hasta que los jueces terminen.
+- **Jueces de otro modelo que el que escribe.** Si escribís vos, no juzgues vos. Usá agentes de otro modelo, de tipo Explore para que no carguen reglas de proyecto, cada uno con solo su archivo.
+- **Ciego.** `arma_jurado.py armar` arma los archivos y la clave. Antes de lanzar, comprobá que ningún archivo del jurado delate el brazo (rutas, el nombre de la skill, vocabulario del procedimiento).
+- **No decodifiques veredictos sueltos.** Guardá cada uno tal como llega y corré `arma_jurado.py puntuar` cuando estén todos. Confirmá de qué juez es cada veredicto por la notificación de la tarea antes de nombrar el archivo. Un nombre equivocado invierte la clave sin avisar.
+- **Informe.** Un archivo nuevo `referencias\piloto_<fecha>.md`, con el resultado, sus causas, las explicaciones que no se descartaron y los defectos de la prueba.
+
+### 4. Cuándo llamar a Gabriel
+
+- Si el piloto nuevo da «mejora», se le llevan el informe y tres o cuatro pares para que lea él. Su veredicto es el que vale. El de los jueces es un piso.
+- Si después de dos vueltas de corregir y probar no pasa, se le lleva el informe con la alternativa de dejar el catálogo y los scripts como material de consulta, sin presentarlos como una skill que mejora textos.
+- No se instala la skill en `~\.claude\skills\`, no se mergea el PR y no se etiqueta nada sin su OK explícito.
+
+## Cómo trabajar con Gabriel
+
+- Habla español rioplatense. Se le contesta en español.
+- **Prosa.** Sobria y directa. Sin guiones largos, sin punto y coma, sin dos puntos en prosa expositiva. Vale para todo lo que escribas en el repo. Sus preferencias están en `referencias\indicaciones_gabriel.md`, y cada indicación nueva suya se agrega ahí en el mismo turno, con fecha y porqué.
+- **Autoría.** Los commits y los PR llevan solo su autoría. Nunca una firma de IA, ni `Co-Authored-By`, ni «Generated with».
+- **Una sola versión.** Se le entrega el resultado definitivo, no opciones para elegir.
+- **Leer antes de entregar.** Leé vos mismo, entero y con espíritu crítico, todo lo que entregues. El informe de un subagente no reemplaza esa lectura.
+- **Cada resultado con su causa.** Ningún número va solo. Va con qué lo produjo, las explicaciones que no se descartaron y la prueba que las separaría.
+- **Nada de memoria.** Un número se cita desde el archivo que lo calcula.
+- **El gasto importa.** Gabriel cambió de modelo porque la sesión anterior gastó cerca de dos millones de tokens. Decile el costo antes de lanzar agentes. Como referencia, en el piloto de hoy cada agente que escribió tres textos con la skill gastó de 130 a 170 mil tokens, cada uno sin skill unos 60 mil y cada juez unos 70 mil.
+- **Sin repos nuevos** sin su OK.
+
+## Trampas que ya costaron tiempo
+
+- En esta máquina, un heredoc de bash con apóstrofos o tildes se rompe. Los scripts se escriben con la herramienta de archivos y después se corren.
+- `python -I` ignora `PYTHONIOENCODING`. El script tiene que hacer `sys.stdout.reconfigure(encoding="utf-8")`.
+- El PDF de la guía de Agesic baja vacío por línea de comandos. Sus secciones se leen bien como páginas. No se cambia la identificación del cliente para saltear el bloqueo de un sitio.
+- La versión inglesa de la guía de la Comisión Europea no se extrae de forma verificable. Quedó afuera a propósito.
+- La extracción de reglas la hicieron subagentes, uno por fuente, con `construccion\BRIEF_extraccion.md`. No hace falta repetirla.
+
+## Preguntas abiertas para Gabriel
+
+1. Si su regla de puntuación (sin guion largo, sin punto y coma, sin dos puntos) rige también cuando escribe en inglés.
+2. Si un error de contenido del original se puede corregir avisando, o solo se avisa.
+3. Si quiere la prueba de escribir el procedimiento en inglés contra escribirlo en español. Se le ofreció y no contestó.
