@@ -1,0 +1,45 @@
+Notas de trabajo de es_tecnico
+
+1. Ficha
+- Quién lee. Una analista de datos que usa Python en Windows con cuadernos de Jupyter. Instala paquetes con pip. Nunca creó un entorno virtual. Puede que casi no use la consola.
+- Para qué. Pregunta «¿qué es un entorno virtual, para qué me sirve y cómo creo y uso uno en mi máquina?». Al terminar tiene que poder crear uno, activarlo, comprobarlo y desactivarlo en Windows.
+- Cómo lee. Con la consola abierta, paso a paso.
+- Idioma. Español, de tú, como el tutorial.
+- Modo. Revisar, grado reescribir.
+
+2. Respuesta
+Un entorno virtual es una carpeta con su propia instalación de Python y sus propios paquetes. Sirve para que cada proyecto use sus versiones sin afectar a los demás. En Windows se crea con python -m venv tutorial-env, se activa con tutorial-env\Scripts\activate y se sale con deactivate.
+
+3. Inventario
+1. Las aplicaciones suelen usar paquetes y módulos fuera de la biblioteca estándar.
+2. A veces necesitan una versión específica, por un bug corregido o por una versión obsoleta de la interfaz.
+3. Una instalación puede no cumplir los requisitos de todas. A con 1.0 y B con 2.0 entran en conflicto.
+4. Un entorno virtual es un directorio con una instalación de Python de una versión particular y unos cuantos paquetes adicionales.
+5. Cada aplicación con su entorno. Si B pasa a 3.0, A no se afecta.
+6. El módulo es venv. Instala la versión de Python con que se ejecutó el comando, la que da --version. Con python3.12 instala 3.12. Estaba en inglés.
+7. Se crea con python -m venv tutorial-env, eligiendo la carpeta.
+8. Crea tutorial-env si no existe y, dentro, directorios con una copia del intérprete y archivos de soporte.
+9. .venv es una ruta común. Queda típicamente oculto en la consola, su nombre explica para qué existe y no choca con los archivos .env.
+10. En Windows se activa con tutorial-env\Scripts\activate. En Unix o MacOS con source tutorial-env/bin/activate. Script para bash, con activate.csh y activate.fish para csh y fish.
+11. Activar cambia el prompt y hace que python sea el del entorno. Ejemplo de Unix con sys.path.
+12. Activar no altera PYTHONPATH. Puede dar resultados inesperados con código incompatible. Se recomienda unset en bash o su equivalente. Estaba en inglés.
+13. Se desactiva con deactivate.
+
+4. Esquema
+Respuesta. Qué problema resuelve. Crear (tres pasos y el nombre .venv). Activar en Windows, qué cambia y cómo comprobarlo. Instalar paquetes y usar Jupyter (agregado). Desactivar. PYTHONPATH. Unix y macOS con el ejemplo original.
+Lo que falta para actuar. Dónde escribir los comandos. Qué va a ver al activar. Cómo se conecta con pip y con sus cuadernos, que es lo que usa y la fuente no cubre.
+
+5. Lectura como la lectora
+- Problema. «Tu única instalación» supone que tiene una sola. Pasó a «tu instalación general», el nombre que se usa después.
+- Paso 2. «python3.12» parece un comando que en Windows no conoce. Agregué «en lugar de python».
+- Activar. No tenía «prompt», «intérprete», «sys.path» ni «site-packages». Causa L-02. Definidos donde aparecen.
+- Ejemplo. El de la fuente es de Unix y con Python 3.5.1. Para ella va una comprobación corta en Windows y el ejemplo original baja a la sección de Unix.
+- Jupyter. Activar en la consola no cambia sus cuadernos, y sin eso creería que no funciona. Agregado y marcado.
+- La sección agregada estaba en primera persona («la agrego»). Pasó a impersonal.
+- Lectura final entera. Sin tropiezos nuevos. Queda sin arreglar el error de PowerShell por scripts deshabilitados, del que solo se indica dónde está la solución.
+
+6. Fidelidad
+- Control mecánico. Sobran tres comandos agregados y la cifra 12.3. Nada falta. Todo el código del original está idéntico.
+- Comparación. 1, 2, 3 y 5 en «Qué problema resuelve». 4 en la respuesta, con «sus propios paquetes» por «unos cuantos paquetes adicionales». 6, 7, 8 y 9 en «Cómo crear un entorno». 10 y 11 en «Cómo activarlo en Windows» y en la sección de Unix. 12 en la de PYTHONPATH. 13 en «Cómo desactivarlo».
+- Cambió. «Librería» y «módulo particular» pasaron a «paquete». Se corrigieron los errores de redacción y los párrafos en inglés.
+- Agregados. Los que lista la entrega.

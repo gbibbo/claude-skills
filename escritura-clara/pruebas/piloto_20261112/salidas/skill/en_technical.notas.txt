@@ -1,0 +1,24 @@
+Delivery notes for en_technical.txt
+
+Reader assumed. The one in the request. I assumed a shell where `cd ../hotfix` works and a normal clone, not a bare repository.
+
+Grade reescribir. Nothing from the original was removed. The order changed. The original explains the concept first and the existing branch form third. The text opens with the existing branch form, because that is the reader's case, and moves the concept after the steps.
+
+Points that touch the meaning
+- "See gc.worktreePruneExpire in git-config" became "the setting gc.worktreePruneExpire, described in the git-config documentation, governs when".
+- linkgit:git-init[1] and linkgit:git-clone[1] became `git init` and `git clone`.
+- The example names `release` and "Fix crash on startup" are mine. `../hotfix` is the original's.
+
+Added from my own knowledge, to verify
+- The new folder holds only tracked files, so ignored files such as installed dependencies are not there.
+- `git worktree remove` deletes the folder and keeps the branch and its commits, and it refuses when the folder has uncommitted changes or untracked files.
+- A commit made in the linked worktree is visible from the original folder at once, with no push or pull. The original only says that the working trees are attached to the same repository.
+- A bare repository is one with no checked-out files.
+- In the simplest form, the new branch starts at the commit checked out now. The original does not say where it starts. Newer versions of git check out an existing branch when the last component of the path matches its name, which the DESCRIPTION section does not mention. The text avoids that case by using the names of the example.
+- The administrative files are the same thing as the "additional metadata" of the first paragraph. The original uses both names and does not link them.
+- Why `git worktree lock` is needed. Git cannot find the folder while the device is away. The original only says that the lock prevents pruning.
+
+What the source does not say and the reader may ask
+- What happens when the same branch is already checked out in another worktree. The DESCRIPTION section does not cover it, so the text does not either.
+
+Mechanical control. It flags the commands of the worked example as new code, and one false match across two code spans. No command, option or figure of the original is missing.

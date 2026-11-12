@@ -1,0 +1,26 @@
+Decreto N° 86/022. Reglamentación de la Ley N° 19.978 relativa al teletrabajo.
+
+Artículo 1. (Teletrabajo). Entiéndese por "teletrabajo" la prestación de trabajo total o parcial (régimen híbrido), fuera del ámbito físico proporcionado por el empleador, utilizando preponderantemente las tecnologías de la información y de la comunicación, ya sea en forma interactiva o no (online - offline).
+En los casos que la prestación de trabajo sea parcialmente realizada (régimen híbrido) en las condiciones antedichas, habrá teletrabajo cuando las partes así lo establezcan de común acuerdo.
+
+Artículo 3. (Contrato laboral). El teletrabajador y el empleador deberán pactar por escrito, al inicio o durante la vigencia de la relación laboral, la modalidad de teletrabajo.
+En el documento deberá constar:
+- Que la modalidad del teletrabajo se pacta en forma voluntaria.
+- El lugar o los lugares desde los que se prestará el teletrabajo, o en su caso la posibilidad de que el teletrabajador los elija libremente, pudiendo incluso, ser más de uno alternativamente.
+- Si existe combinación de prestación de trabajo presencial y teletrabajo, y en su caso, la forma en que esto se organiza.
+- Si existen horarios o rangos horarios en los que el teletrabajador distribuirá sus horas de trabajo.
+- Los tiempos de descanso (intermedio, entre jornadas y semanal) y de desconexión.
+- Sistema de registro de asistencia y horario con una breve descripción del mismo, en aquellos casos en que el empleador resuelva implementar tales registros.
+- La forma de provisión de las tecnologías de la información necesarias para el desarrollo del teletrabajo.
+El teletrabajador deberá comunicar cualquier cambio de domicilio, o de las condiciones de salud y seguridad del lugar de trabajo, ya sean transitorias o permanentes.
+
+Artículo 4. (Del cambio de la modalidad de trabajo). La modificación permanente de la modalidad de trabajo presencial a la de teletrabajo y de teletrabajo a presencial, deberá contar con el común acuerdo de partes y documentarse por escrito. Salvo que las partes acuerden expresamente otra cosa, se entenderán permanentes aquellas modificaciones que determinen que la prestación de trabajo se realiza en una u otra modalidad durante más de 45 (cuarenta y cinco) días.
+En caso de que el teletrabajo se haya acordado luego de iniciado un vínculo presencial, tanto el empleador como el teletrabajador tendrán derecho a retornar a la modalidad presencial dentro de los 90 (noventa) días corridos de iniciado el teletrabajo, con una comunicación previa a la otra parte no inferior a 7 (siete) días corridos. Dicha comunicación deberá efectuarse por escrito o por cualquier medio electrónico.
+
+Artículo 5. (Jornada laboral). El total del tiempo efectivamente trabajado no superará el máximo legal de horas semanales de trabajo aplicable a la actividad a la que pertenece la empresa o institución empleadora, o el límite establecido contractualmente. Deberán observarse asimismo los descansos intermedios, entre jornadas y semanales, así como el derecho a la desconexión.
+El teletrabajador podrá distribuir libremente su jornada en los horarios que mejor se adapten a sus necesidades, considerando el horario de funcionamiento y las necesidades de la empresa, en función del tipo de servicio o actividad que desarrolla el empleador; todo ello sin perjuicio de lo que respecto al horario de trabajo se establezca en el contrato de trabajo.
+El exceso de trabajo diario respecto de la jornada legal o convencional no constituirá trabajo extraordinario y por lo tanto no dará lugar al pago de horas extras. Se abonará como hora extra, con las tasas de recargo que correspondan, las horas de trabajo que superen el límite de jornada semanal legal o contractual aplicable al teletrabajador.
+Las disposiciones del artículo 8 de la Ley que se reglamenta serán aplicables a la totalidad de las jornadas trabajadas en régimen de teletrabajo parcial o híbrido.
+
+Artículo 9. (Derecho a la desconexión). Deberá existir una desconexión mínima de 8 (ocho) horas continuas entre una jornada y la siguiente. Las partes acordarán el horario de desconexión y se establecerá en el contrato de trabajo. Todo teletrabajador tiene derecho a la desconexión en los tiempos de descanso y licencias, y durante ese periodo el teletrabajador tiene derecho a no responder comunicaciones, órdenes u otros requerimientos.
+El teletrabajador no podrá ser sancionado por el ejercicio de su derecho a oponerse a cumplir tareas en el período de desconexión.

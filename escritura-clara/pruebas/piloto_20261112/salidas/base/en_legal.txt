@@ -1,0 +1,25 @@
+Shipping a modified Apache 2.0 library inside your product
+
+Section 4 of the Apache License 2.0 lets you distribute the library with your changes, as source code or in compiled form. It also lets you put your own license terms on your changes. In return you must meet four conditions, which the license labels (a) to (d).
+
+What you must include
+
+(a) A copy of the Apache License 2.0. Everyone who receives the library or your modified version must get one.
+
+(b) A change notice in every file you modified. The notice must be prominent and must say that you changed the file.
+
+(c) The original notices, in the source code. If you distribute the source code of your modified version, it must keep every copyright, patent, trademark and attribution notice that the original source code carries. You may leave out only the notices that do not relate to any part of your modified version.
+
+(d) The attributions from the NOTICE file. This applies only if the library is distributed with a text file named NOTICE. In that case your modified version must include a readable copy of the attribution notices in that file. Here too you may leave out the notices that do not relate to any part of your modified version. Put the copy in at least one of these places.
+
+    - A NOTICE text file distributed with your modified version.
+    - The source code or the documentation, if you provide them along with your modified version.
+    - A display that your modified version generates, if and wherever third-party notices like these normally appear.
+
+You may add your own attribution notices next to the original NOTICE text or as an addendum to it. They must not read as if they changed the license. The NOTICE file is for information only and does not change the license.
+
+Your own terms on your changes
+
+Yes, you may use your own terms. You may add your own copyright statement to your modifications. You may also offer additional or different license terms for use, reproduction or distribution, either for your modifications alone or for your modified version as a whole.
+
+There is one limit. Your use, reproduction and distribution of the original library must still comply with the conditions of the Apache License, including the four above. Your own terms do not replace them.

@@ -1,0 +1,22 @@
+What your LLC and its owners no longer have to report to FinCEN
+
+FinCEN has issued a final rule that narrows the beneficial ownership reporting required under the Corporate Transparency Act. Beneficial ownership information, or BOI, is the identifying information about the people who own or control a company. The rule's exemptions cover "U.S. persons", a term that includes U.S. citizens, so they cover both owners of your company.
+
+What the company no longer has to report
+
+- The BOI of its two owners.
+- Information about its company applicant, if that person is a U.S. person. The company applicant is the person who filed the paperwork that created the company.
+
+What the owners no longer have to do
+
+- Give their BOI to the company.
+- Provide their information as company applicant, if one of you filed the paperwork that created the company.
+- Update the information given to FinCEN to obtain a FinCEN identifier (FinCEN ID), if either of you has one.
+
+What changed with the final rule
+
+The exemption for the owners' BOI has been in place since an interim rule issued on March 26, 2025. The final rule keeps it and adds the exemptions for company applicants and for FinCEN ID updates.
+
+What this summary does not tell you
+
+All of this comes from the official summary of the rule, not from its full text. The summary does not say when the final rule takes effect, and it does not say whether a company like yours has anything else left to file. Both answers are in the full rule, Federal Register document 2026-16576, "Beneficial Ownership Information Reporting Requirement Revision".

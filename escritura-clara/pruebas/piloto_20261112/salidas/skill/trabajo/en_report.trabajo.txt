@@ -1,0 +1,63 @@
+Working notes, en_report
+
+1. FICHA
+- Who. Trustees of a small charity with a youth music programme. They decide as a board. They know the charity and GiveEasy by name. They are not finance specialists, so percentages plus pence per donation mean little until they become pounds a year.
+- Question. "Should we renew with GiveEasy or switch, and what does each choice cost us?" At the end they can decide to stay or give notice by 31 December, and decide whether to ask for the lower fee.
+- How they read. Through once before or at a meeting, then back to the options to compare.
+- Language. British English. "You" for the trustees, "we" for the charity.
+- Mode. Redactar, from notes.
+
+2. DOCUMENT
+Answer. Decide by 31 December. The volunteer recommends staying one more year and asking for the lower fee, and the numbers back it. Both alternatives are cheaper in fees and both put the monthly donations (38% of the money) at risk.
+
+Inventory
+1. Current platform GiveEasy. Fee 4.5% plus 20p per donation.
+2. Contract renews 1 February. To leave, notice by 31 December.
+3. Last 12 months, 1,840 donations, £61,200 total.
+4. DonateHub. 2.9% plus 30p per donation, plus £25 a month. Claims Gift Aid automatically, like GiveEasy.
+5. Bank's payment page. 1.4% plus 20p, no monthly fee.
+6. Bank, no automatic Gift Aid. Volunteer treasurer estimates about 2 hours a month by hand.
+7. Bank, no recurring donations yet. Bank says planned for next year.
+8. 38% of the money from about 210 monthly donors, about £9 a month on average.
+9. If we switch, monthly donors have to sign up again on the new platform.
+10. DonateHub can move them with consent, and says 70 to 80% usually move.
+11. GiveEasy told us they might offer 3.5% to charities that raise under £100k a year, if we ask before renewal.
+12. Fundraising volunteer recommends staying with GiveEasy one more year and asking for the lower fee.
+
+INCONSISTENCY in the notes. 210 monthly donors x 12 = 2,520 donations, above the 1,840 total (item 3 against item 8). Money side fits, 210 x 9 x 12 = 22,680 against 38% of 61,200 = 23,256. Cannot tell which figure is wrong, nobody to ask. Use 1,840, say so in the text, flag in delivery. Test that could change the conclusion. Does the ranking depend on the count? DonateHub minus GiveEasy at 3.5% = -67.20 + 0.10 N, positive above N = 672. GiveEasy at 4.5% minus DonateHub = 679.20 - 0.10 N, positive below N = 6,792. Bank is cheapest at any N. Ranking is stable from about 700 to about 6,700. Checked at 2,520, 4,000 and 6,700.
+
+What the reader needs in the form he will use it. Calculated.
+- GiveEasy 4.5%. 2,754 + 368 = 3,122.
+- GiveEasy 3.5% (20p assumed unchanged). 2,142 + 368 = 2,510. Saves 612.
+- DonateHub. 1,774.80 + 552 + 300 = 2,626.80. Saves 495.20. Costs 116.80 more than GiveEasy at 3.5%.
+- Bank. 856.80 + 368 = 1,224.80. Saves 1,897.20.
+- Monthly donors. 38% of 61,200 = 23,256 a year. 20 to 30% lost = 4,651 to 6,977, and 42 to 63 donors. Ratio to the 495 saved, 9.4 to 14.1. Ratio of 23,256 to 1,897, 12.3.
+- Treasurer, 24 hours a year.
+- Timing. Lower fee must be asked before 1 February, leaving needs notice by 31 December. To keep the choice open, ask before 31 December.
+
+Outline
+- The decision. Deadline, recommendation, why in one sentence.
+- What we raise and what GiveEasy costs. The shared facts, the monthly donors, how the costs are calculated.
+- The three options, each with its fee, its yearly cost and what it changes for donors and for us.
+- Why the recommendation holds, with and without the lower fee.
+- Next step if they agree.
+Each option carries its consequence. Background (how fees work) comes as one example on a £10 donation.
+
+Form. Destination is plain text, so no table. Options as numbered headings with a short list each.
+
+3. READING AS THE READER
+- The decision, paragraph 2. Stumble, "the two alternatives" before they are named. Named them.
+- Deadline. "Before 31 December" and "by 31 December" were both in the text. One form now, "by then".
+- Costs paragraph. Fine. The £10 example makes the fee structure concrete.
+- Note on the figures. A trustee may multiply 210 by 12. The note is next to the two figures for that reason.
+- Option 1. Stumble, "do we qualify for the 3.5%?" Added that online donations of £61,200 are under the figure. Whether the limit counts other income is not in the notes. In delivery.
+- Option 3. "Cannot replace GiveEasy" said more than the notes support. Now "cannot serve our monthly donors until it offers recurring donations".
+- Term. "Monthly donations" throughout. "Recurring donations" appears where the bank is quoted, tied to "monthly gift" in the same sentence.
+
+4. FIDELITY
+Mechanical. Exit 1, expected in redactar with calculated figures. "100" against "100000" is £100k written out. Every other figure only in the report is one of the sums above. The script's guesses for 612 and 7000 are coincidences. The real sums are 3,122 - 2,510 and 30% of 23,256 rounded.
+Claims. 1 to 12 present and equal. "Might offer" kept as "might". "Says 70 to 80% usually move" kept as DonateHub's claim. "Estimates about 2 hours" kept as the treasurer's estimate. "The bank says" kept.
+Additions. Listed in the delivery notes.
+
+5. FINAL READ
+Read through as a trustee. No stumble left. The doubt about the count of donations stays visible in the text and in delivery.

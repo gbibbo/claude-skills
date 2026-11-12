@@ -1,0 +1,72 @@
+Shipping a modified Apache 2.0 library inside your product
+
+Yes, you may ship your modified version of the library inside your company's product, in any medium, as source code or compiled. Section 4 of the Apache License 2.0, titled "Redistribution", allows it on four conditions, listed below. And yes, you may put your own license terms on your changes, provided you keep complying with the License for the original library.
+
+This text explains section 4. It does not replace it. What binds you is the License itself.
+
+
+How the License names things
+
+Section 4 uses terms that the License defines in its section 1. In your situation they mean roughly this.
+
+- "The Work" is the library as you received it.
+- "Derivative Works" is your modified version of the library.
+- "Source form" is the source code. "Object form" is the result of compiling or otherwise transforming it.
+- "You" is whoever exercises the rights the License gives. When your company ships the product, that is your company.
+
+From here on, this text says "the library" and "your modified version".
+
+
+What you must include
+
+Section 4 lets you reproduce and distribute copies of the library or of your modified version only if you meet all four of these conditions. The letters are the ones the License uses.
+
+(a) A copy of the License
+
+Give a copy of the Apache License 2.0 to everyone who receives the library or your modified version from you.
+
+(b) A notice in every file you changed
+
+Every modified file must carry a prominent notice stating that you changed it. Section 4 does not say what the notice must look like or where in the file it goes. A common way to do it is a comment at the top of the file, such as "Modified by Example Corp. Added a retry on timeout."
+
+(c) The notices from the original source code
+
+In the source code of the modified version you distribute, you must keep all the copyright, patent, trademark and attribution notices that were in the source code of the library. You may leave out only the notices that do not pertain to any part of your modified version. A notice that covers only a component you removed completely would be one of those.
+
+This condition is worded around source code, and section 4 does not say what it asks when you ship only a compiled product. The safe course costs nothing. Do not delete those notices from your own copy of the source.
+
+(d) The attribution notices from the NOTICE file, if the library has one
+
+Check whether the library is distributed with a text file called NOTICE. If it is not, this condition asks nothing of you. If it is, the modified version you distribute must include a readable copy of the attribution notices that the NOTICE file contains. As in condition (c), you may leave out the notices that do not pertain to any part of your modified version. The copy must appear in at least one of these places.
+
+- In a NOTICE text file distributed as part of your modified version.
+- In the source code or the documentation, if you provide them along with your modified version.
+- In a display that your modified version generates, if and wherever such third-party notices normally appear. An "About" screen or an open source licenses screen is a typical example.
+
+Conditions (a) and (d) do not depend on the form. The copy of the License and the NOTICE attributions go with a compiled product just as they go with source code.
+
+
+What you may add to the NOTICE text
+
+You may add your own attribution notices to the modified version you distribute. Place them alongside the NOTICE text that came from the library, or as an addendum to it. You may do this provided that your notices cannot be read as modifying the License.
+
+The contents of the NOTICE file are for information only. They do not modify the License.
+
+
+May you put your own license terms on your changes?
+
+Yes. Section 4 gives you two permissions.
+
+- You may add your own copyright statement to your changes.
+- You may provide additional or different license terms and conditions for the use, reproduction or distribution of your changes, or of your modified version as a whole. The license agreement of your company's product could be those terms.
+
+Section 4 attaches one condition. Your use, reproduction and distribution of the original library must otherwise comply with the conditions stated in the License.
+
+So your own terms do not release you from the License. Conditions (a) to (d) are among the conditions it states, which means the copy of the License, the notices in changed files, the original notices and the NOTICE attributions still go with what you ship.
+
+
+What section 4 does not settle
+
+Section 4 does not say whether the rest of your product's code counts as part of a Derivative Work. That depends on the definition in section 1 of the License.
+
+"The conditions stated in the License" covers every section of the License, and this text covers only section 4. Read the other sections before you ship.

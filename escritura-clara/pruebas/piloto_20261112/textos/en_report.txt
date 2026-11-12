@@ -1,0 +1,9 @@
+Notes for a report to the trustees on the online donation platform
+- current platform GiveEasy. fee 4.5% plus 20p per donation. contract renews on 1 February. to leave we must give notice by 31 December
+- last 12 months: 1,840 donations, £61,200 in total
+- alternative A, DonateHub. 2.9% plus 30p per donation, plus £25 a month. claims Gift Aid automatically, like GiveEasy
+- alternative B, our bank's payment page. 1.4% plus 20p, no monthly fee. no automatic Gift Aid (our volunteer treasurer estimates about 2 hours a month to claim it by hand). no recurring donations yet, the bank says it is planned for next year
+- 38% of the money comes from about 210 monthly donors, who give about £9 a month on average
+- if we switch, monthly donors have to sign up again on the new platform. DonateHub can move them with their consent, and says 70 to 80% usually move over
+- GiveEasy told us they might offer 3.5% to charities that raise under £100k a year if we ask before renewal
+- our fundraising volunteer recommends staying with GiveEasy one more year and asking for the lower fee

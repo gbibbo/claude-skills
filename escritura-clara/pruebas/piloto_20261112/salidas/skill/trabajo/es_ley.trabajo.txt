@@ -1,0 +1,41 @@
+Notas de trabajo de es_ley
+
+1. Ficha
+- Quién lee. Una persona que recibió un viernes una notificación de su ayuntamiento con diez días para presentar un documento. No es abogada. Sabe qué es un festivo y tiene la notificación en la mano.
+- Para qué. Pregunta «¿cómo cuento los diez días y qué pasa si el último es festivo?». Al terminar tiene que poder marcar en el calendario el último día.
+- Cómo lee. Una vez, con el calendario al lado. Puede volver a la cuenta.
+- Idioma. Español de España, de tú.
+- Modo. Revisar, grado reescribir. Texto que obliga, se explica y no se reemplaza.
+
+2. Respuesta
+Los diez días son hábiles salvo que la notificación diga naturales. No cuentan sábados, domingos ni festivos. Se empieza el día siguiente. Recibida un viernes, el día 1 es el lunes y el día 10 el viernes dos semanas después. Si es festivo, pasa al primer día hábil siguiente.
+
+3. Inventario
+1. Ap. 1. Salvo ley o Derecho de la UE, los plazos por horas son de horas hábiles. Son hábiles todas las horas de un día hábil.
+2. Ap. 1. Por horas se cuenta de hora en hora y de minuto en minuto desde la hora y minuto de la notificación o publicación. No más de veinticuatro horas. Si no, en días.
+3. Ap. 2. Siempre que ley o Derecho de la UE no expresen otro cómputo, los días son hábiles. Se excluyen sábados, domingos y declarados festivos.
+4. Ap. 2. Si son naturales por ley o por Derecho de la UE, se hace constar en la notificación.
+5. Ap. 3. Los días se cuentan desde el día siguiente a la notificación o publicación, o al de la estimación o desestimación por silencio.
+6. Ap. 4. Meses o años, desde el día siguiente a notificación, publicación o silencio.
+7. Ap. 4. Concluye el mismo día de la notificación, publicación o silencio en el mes o año de vencimiento. Si no hay día equivalente a aquel en que comienza el cómputo, el último día del mes. Dos lecturas de «aquel en que comienza el cómputo». El apartado decide por el día de la notificación.
+8. Ap. 5. Último día inhábil, prorrogado al primer día hábil siguiente.
+9. Ap. 6. Hábil donde reside el interesado (municipio o comunidad autónoma) e inhábil en la sede del órgano, o a la inversa, es inhábil en todo caso.
+10. Ap. 7. La AGE y las comunidades autónomas fijan, en su ámbito y con sujeción al calendario laboral oficial, el calendario de días inhábiles. El autonómico comprende los de las entidades locales, a las que se aplica.
+11. Ap. 7. El calendario debe publicarse antes de cada año en el diario oficial que corresponda y en otros medios de conocimiento generalizado.
+12. Ap. 8. Declarar un día hábil o inhábil no determina por sí solo el funcionamiento de los centros de trabajo, la organización del tiempo de trabajo ni la jornada y horarios.
+
+4. Esquema
+Respuesta. Qué dice la notificación (hábiles o naturales). Cómo contar, con la cuenta hecha. Festivo en medio o al final. Qué festivos y dónde mirarlos. Caso de días naturales. Inhábil no es oficina cerrada. Otras reglas (horas, meses y años, publicación y silencio). Lo que el artículo no dice y la fuente.
+Lo que falta para actuar. La fecha final calculada para su viernes, en los dos tipos de días. Dónde mirar los festivos.
+
+5. Lectura como la lectora
+- Párrafo 1. «Días naturales» aparecía sin explicar. Causa D-11. Lo definí ahí mismo.
+- Sección de la notificación. «Por esa razón» no decía cuál. Causa O-07. Repetí el sujeto.
+- Festivos. «El diario oficial que corresponda» no le dice dónde mirar. Agregué cuál es. «Distintos de aquel donde» obligaba a releer. Reescrita.
+- Calendario. «Se publica» perdía el «deberá». Repuesto como «tiene que publicarse».
+- Lectura final entera. Sin tropiezos nuevos. Queda sin poder arreglarse que la fuente no dice qué pasa fuera de plazo. Se avisa en el texto y en la entrega.
+
+6. Fidelidad
+- Control mecánico. Sobran cifras de la cuenta, de los ejemplos y del número de la ley, y tres citas de lo que puede decir la notificación. Nada falta.
+- Comparación. Afirmaciones 1 a 12, todas presentes. 1 y 2 en «Plazos en horas». 3 y 4 en la respuesta y en la sección de la notificación. 5 en la respuesta, en los pasos y en «Plazos que empiezan sin una notificación». 6 y 7 en «Plazos en meses o en años». 8 en la sección del festivo y en días naturales. 9, 10 y 11 en «Qué festivos cuentan». 12 en la sección de la oficina.
+- Agregados. Los que lista la entrega.

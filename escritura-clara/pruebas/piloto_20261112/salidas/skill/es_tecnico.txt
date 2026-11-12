@@ -1,0 +1,118 @@
+Entornos virtuales de Python. Qué son y cómo crear uno en Windows
+
+Un entorno virtual es una carpeta que contiene su propia instalación de Python, de una versión en particular, y sus propios paquetes. Sirve para que cada proyecto use las versiones de paquetes que necesita sin afectar a los demás. En Windows lo creas con python -m venv tutorial-env, lo activas con tutorial-env\Scripts\activate y sales de él con deactivate.
+
+
+Qué problema resuelve
+
+Hasta ahora, cada paquete que instalaste con pip quedó en tu instalación general de Python, y todos tus cuadernos comparten esos paquetes.
+
+Las aplicaciones en Python suelen usar paquetes y módulos que no forman parte de la biblioteca estándar, que es el conjunto de módulos que ya vienen con Python. Para ti, una aplicación es un proyecto de análisis o un grupo de cuadernos. A veces una aplicación necesita una versión específica de un paquete. Puede ser porque necesita que un error concreto ya esté corregido, o porque se escribió con una versión obsoleta de la interfaz del paquete, es decir, de la forma en que se llaman sus funciones.
+
+Por eso una sola instalación de Python puede no cumplir los requisitos de todas las aplicaciones. Una instalación guarda una sola versión de cada paquete. Si la aplicación A necesita la versión 1.0 de un paquete y la aplicación B necesita la versión 2.0, los requisitos entran en conflicto. Instales la 1.0 o la 2.0, una de las dos aplicaciones deja de funcionar.
+
+La solución es que cada aplicación use su propio entorno virtual. La aplicación A tiene un entorno con la versión 1.0 instalada y la aplicación B tiene otro con la versión 2.0. Si más adelante la aplicación B necesita actualizar el paquete a la versión 3.0, el entorno de la aplicación A no cambia.
+
+
+Cómo crear un entorno
+
+El módulo que crea y gestiona entornos virtuales se llama venv. Viene con Python, así que no tienes que instalar nada.
+
+1. Abre una consola, que en Windows es PowerShell o el Símbolo del sistema, y sitúate en la carpeta de tu proyecto con cd seguido de la ruta.
+
+2. Mira qué versión de Python vas a usar.
+
+    python --version
+
+   venv instala en el entorno la versión de Python con la que ejecutas el comando del paso 3, que es la que muestra la opción --version. Por ejemplo, si ejecutas el comando con python3.12 en lugar de python, el entorno tendrá la versión 3.12.
+
+3. Decide en qué carpeta quieres crear el entorno y ejecuta el módulo venv como script, seguido de la ruta de esa carpeta. La opción -m es la que le pide a Python que ejecute un módulo como script.
+
+    python -m venv tutorial-env
+
+   Este comando crea la carpeta tutorial-env si no existe. Dentro crea otras carpetas, que contienen una copia del intérprete de Python y varios archivos de soporte. El intérprete es el programa que ejecuta tu código.
+
+Qué nombre ponerle a la carpeta. tutorial-env es el nombre del ejemplo. Un nombre habitual es .venv, por tres razones.
+
+- Explica para qué existe la carpeta.
+- Mantiene la carpeta típicamente oculta en la consola y fuera de la vista. Esto pasa en Unix y en macOS, donde lo que empieza con un punto no se muestra. En Windows la carpeta se ve como cualquier otra.
+- No entra en conflicto con los archivos .env, en los que algunas herramientas definen variables de entorno.
+
+Si eliges .venv, escríbelo en lugar de tutorial-env en todos los comandos que siguen.
+
+
+Cómo activarlo en Windows
+
+Una vez creado el entorno, puedes activarlo. En la consola, desde la carpeta donde lo creaste, ejecuta este comando.
+
+    tutorial-env\Scripts\activate
+
+Activar el entorno hace dos cosas.
+
+- Cambia el prompt de la consola para mostrar qué entorno estás usando. El prompt es el texto que la consola escribe al comienzo de cada línea. Después de activar, empieza con (tutorial-env).
+- Modifica el entorno de esa consola para que, al ejecutar python, se use la versión y la instalación del entorno virtual.
+
+La activación vale solo para esa ventana de consola. En una consola nueva tienes que activar otra vez.
+
+Si usas PowerShell y el comando falla con un aviso de que la ejecución de scripts está deshabilitada, es una restricción de Windows y no un fallo del entorno. El tutorial no trata ese caso. La documentación del módulo venv explica cómo permitirlo.
+
+Para comprobar que el entorno está activo, abre Python y pide la lista sys.path.
+
+    python
+    >>> import sys
+    >>> sys.path
+
+El símbolo >>> es el prompt de Python y no se escribe. sys.path es la lista de carpetas en las que Python busca los módulos cuando haces un import. Con el entorno activado, una de esas carpetas, normalmente la última, está dentro de tutorial-env y termina en site-packages. En site-packages se guardan los paquetes del entorno. Para salir de Python, escribe exit().
+
+
+Cómo instalar paquetes y usar Jupyter con el entorno
+
+Esta parte no viene de las secciones 12.1 y 12.2 del tutorial, que no hablan de pip ni de Jupyter. Está agregada porque es lo que vas a necesitar justo después. El tutorial explica pip en la sección 12.3.
+
+Con el entorno activado, lo que instales con pip en esa consola queda dentro de tutorial-env y no en tu instalación general. Un entorno nuevo no trae los paquetes que ya tenías. Tienes que instalar en él los que uses, como pandas.
+
+Activar el entorno en una consola no cambia los cuadernos que ya tienes abiertos. Esos siguen usando el Python con el que se abrió Jupyter. Una forma de usar el entorno es instalar Jupyter dentro de él y abrirlo desde la misma consola, con el entorno activado.
+
+    python -m pip install notebook
+    jupyter notebook
+
+Para confirmar que un cuaderno usa el entorno, ejecuta en una celda import sys y, debajo, sys.executable. La ruta que aparece tiene que estar dentro de tutorial-env.
+
+
+Cómo desactivarlo
+
+Para desactivar el entorno virtual, escribe este comando en la consola.
+
+    deactivate
+
+El prompt deja de mostrar (tutorial-env) y python vuelve a ser el de tu instalación general. La carpeta del entorno sigue ahí y puedes activarla otra vez cuando quieras.
+
+
+Una precaución con PYTHONPATH
+
+PYTHONPATH es una variable de entorno con carpetas adicionales en las que Python busca módulos. Si nunca la definiste, no tienes que hacer nada.
+
+Activar un entorno virtual no altera de ningún modo esa variable. Si la tienes definida y sus rutas incluyen código incompatible con la versión de Python del entorno, puedes obtener resultados inesperados. La práctica recomendada es quitar la variable. En bash se hace con unset PYTHONPATH. En el Símbolo del sistema de Windows el equivalente es set PYTHONPATH= y en PowerShell es Remove-Item Env:PYTHONPATH.
+
+
+Si alguna vez trabajas en Unix o en macOS
+
+Lo único que cambia es el comando para activar.
+
+    source tutorial-env/bin/activate
+
+Este script está escrito para la consola bash. Si usas las consolas csh o fish, tienes que usar en su lugar los scripts activate.csh y activate.fish.
+
+El ejemplo del tutorial está hecho en Unix y muestra lo mismo que la comprobación de arriba.
+
+    $ source ~/envs/tutorial-env/bin/activate
+    (tutorial-env) $ python
+    Python 3.5.1 (default, May  6 2016, 10:59:36)
+      ...
+    >>> import sys
+    >>> sys.path
+    ['', '/usr/local/lib/python35.zip', ...,
+    '~/envs/tutorial-env/lib/python3.5/site-packages']
+    >>>
+
+La primera línea activa un entorno que está en ~/envs/tutorial-env. En la segunda, el prompt ya muestra (tutorial-env) y se abre Python, que informa su versión. La última ruta de sys.path es la carpeta site-packages del entorno.

@@ -1,0 +1,55 @@
+Fixing an urgent bug on another branch with git worktree
+
+You do not need to stash or commit your unfinished work. `git worktree add <path> <branch>` checks out the other branch in a second folder, so you have both branches checked out at the same time. Your current folder stays exactly as it is, uncommitted changes included, while you fix the bug in the new one.
+
+
+The steps
+
+Suppose the bug is on an existing branch called `release`. Start in the folder where you are working now.
+
+1. Create a second folder with `release` checked out in it.
+
+       git worktree add ../hotfix release
+
+   `../hotfix` is the path of the new folder. In this example it sits beside your current one.
+
+2. Move to the new folder, fix the bug, then commit and push as you always do.
+
+       cd ../hotfix
+       # edit and test here, then
+       git commit -am "Fix crash on startup"
+
+   The new folder is a fresh checkout and holds only tracked files. Files that git ignores in your original folder, such as installed dependencies or a local configuration file, are not there. You may have to install or build before you can test.
+
+3. Go back to your original folder and remove the second one.
+
+       git worktree remove ../hotfix
+
+   This deletes the folder. The branch and the commits you made stay in the repository. If the folder still holds uncommitted changes or untracked files, git refuses to remove it, so commit or discard them first.
+
+
+What git did
+
+The folder that holds your checked-out files is a working tree. A git repository can support multiple working trees, and that is what allows you to check out more than one branch at a time. `git worktree` is the command that manages multiple working trees attached to the same repository.
+
+With `git worktree add`, git associates a new working tree with the repository. It also records additional metadata that differentiates that working tree from the others in the same repository. A working tree together with this metadata is called a worktree.
+
+The worktree you created in step 1 is a linked worktree. The one you had from the start, prepared by `git init` or `git clone`, is the main worktree. A repository has one main worktree, unless it is a bare repository (one with no checked-out files), and zero or more linked worktrees. When you are done with a linked worktree, you remove it with `git worktree remove`, as in step 3.
+
+Both worktrees are attached to the same repository. That is why the commit you made in `../hotfix` is on `release` at once, and why you can see it from your original folder without pushing or pulling anything.
+
+
+Two other ways to create a worktree
+
+To start a new branch, leave out the branch argument. In its simplest form, `git worktree add <path>` automatically creates a new branch whose name is the final component of `<path>`. This is convenient if you plan to work on a new topic. For instance, `git worktree add ../hotfix` creates a new branch `hotfix` and checks it out at path `../hotfix`. Mind this when the bug is on a branch that already exists. With `git worktree add ../hotfix` alone you would not be on `release`. You would be on a new branch `hotfix` that starts at the commit you have checked out now.
+
+To try something without a branch, use `-d`. If you only plan to make some experimental changes or do testing without disturbing existing development, it is often convenient to create a throwaway worktree that is not associated with any branch. For instance, `git worktree add -d <path>` creates a new worktree with a detached `HEAD` at the same commit as the current branch.
+
+
+If a worktree folder goes missing
+
+Git keeps administrative files for each linked worktree inside the repository. They are the metadata mentioned above, and the DETAILS section of the git-worktree manual page describes them.
+
+If a working tree is deleted without using `git worktree remove`, for example because you deleted the folder by hand, its administrative files stay in the repository. Git will eventually remove them automatically. The setting `gc.worktreePruneExpire`, described in the git-config documentation, governs when. You can also run `git worktree prune` in the main worktree or in any linked worktree to clean up any stale administrative files yourself.
+
+A linked worktree can have its working tree on a portable device or a network share that is not always mounted. While the device is away, git cannot find the folder and could prune its administrative files. You can prevent that with the `git worktree lock` command. Its optional `--reason` lets you explain why the worktree is locked.

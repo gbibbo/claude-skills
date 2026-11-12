@@ -1,0 +1,36 @@
+Notas de entrega de es_tecnico
+
+Modo revisar, grado reescribir. Trato de tú, como el tutorial. Reordené para una lectora de Windows. Lo de Unix y macOS quedó completo al final.
+
+Errores del original que corregí
+- Dos párrafos estaban en inglés (el del módulo venv y el de PYTHONPATH). Los pasé a español.
+- «csh or fish», «requiere que actualizar», «ésto», «en que carpeta», «que entorno» y «MacOS».
+
+Cambios de vocabulario
+- «Librería» pasó a «paquete», salvo «biblioteca estándar». «Módulo particular» del ejemplo de A y B también pasó a «paquete». Es la palabra que la lectora usa con pip.
+- «Directorio» pasó a «carpeta», «terminal» a «consola» y «requerimientos» a «requisitos».
+- «Aplicación» se conserva, con la aclaración de que para ella es un proyecto o un grupo de cuadernos.
+
+Lo que agregué de conocimiento propio, a verificar
+- La sección de pip y Jupyter entera. Que pip instala dentro del entorno activado, que un entorno nuevo no trae los paquetes previos, los comandos python -m pip install notebook y jupyter notebook, y la comprobación con sys.executable. El texto dice que esa parte no viene de las secciones 12.1 y 12.2.
+- Que el tutorial trata pip en la sección 12.3.
+- Que venv viene con Python y que una instalación guarda una sola versión de cada paquete.
+- El comando python --version como paso. El original solo nombra la opción.
+- Que la activación vale para una sola ventana de consola.
+- El aviso de PowerShell sobre scripts deshabilitados, sin dar el comando, con remisión a la documentación de venv.
+- Que en Windows una carpeta que empieza con punto no queda oculta.
+- Los equivalentes de unset en Windows (set PYTHONPATH= y Remove-Item Env:PYTHONPATH).
+- Que en Windows la carpeta del entorno en sys.path termina en site-packages y suele ser la última.
+- exit() para salir de Python y lo que pasa al desactivar.
+- Las definiciones de biblioteca estándar, interfaz, intérprete, prompt, sys.path, site-packages y PYTHONPATH.
+
+Lo que no cambié
+- Todos los comandos y el ejemplo de Unix quedaron idénticos. El ejemplo muestra Python 3.5.1, que es viejo. Lo dejé porque es salida de programa de la fuente.
+
+Lo que la fuente no dice y la lectora va a preguntar
+- Cómo usar el entorno desde Jupyter. Lo contesté en la sección agregada.
+- Qué hacer con el error de PowerShell. Solo indico dónde está la solución.
+
+Control mecánico
+- Sobra código (python --version, python -m pip install notebook, jupyter notebook) y la cifra 12.3. Son los agregados de arriba.
+- No falta código ni cifra del original.

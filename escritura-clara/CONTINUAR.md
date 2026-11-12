@@ -33,7 +33,7 @@ El piloto dio que **la skill no mejora**. Ganó 3 casos, perdió 7 y empató 2, 
 
 ## Qué hacer, en orden
 
-**Avance al 12 de noviembre de 2026.** Los pasos 1 y 2 están hechos. La hipótesis se cumplió en parte y aparecieron cuatro causas más (`referencias/piloto_20261111.md`, «Prueba de la hipótesis»). `SKILL.md` las corrige, `fidelidad.py` ya no da los falsos positivos del piloto y las pruebas son 21. Gabriel decidió la regla del error en el original y confirmó su puntuación en inglés. **El paso 3 espera su OK.** Se le presupuestó en unos 1,1 millones de tokens en agentes (4 con skill a unos 150 mil, 4 sin skill a unos 60 mil y 4 jueces a unos 70 mil) y unos 250 mil de la sesión, y el 12 de noviembre contestó «todavía no». No se lanza hasta que lo pida.
+**Avance al 12 de noviembre de 2026.** Los pasos 1 y 2 están hechos. La hipótesis se cumplió en parte y aparecieron cuatro causas más (`referencias/piloto_20261111.md`, «Prueba de la hipótesis»). `SKILL.md` las corrige, `fidelidad.py` ya no da los falsos positivos del piloto y las pruebas son 21. Gabriel decidió la regla del error en el original y confirmó su puntuación en inglés. El paso 3 corrió el 12 de noviembre con su OK. Dio **incierto** (ganó 6, perdió 4 y empató 2) y costó 1,22 millones de tokens en agentes. La adecuación al lector pasó a ganar y la concisión pasó a perder. Informe en `referencias/piloto_20261112.md`. Dos de sus tres causas ya están corregidas en `SKILL.md` (la tabla en texto plano y la respuesta repetida). La tercera espera la decisión de Gabriel, qué hace la skill cuando el lector pregunta por una parte de un texto que obliga. También se le pidió que lea a ciegas tres o cuatro pares de `pruebas/piloto_20261112/jurado/para_chatgpt.md`, que se decodifican con la clave `chatgpt` de `clave.json`. Esta fue la primera vuelta de corregir y probar. Si la segunda no pasa, se le lleva la alternativa de dejar el catálogo y los scripts como material de consulta.
 
 ### 1. Probar la hipótesis antes de cambiar nada
 
@@ -97,4 +97,6 @@ No toques el catálogo salvo que una regla esté mal. Si lo tocás, corré `veri
 1. Si su regla de puntuación (sin guion largo, sin punto y coma, sin dos puntos) rige también cuando escribe en inglés. [RESUELTO 2026-11-12. Rige en los dos idiomas.]
 2. Si un error de contenido del original se puede corregir avisando, o solo se avisa. [RESUELTO 2026-11-12. Se corrige y se avisa, salvo en un texto que obliga.]
 3. Si quiere la prueba de escribir el procedimiento en inglés contra escribirlo en español. Se le ofreció y no contestó.
-4. Cuándo lanzar el piloto nuevo. El 12 de noviembre dijo «todavía no».
+4. Cuándo lanzar el piloto nuevo. El 12 de noviembre dijo «todavía no» y después «comienza». [RESUELTO 2026-11-12. Corrió y dio incierto.]
+5. Qué hace la skill cuando el lector pregunta por una parte de un texto que obliga. Se le propuso contestar esa parte con todas sus condiciones y nombrar en una línea lo que el original regula además.
+6. Su lectura a ciegas de tres o cuatro pares del piloto del 12 de noviembre.

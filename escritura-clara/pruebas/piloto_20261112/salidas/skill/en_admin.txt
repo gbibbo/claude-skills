@@ -1,0 +1,29 @@
+What your LLC and its two owners no longer have to report to FinCEN
+
+Your company does not have to report beneficial ownership information about you or your co-owner to FinCEN, and neither of you has to give that information to the company. The reason is that you are both U.S. citizens, and FinCEN's rule exempts companies from reporting this information about owners who are U.S. persons. Whether the LLC still has to file a report of any kind is a separate question. The rule's summary, which is all this text draws on, does not answer it, and the last section says where to check.
+
+Beneficial ownership information (BOI) is identifying information about a company's beneficial owners, who are broadly the people who own or control it. FinCEN, the Financial Crimes Enforcement Network, is the U.S. Treasury bureau that receives it.
+
+
+What is no longer required
+
+FinCEN is issuing a final rule titled "Beneficial Ownership Information Reporting Requirement Revision" (Federal Register document 2026-16576). It adopts as final, with certain limited changes, an interim final rule issued on March 26, 2025. That interim rule narrowed the BOI reporting requirements under FinCEN's regulations implementing the Corporate Transparency Act (CTA).
+
+The summary of the final rule singles out five exemptions, and each one is for U.S. persons. The summary does not define "U.S. person". Under the definition that FinCEN's regulations use, a U.S. citizen is a U.S. person, so the two of you qualify.
+
+The final rule continues two exemptions from the interim rule.
+
+1. A reporting company does not have to report the BOI of its beneficial owners who are U.S. persons. "Reporting company" is the rule's name for a company that has to file BOI reports. For your LLC, this means it reports no BOI about either of you.
+2. Beneficial owners who are U.S. persons do not have to provide BOI to the reporting company. Neither of you has to hand your information to the LLC for a report.
+
+The final rule also contains three more.
+
+3. A reporting company does not have to submit information to FinCEN about its company applicants who are U.S. persons. A company applicant is, broadly, the person who filed the document that created the company, or who directed that filing. For an Ohio LLC that document is the articles of organization filed with the Ohio Secretary of State. If one of you filed it, this covers you.
+4. Company applicants who are U.S. persons have no obligation to provide their information.
+5. No U.S. person has to update information already provided to FinCEN in connection with obtaining a FinCEN identifier (FinCEN ID). If either of you gave FinCEN your information to get a FinCEN ID, you no longer have to update that information when it changes.
+
+
+What the summary does not tell you
+
+- The date on which the final rule takes effect.
+- Which companies are reporting companies. So the summary does not say whether an LLC formed in Ohio still has to file any report at all. To find out, check FinCEN's beneficial ownership page at fincen.gov/boi.

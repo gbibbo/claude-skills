@@ -1,0 +1,550 @@
+=== es_ley base
+Idioma  original es, revisado es.  Palabras  513 y 532.
+[FALTA O SOBRA] cifras
+   solo en el revisado  10, 2015, 39
+[aviso] cifras que nombran un ítem numerado
+   solo en el revisado  1, 5, 6
+[aviso] nombres propios
+   solo en el original  Administraciones, Administraciones Públicas, Comunidad Autónoma, Comunidades Autónomas ×2, Derecho de la Unión Europea ×3, Entidades Locales
+[aviso] números en palabras
+   solo en el revisado  diez ×3, dos ×2, mitad, primera, segunda, segundo
+[aviso] negaciones  (4 en el original, 14 en el revisado)
+   solo en el revisado  ni, no ×5, nunca, sin, tampoco ×2
+[aviso] condiciones y límites  (9 en el original, 13 en el revisado)
+   solo en el original  cuando ×3, salvo, siempre que
+   solo en el revisado  hasta, si ×4, solo ×4
+[aviso] obligación y permiso  (2 en el original, 2 en el revisado)
+   solo en el original  deberá, podrán
+   solo en el revisado  puedes, tiene que
+[aviso] cuantificadores  (4 en el original, 5 en el revisado)
+   solo en el original  siempre, todas, todo
+   solo en el revisado  cada ×2, todos ×2
+REVISAR.
+exit 1
+=== es_ley skill
+Idioma  original es, revisado es.  Palabras  513 y 1221.
+[FALTA O SOBRA] cifras
+   solo en el revisado  10, 15, 2015, 31, 39, 9
+[aviso] cifras que nombran un ítem numerado
+   solo en el revisado  1, 2, 3, 4, 5, 6, 7, 8
+[FALTA O SOBRA] citas textuales
+   solo en el revisado  diez días, diez días hábiles, diez días naturales
+[aviso] nombres propios
+   solo en el original  Comunidad Autónoma, Comunidades Autónomas ×2, Entidades Locales
+   solo en el revisado  Boletín Oficial del Estado ×2, Procedimiento Administrativo Común
+[aviso] números en palabras
+   solo en el revisado  diez ×9, dos ×3, primera ×2, primero, segunda ×5
+[aviso] negaciones  (4 en el original, 35 en el revisado)
+   solo en el revisado  ni ×3, ningún, no ×25, sin ×2
+[aviso] condiciones y límites  (9 en el original, 32 en el revisado)
+   solo en el original  cuando ×3
+   solo en el revisado  aunque, hasta, salvo, si ×20, solo ×3
+[aviso] obligación y permiso  (2 en el original, 6 en el revisado)
+   solo en el original  deberá, podrán
+   solo en el revisado  pueda, puede, puedes, tiene que ×2, tienen que
+[aviso] cuantificadores  (4 en el original, 13 en el revisado)
+   solo en el revisado  cada ×4, más de, siempre, todos ×3
+REVISAR.
+exit 1
+=== es_decreto base
+Idioma  original es, revisado es.  Palabras  706 y 773.
+[aviso] siglas
+   solo en el revisado  IMPO
+[aviso] nombres propios
+   solo en el revisado  Decreto
+[aviso] números en palabras
+   solo en el original  cuarenta
+   solo en el revisado  doce, dos ×6
+[aviso] negaciones  (8 en el original, 12 en el revisado)
+   solo en el original  sin
+   solo en el revisado  ni ×2, no ×2, tampoco
+[aviso] condiciones y límites  (5 en el original, 18 en el revisado)
+   solo en el original  en caso de
+   solo en el revisado  al menos ×2, cuando ×2, salvo, si ×5, solo ×3, únicamente
+[aviso] obligación y permiso  (9 en el original, 16 en el revisado)
+   solo en el original  deberá ×5, deberán ×2, podrá ×2
+   solo en el revisado  corresponde, debe ×3, puede ×7, pueden, requiere, tiene que ×3
+[aviso] cuantificadores  (4 en el original, 12 en el revisado)
+   solo en el original  más de
+   solo en el revisado  cada ×5, siempre, toda ×2, varios
+sin diferencias en cifras, citas, direcciones ni código.
+Este control no ve relaciones entre afirmaciones. Falta la comparación de afirmaciones.
+exit 0
+=== es_decreto skill
+Idioma  original es, revisado es.  Palabras  706 y 1359.
+[FALTA O SOBRA] cifras
+   solo en el revisado  10, 47
+[aviso] cifras que pueden ser cuentas (verificar la cuenta)
+   solo en el revisado  20 = 4 × 5, 44 = 45 - 1, 48 = 3 + 45, 83 = 90 - 7 (o 86 - 3)
+[aviso] nombres propios
+   solo en el revisado  Decreto, Uruguay
+[aviso] números en palabras
+   solo en el original  cuarenta
+   solo en el revisado  doce ×2, dos ×7
+[aviso] negaciones  (8 en el original, 25 en el revisado)
+   solo en el revisado  ni, no ×16
+[aviso] condiciones y límites  (5 en el original, 25 en el revisado)
+   solo en el original  en caso de
+   solo en el revisado  al menos ×2, cuando ×2, mientras, si ×13, solo ×3
+[aviso] obligación y permiso  (9 en el original, 23 en el revisado)
+   solo en el original  deberá ×5, deberán ×2, podrá ×2
+   solo en el revisado  exigen, obligación, podés ×2, puede ×6, pueden, requiere, tiene que ×9, tienen que ×2
+[aviso] cuantificadores  (4 en el original, 11 en el revisado)
+   solo en el revisado  cada ×3, menos de, todas, todos ×2
+REVISAR.
+exit 1
+=== es_tecnico base
+Idioma  original es, revisado es.  Palabras  562 y 594.
+[FALTA O SOBRA] cifras
+   solo en el original  10, 2016, 3.12, 351, 36, 59, 6
+[FALTA O SOBRA] citas textuales
+   solo en el revisado  import sys; print(sys.prefix)
+[FALTA O SOBRA] direcciones y código
+   solo en el original  $ source ~/envs/tutorial-env/bin/activate, '~/envs/tutorial-env/lib/python3.5/site-packages'], (tutorial-env) $ python, Python 3.5.1 (default, May  6 2016, 10:59:36), ['', '/usr/local/lib/python35.zip', ...,, sys.path
+   solo en el revisado  Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser, jupyter notebook, print(sys.prefix), python --version, python -c "import sys; print(sys.prefix)", python -m pip install notebook
+[aviso] siglas
+   solo en el original  PYTHONPATH
+[aviso] nombres propios
+   solo en el original  MacOS, May, Unix
+   solo en el revisado  ExecutionPolicy, ExecutionPolicy RemoteSigned, Jupyter ×4, PowerShell ×2, Scope CurrentUser, Símbolo, Users
+[aviso] negaciones  (6 en el original, 10 en el revisado)
+   solo en el revisado  no ×4
+[aviso] condiciones y límites  (6 en el original, 8 en el revisado)
+   solo en el original  mientras ×2
+   solo en el revisado  hasta ×2, si ×2
+[aviso] obligación y permiso  (7 en el original, 8 en el revisado)
+   solo en el original  deberá, permite, podrás, pueden, requiere ×2
+   solo en el revisado  debe, hay que, puede ×2, puedes ×3
+[aviso] cuantificadores  (5 en el original, 5 en el revisado)
+   solo en el original  a veces, todas, unos
+   solo en el revisado  cada ×2, todos
+REVISAR.
+exit 1
+=== es_tecnico skill
+Idioma  original es, revisado es.  Palabras  562 y 1243.
+[FALTA O SOBRA] cifras
+   solo en el revisado  12.3
+[FALTA O SOBRA] direcciones y código
+   solo en el revisado  jupyter notebook, python --version, python -m pip install notebook
+[aviso] siglas
+   solo en el revisado  PYTHONPATH ×3
+[aviso] nombres propios
+   solo en el original  MacOS
+   solo en el revisado  Item Env, Jupyter ×4, PowerShell ×3, Remove, Símbolo ×2
+[aviso] números en palabras
+   solo en el revisado  segunda
+[aviso] negaciones  (6 en el original, 23 en el revisado)
+   solo en el revisado  nada ×2, ni, ningún, no ×12, nunca
+[aviso] condiciones y límites  (6 en el original, 14 en el revisado)
+   solo en el original  mientras ×2
+   solo en el revisado  cuando ×2, hasta, si ×6, solo
+[aviso] obligación y permiso  (7 en el original, 13 en el revisado)
+   solo en el original  deberá, permite, podrás, pueden, requiere ×2
+   solo en el revisado  debajo, permitirlo, puede, puedes ×3, tiene que, tienes que ×5
+[aviso] cuantificadores  (5 en el original, 11 en el revisado)
+   solo en el original  unos
+   solo en el revisado  cada ×5, todos ×2
+REVISAR.
+exit 1
+=== en_legal base
+Idioma  original en, revisado en.  Palabras  325 y 392.
+[FALTA O SOBRA] cifras
+   solo en el revisado  2
+[aviso] cifras que nombran un ítem numerado
+   solo en el revisado  4
+[aviso] nombres propios
+   solo en el original  Derivative Works ×11, If the Work, Object, Source ×4, Work ×4, You ×8, Your ×5
+   solo en el revisado  Apache, The ×2
+[aviso] números en palabras
+   solo en el revisado  four ×2
+[aviso] negaciones  (5 en el original, 5 en el revisado)
+   solo en el original  cannot, without
+   solo en el revisado  not ×2
+[aviso] condiciones y límites  (6 en el original, 9 en el revisado)
+   solo en el original  provided that
+   solo en el revisado  if ×2, only ×2
+[aviso] obligación y permiso  (8 en el original, 15 en el revisado)
+   solo en el revisado  may ×2, must ×5
+[aviso] cuantificadores  (1 en el original, 2 en el revisado)
+   solo en el original  all
+   solo en el revisado  every ×2
+REVISAR.
+exit 1
+=== en_legal skill
+Idioma  original en, revisado en.  Palabras  325 y 868.
+[FALTA O SOBRA] cifras
+   solo en el revisado  1, 2
+[aviso] cifras que nombran un ítem numerado
+   solo en el revisado  4
+[FALTA O SOBRA] citas textuales
+   solo en el revisado  About, Modified by Example Corp. Added a retry on timeout., The Work, The conditions stated in the License, the library, your modified version
+[aviso] siglas
+   solo en el revisado  NOTICE ×4
+[aviso] nombres propios
+   solo en el original  Object, Source ×4, You ×8, Your ×5
+   solo en el revisado  About, Apache, Example Corp, Modified, Redistribution, The ×2
+[aviso] números en palabras
+   solo en el revisado  four ×2, two
+[aviso] negaciones  (5 en el original, 15 en el revisado)
+   solo en el original  without
+   solo en el revisado  not ×9, nothing ×2
+[aviso] condiciones y límites  (6 en el original, 16 en el revisado)
+   solo en el revisado  if ×3, only ×5, when ×2
+[aviso] obligación y permiso  (8 en el original, 19 en el revisado)
+   solo en el revisado  allows, could, may ×6, must ×3
+[aviso] cuantificadores  (1 en el original, 7 en el revisado)
+   solo en el revisado  about, all, every ×3, roughly
+REVISAR.
+exit 1
+=== en_technical base
+Idioma  original en, revisado en.  Palabras  347 y 438.
+[FALTA O SOBRA] cifras
+   solo en el revisado  1.2
+[FALTA O SOBRA] citas textuales
+   solo en el original  DETAILS
+   solo en el revisado  Worktree
+[FALTA O SOBRA] direcciones y código
+   solo en el original  ` creates new branch `, `git worktree add <path> <branch>`, `git worktree add <path>`
+   solo en el revisado  `git clone`, `git init`, `git worktree lock <path>`, `release-1.2`, cd ../hotfix, git worktree add ../hotfix release-1.2, git worktree remove ../hotfix
+[aviso] siglas
+   solo en el original  DESCRIPTION, DETAILS
+[aviso] números en palabras
+   solo en el original  zero
+   solo en el revisado  second ×4, two ×2
+[aviso] negaciones  (5 en el original, 7 en el revisado)
+   solo en el original  without
+   solo en el revisado  not ×2, nothing
+[aviso] condiciones y límites  (6 en el original, 5 en el revisado)
+   solo en el original  if ×2
+   solo en el revisado  only
+[aviso] obligación y permiso  (4 en el original, 4 en el revisado)
+   solo en el original  allowing
+   solo en el revisado  should
+[aviso] cuantificadores  (4 en el original, 4 en el revisado)
+   solo en el original  often, some
+   solo en el revisado  each ×2
+REVISAR.
+exit 1
+=== en_technical skill
+Idioma  original en, revisado en.  Palabras  347 y 781.
+[aviso] cifras que nombran un ítem numerado
+   solo en el revisado  3
+[FALTA O SOBRA] citas textuales
+   solo en el revisado  Fix crash on startup
+[FALTA O SOBRA] direcciones y código
+   solo en el original  ` creates new branch `
+   solo en el revisado  `git clone`, `git init`, `release`, cd ../hotfix, git commit -am "Fix crash on startup", git worktree add ../hotfix release, git worktree remove ../hotfix
+[aviso] siglas
+   solo en el original  DESCRIPTION
+[aviso] nombres propios
+   solo en el revisado  Fix
+[aviso] números en palabras
+   solo en el revisado  second ×3, two
+[aviso] negaciones  (5 en el original, 11 en el revisado)
+   solo en el revisado  cannot, no, not ×2, without ×2
+[aviso] condiciones y límites  (6 en el original, 11 en el revisado)
+   solo en el revisado  only ×2, unless, when ×2
+[aviso] obligación y permiso  (4 en el original, 11 en el revisado)
+   solo en el original  allowing
+   solo en el revisado  allows, can ×3, could, have to, may, need to
+[aviso] cuantificadores  (4 en el original, 6 en el revisado)
+   solo en el revisado  always, each
+REVISAR.
+exit 1
+=== en_admin base
+Idioma  original en, revisado en.  Palabras  143 y 273.
+[FALTA O SOBRA] cifras
+   solo en el revisado  16576, 2026
+[aviso] siglas
+   solo en el original  CTA, SUMMARY
+   solo en el revisado  BOI, ID, LLC
+[aviso] nombres propios
+   solo en el revisado  Federal Register
+[aviso] números en palabras
+   solo en el revisado  two
+[aviso] negaciones  (1 en el original, 7 en el revisado)
+   solo en el revisado  no ×3, not ×3
+[aviso] condiciones y límites  (1 en el original, 4 en el revisado)
+   solo en el original  only
+   solo en el revisado  if ×3, when
+[aviso] obligación y permiso  (3 en el original, 4 en el revisado)
+   solo en el original  having to ×3
+   solo en el revisado  has to, have to ×2, required
+[aviso] cuantificadores  (2 en el original, 3 en el revisado)
+   solo en el revisado  about
+REVISAR.
+exit 1
+=== en_admin skill
+Idioma  original en, revisado en.  Palabras  143 y 515.
+[FALTA O SOBRA] cifras
+   solo en el revisado  16576, 2026
+[FALTA O SOBRA] citas textuales
+   solo en el revisado  Reporting company
+[aviso] siglas
+   solo en el original  SUMMARY
+   solo en el revisado  BOI ×3, ID, LLC ×6
+[aviso] nombres propios
+   solo en el revisado  Federal Register, Financial Crimes Enforcement Network, Ohio, Ohio LLC, Ohio Secretary of State, Whether the LLC
+[aviso] números en palabras
+   solo en el revisado  five, three, two ×3
+[aviso] negaciones  (1 en el original, 16 en el revisado)
+   solo en el revisado  neither ×2, no ×6, not ×7
+[aviso] condiciones y límites  (1 en el original, 3 en el revisado)
+   solo en el original  only
+   solo en el revisado  if ×2, when
+[aviso] obligación y permiso  (3 en el original, 13 en el revisado)
+   solo en el original  having to ×3
+   solo en el revisado  has to ×6, have to ×6, required
+[aviso] cuantificadores  (2 en el original, 8 en el revisado)
+   solo en el revisado  about ×4, all, each
+REVISAR.
+exit 1
+=== es_correo base
+Idioma  original es, revisado es.  Palabras  243 y 363.
+[FALTA O SOBRA] cifras
+   solo en el revisado  14820, 7410
+[aviso] cifras que pueden ser cuentas (verificar la cuenta)
+   solo en el revisado  7020 = 7800 menos el 10 %
+[aviso] nombres propios
+   solo en el original  Valeria Ruiz
+   solo en el revisado  Estimada Valeria
+[aviso] números en palabras
+   solo en el revisado  dos ×5
+[aviso] negaciones  (6 en el original, 7 en el revisado)
+   solo en el revisado  no
+[aviso] condiciones y límites  (3 en el original, 7 en el revisado)
+   solo en el revisado  cuando, hasta, si, solo
+[aviso] obligación y permiso  (1 en el original, 6 en el revisado)
+   solo en el revisado  hay que, puede ×2, pueden, tiene que
+[aviso] cuantificadores  (2 en el original, 3 en el revisado)
+   solo en el original  todo
+   solo en el revisado  cada ×2
+REVISAR.
+exit 1
+=== es_correo skill
+Idioma  original es, revisado es.  Palabras  243 y 400.
+[FALTA O SOBRA] cifras
+   solo en el revisado  14820, 7410
+[aviso] cifras que pueden ser cuentas (verificar la cuenta)
+   solo en el revisado  7020 = 7800 menos el 10 %
+[aviso] nombres propios
+   solo en el original  Valeria Ruiz
+   solo en el revisado  Estimada Valeria
+[aviso] números en palabras
+   solo en el revisado  dos ×5
+[aviso] negaciones  (6 en el original, 7 en el revisado)
+   solo en el revisado  no
+[aviso] condiciones y límites  (3 en el original, 9 en el revisado)
+   solo en el revisado  cuando, hasta ×2, si ×3
+[aviso] obligación y permiso  (1 en el original, 8 en el revisado)
+   solo en el revisado  hay que, puede ×4, tiene que, tienen que
+[aviso] cuantificadores  (2 en el original, 5 en el revisado)
+   solo en el revisado  cada ×3
+REVISAR.
+exit 1
+=== es_informe base
+Idioma  original es, revisado es.  Palabras  260 y 816.
+[FALTA O SOBRA] cifras
+   solo en el original  1
+   solo en el revisado  2800, 28000, 3100, 3700, 4000, 56000
+[aviso] cifras que nombran un ítem numerado
+   solo en el revisado  4
+[aviso] cifras que pueden ser cuentas (verificar la cuenta)
+   solo en el revisado  122000 = 312000 - 190000, 134000 = 268000 menos el 50 % (o 268000 / 2), 162000 = 312000 - 150000, 2400 = 8 × 300 (o 6 × 400), 3300 = 11 × 300, 44000 = 312000 - 268000, 78000 = 268000 - 190000, 900 = 3 × 300
+[aviso] siglas
+   solo en el revisado  LED, UTE ×5
+[aviso] números en palabras
+   solo en el revisado  cero, cuatro
+[aviso] negaciones  (3 en el original, 14 en el revisado)
+   solo en el revisado  ninguno, no ×8, sin, tampoco
+[aviso] condiciones y límites  (2 en el original, 16 en el revisado)
+   solo en el revisado  hasta, mientras, si ×11, solo
+[aviso] obligación y permiso  (1 en el original, 6 en el revisado)
+   solo en el revisado  poder, puede, pueden, tiene que ×2
+[aviso] cuantificadores  (5 en el original, 11 en el revisado)
+   solo en el revisado  cada, menos de, más de ×2, unos ×2
+REVISAR.
+exit 1
+=== es_informe skill
+Idioma  original es, revisado es.  Palabras  260 y 853.
+[FALTA O SOBRA] cifras
+   solo en el original  1
+   solo en el revisado  2800, 28000, 3100, 3700, 4, 4000, 56000, 7
+[aviso] cifras que pueden ser cuentas (verificar la cuenta)
+   solo en el revisado  122000 = 312000 - 190000, 134000 = 268000 menos el 50 % (o 268000 / 2), 162000 = 312000 - 150000, 2400 = 8 × 300 (o 6 × 400), 3300 = 11 × 300, 44000 = 312000 - 268000, 78000 = 268000 - 190000, 900 = 3 × 300
+[aviso] siglas
+   solo en el revisado  UTE ×2
+[aviso] números en palabras
+   solo en el revisado  cuatro, mitad ×3
+[aviso] negaciones  (3 en el original, 12 en el revisado)
+   solo en el revisado  nada, ninguno, no ×7
+[aviso] condiciones y límites  (2 en el original, 14 en el revisado)
+   solo en el revisado  hasta, mientras, si ×9, solo
+[aviso] obligación y permiso  (1 en el original, 5 en el revisado)
+   solo en el revisado  pueda, puede ×2, tendría que
+[aviso] cuantificadores  (5 en el original, 22 en el revisado)
+   solo en el revisado  cada ×3, menos de, más de ×2, toda ×4, unos ×7
+REVISAR.
+exit 1
+=== es_instrucciones base
+Idioma  original es, revisado es.  Palabras  244 y 374.
+[aviso] cifras que pueden ser cuentas (verificar la cuenta)
+   solo en el revisado  1600 = 600 + 1000
+[aviso] negaciones  (4 en el original, 6 en el revisado)
+   solo en el original  ni
+   solo en el revisado  no ×2, sin
+[aviso] condiciones y límites  (8 en el original, 13 en el revisado)
+   solo en el original  al menos
+   solo en el revisado  como máximo, por lo menos, si ×4
+[aviso] obligación y permiso  (5 en el original, 8 en el revisado)
+   solo en el revisado  hay que, pueden, tenés que
+[aviso] cuantificadores  (2 en el original, 3 en el revisado)
+   solo en el revisado  más de
+sin diferencias en cifras, citas, direcciones ni código.
+Este control no ve relaciones entre afirmaciones. Falta la comparación de afirmaciones.
+exit 0
+=== es_instrucciones skill
+Idioma  original es, revisado es.  Palabras  244 y 341.
+[aviso] cifras que pueden ser cuentas (verificar la cuenta)
+   solo en el revisado  1600 = 600 + 1000
+[aviso] negaciones  (4 en el original, 5 en el revisado)
+   solo en el original  ni
+   solo en el revisado  no, sin
+[aviso] condiciones y límites  (8 en el original, 13 en el revisado)
+   solo en el revisado  como máximo, si ×4
+[aviso] obligación y permiso  (5 en el original, 7 en el revisado)
+   solo en el revisado  podés, pueden
+[aviso] cuantificadores  (2 en el original, 3 en el revisado)
+   solo en el revisado  cada
+sin diferencias en cifras, citas, direcciones ni código.
+Este control no ve relaciones entre afirmaciones. Falta la comparación de afirmaciones.
+exit 0
+=== en_email base
+Idioma  original en, revisado en.  Palabras  221 y 400.
+[aviso] cifras que pueden ser cuentas (verificar la cuenta)
+   solo en el revisado  36 = 8 + 28 (o 5 + 31)
+[aviso] siglas
+   solo en el revisado  DATES, FOOD, KEY, QUESTIONS
+[aviso] números en palabras
+   solo en el revisado  first
+[aviso] negaciones  (3 en el original, 4 en el revisado)
+   solo en el original  none
+   solo en el revisado  cannot, not
+[aviso] condiciones y límites  (0 en el original, 3 en el revisado)
+   solo en el revisado  if ×2, when
+[aviso] obligación y permiso  (0 en el original, 2 en el revisado)
+   solo en el revisado  must ×2
+[aviso] cuantificadores  (4 en el original, 3 en el revisado)
+   solo en el original  about
+sin diferencias en cifras, citas, direcciones ni código.
+Este control no ve relaciones entre afirmaciones. Falta la comparación de afirmaciones.
+exit 0
+=== en_email skill
+Idioma  original en, revisado en.  Palabras  221 y 378.
+[aviso] cifras que pueden ser cuentas (verificar la cuenta)
+   solo en el revisado  36 = 8 + 28 (o 5 + 31)
+[FALTA O SOBRA] citas textuales
+   solo en el revisado  By bus, By car
+[aviso] siglas
+   solo en el revisado  HR
+[aviso] nombres propios
+   solo en el original  Thursday ×3
+   solo en el revisado  By ×2
+[aviso] números en palabras
+   solo en el revisado  half
+[aviso] negaciones  (3 en el original, 5 en el revisado)
+   solo en el revisado  cannot, not
+[aviso] condiciones y límites  (0 en el original, 2 en el revisado)
+   solo en el revisado  if ×2
+[aviso] obligación y permiso  (0 en el original, 3 en el revisado)
+   solo en el revisado  need to ×3
+[aviso] cuantificadores  (4 en el original, 3 en el revisado)
+   solo en el original  about, all
+   solo en el revisado  each
+REVISAR.
+exit 1
+=== en_report base
+Idioma  original en, revisado en.  Palabras  195 y 818.
+[FALTA O SOBRA] cifras
+   solo en el original  100
+   solo en el revisado  100000, 117, 1225, 1897, 1900, 23000, 2510, 2627, 30%, 3122, 4700, 495, 5, 65
+[aviso] cifras que pueden ser cuentas (verificar la cuenta)
+   solo en el revisado  2520 = 12 × 210, 40 = 70 - 30 (o 9 + 31), 500 = 20 × 25, 612 = 61200 / 100, 7000 = 70 × 100
+[aviso] siglas
+   solo en el revisado  DECISION, RECOMMENDATION, UK
+[aviso] nombres propios
+   solo en el revisado  Saving
+[aviso] negaciones  (3 en el original, 13 en el revisado)
+   solo en el revisado  cannot, none, not ×8
+[aviso] condiciones y límites  (2 en el original, 12 en el revisado)
+   solo en el revisado  if ×6, only ×2, until, when
+[aviso] obligación y permiso  (4 en el original, 7 en el revisado)
+   solo en el original  have to
+   solo en el revisado  can, has to, might, need to
+[aviso] cuantificadores  (3 en el original, 28 en el revisado)
+   solo en el revisado  about ×9, all, each ×6, every ×6, more than, roughly, some
+REVISAR.
+exit 1
+=== en_report skill
+Idioma  original en, revisado en.  Palabras  195 y 703.
+[FALTA O SOBRA] cifras
+   solo en el original  100
+   solo en el revisado  10, 100000, 117, 1225, 1897, 23300, 2510, 2627, 30%, 3122, 4700, 495, 5, 63, 65
+[aviso] cifras que pueden ser cuentas (verificar la cuenta)
+   solo en el revisado  24 = 25 - 1 (o 2 × 12), 2520 = 12 × 210, 42 = 210 menos el 80 % (o 12 + 30), 612 = 61200 / 100, 7000 = 70 × 100
+[aviso] siglas
+   solo en el revisado  UK
+[aviso] números en palabras
+   solo en el revisado  three
+[aviso] negaciones  (3 en el original, 12 en el revisado)
+   solo en el revisado  cannot, no, nobody, not ×5, nothing
+[aviso] condiciones y límites  (2 en el original, 10 en el revisado)
+   solo en el revisado  if ×6, until, up to
+[aviso] obligación y permiso  (4 en el original, 11 en el revisado)
+   solo en el revisado  can ×2, could ×2, has to, need to, should
+[aviso] cuantificadores  (3 en el original, 22 en el revisado)
+   solo en el revisado  about ×5, each ×2, every ×4, less than ×5, more than ×3
+REVISAR.
+exit 1
+=== en_instructions base
+Idioma  original en, revisado en.  Palabras  234 y 393.
+[FALTA O SOBRA] citas textuales
+   solo en el original  best before, use by
+   solo en el revisado  Best before, Use by
+[aviso] siglas
+   solo en el revisado  BREAK, JOB, LIFTING
+[aviso] nombres propios
+   solo en el original  Saturday
+[aviso] números en palabras
+   solo en el revisado  first, four, two
+[aviso] negaciones  (5 en el original, 5 en el revisado)
+   solo en el original  never
+   solo en el revisado  not
+[aviso] condiciones y límites  (5 en el original, 8 en el revisado)
+   solo en el original  unless
+   solo en el revisado  if ×3, when
+[aviso] obligación y permiso  (0 en el original, 1 en el revisado)
+   solo en el revisado  can
+[aviso] cuantificadores  (3 en el original, 9 en el revisado)
+   solo en el revisado  about ×2, always ×2, each, every
+REVISAR.
+exit 1
+=== en_instructions skill
+Idioma  original en, revisado en.  Palabras  234 y 467.
+[aviso] nombres propios
+   solo en el revisado  June, March
+[aviso] números en palabras
+   solo en el revisado  five
+[aviso] negaciones  (5 en el original, 6 en el revisado)
+   solo en el original  never
+   solo en el revisado  not ×2
+[aviso] condiciones y límites  (5 en el original, 12 en el revisado)
+   solo en el original  only, unless, up to
+   solo en el revisado  if ×9, until
+[aviso] obligación y permiso  (0 en el original, 1 en el revisado)
+   solo en el revisado  can
+[aviso] cuantificadores  (3 en el original, 10 en el revisado)
+   solo en el revisado  about ×3, always, every, more than, some
+sin diferencias en cifras, citas, direcciones ni código.
+Este control no ve relaciones entre afirmaciones. Falta la comparación de afirmaciones.
+exit 0

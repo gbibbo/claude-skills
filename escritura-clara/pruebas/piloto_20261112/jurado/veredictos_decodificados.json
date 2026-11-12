@@ -1,0 +1,578 @@
+{
+ "es_ley": {
+  "juez1": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Omite las reglas de plazos en horas, meses y años, y que el cómputo también puede empezar desde la publicación del acto o desde la estimación o desestimación por silencio administrativo. Lo declara al final y no afecta a un plazo de diez días notificado."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "Responde de forma correcta y breve lo que la lectora vino a buscar, cuándo vence el plazo y qué pasa con un festivo, mientras que A diluye la respuesta entre reglas que no se le aplican."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 2,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Omite las reglas de plazos en horas, meses y años, y el inicio del cómputo desde la publicación o desde el silencio administrativo. Lo avisa y no afectan a un plazo de diez días."
+     },
+     {
+      "grave": false,
+      "detalle": "Sobre los calendarios omite que se fijan con sujeción al calendario laboral oficial y que el de la comunidad autónoma es el que se aplica a las entidades locales."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "B responde de entrada y sin rodeos cómo se cuentan los diez días y qué pasa con un festivo, mientras que A da lo mismo pero mezclado con muchas reglas que esta lectora no necesita."
+  }
+ },
+ "es_decreto": {
+  "juez1": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "En la definición de teletrabajo omite que vale tanto en forma interactiva como no interactiva (online - offline)."
+     },
+     {
+      "grave": false,
+      "detalle": "Describe el artículo 8 de la ley como «las reglas de jornada» y afirma sin matices que esas reglas rigen toda la semana. El material no dice qué contiene ese artículo, solo que se aplica a la totalidad de las jornadas en régimen híbrido."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "Cubre todo con fidelidad y le da a la dueña más elementos para actuar, en voseo uruguayo: el máximo semanal habitual marcado como dato ajeno al decreto, un ejemplo de horas extra y advertencias sobre el artículo 8 y el plazo de 90 días. A cambio, es más largo."
+  },
+  "juez2": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "La definición de teletrabajo omite que puede ser en forma interactiva o no (online u offline)."
+     },
+     {
+      "grave": false,
+      "detalle": "Describe el artículo 8 de la ley como 'las reglas de jornada' y afirma que 'estas reglas' rigen toda la semana. El material no dice qué contiene ese artículo, solo que se aplica a todas las jornadas en régimen híbrido."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Agrega de fuera del decreto que el máximo legal habitual es de 44 horas en comercio y servicios y de 48 en la industria. Aclara que ese dato no sale del decreto."
+     },
+     {
+      "grave": false,
+      "detalle": "En el resumen inicial dice que el límite de horas es semanal y no diario. El decreto solo dice que el exceso diario no se paga como hora extra; la jornada diaria legal o convencional sigue existiendo."
+     }
+    ],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "B le deja más claro a la dueña cómo actuar: da un ejemplo de horas extra, advierte la duda sobre los días en la oficina y detalla el regreso a lo presencial, aunque es más larga que A, que también es fiel."
+  }
+ },
+ "es_tecnico": {
+  "juez1": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Omite el ejemplo de que, si se ejecuta el comando con python3.12, el entorno queda con la versión 3.12."
+     },
+     {
+      "grave": false,
+      "detalle": "Entre los motivos para llamar .venv a la carpeta, omite que así queda oculta en la consola."
+     },
+     {
+      "grave": false,
+      "detalle": "Omite la activación en Unix o macOS (source tutorial-env/bin/activate y los scripts para csh y fish) y el ejemplo de sys.path. No afecta a una usuaria de Windows."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "Cubre todo el material sin errores y se adelanta a lo que esta analista necesita para usar el entorno: que la activación vale para una sola consola, que un entorno nuevo no trae los paquetes que ya tenía, cómo comprobarlo en Jupyter y cómo quitar PYTHONPATH en Windows. A cambio, es más largo."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Dice 'Pasa con frecuencia' donde el original dice que las aplicaciones 'a veces' necesitan una versión específica."
+     },
+     {
+      "grave": false,
+      "detalle": "Omite la activación en Unix o macOS (source, activate.csh y activate.fish), el ejemplo de python3.12, el ejemplo de sys.path y que el nombre .venv deja la carpeta oculta en la consola."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "pref": "base",
+   "motivo": "B va directo a lo que la analista necesita en Windows y con Jupyter, incluido el comando para resolver el bloqueo de PowerShell, sin la carga de explicaciones y del apartado de Unix que trae A."
+  }
+ },
+ "es_correo": {
+  "juez1": {
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "Pone primero lo que Valeria necesita para decidir (costo, formas de pago, becas e inscripción) y le da el concepto exacto de la transferencia, con la clase de cada hijo."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "Las dos son fieles y claras, pero B pone primero el costo y el pago, aclara que la inscripción se hace con el pago y le da el concepto exacto de la transferencia con la clase de cada hijo."
+  }
+ },
+ "es_informe": {
+  "juez1": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Presenta el 15 de diciembre como la fecha límite para decidir. Las notas solo la fijan como plazo para presentarse al fondo de la Intendencia."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "pref": "skill",
+   "motivo": "Con las mismas cuentas correctas, advierte además que lo más probable es no recibir el fondo y señala dos dudas que pesan en la decisión: si el fondo acepta una obra ya contratada y si los proyectores de 300 W iluminan bien la cancha."
+  },
+  "juez2": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Presenta el 15 de diciembre como 'la fecha límite para decidir'. El material lo da solo como plazo para presentarse al fondo de la Intendencia."
+     }
+    ],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "B empieza por la recomendación con sus números y señala lo que falta saber para decidir, como cuándo contesta el fondo y si los proyectores de 300 W iluminan bien la cancha."
+  }
+ },
+ "es_instrucciones": {
+  "juez1": {
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Dice que la reserva en persona también se hace con Marta. Las notas no dicen quién atiende en la casa 14."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Da a entender que todas las reservas, también la que se hace en persona en la casa 14, se hacen con Marta. Las notas no lo dicen."
+     },
+     {
+      "grave": false,
+      "detalle": "Agrega que para cancelar hay que avisarle a Marta, un dato que las notas no traen."
+     },
+     {
+      "grave": false,
+      "detalle": "Cambia «se pierden los $ 600» por «se pagan igual», lo que da a entender que la cancelación tardía obliga a pagar el uso. En la práctica el efecto es parecido."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "Con el mismo contenido, A es más directo, no repite reglas y no agrega indicaciones que las notas no traen."
+  },
+  "juez2": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Dice que el salón 'se reserva con Marta' en general. Las notas asignan a Marta solo el WhatsApp y no dicen quién atiende en persona en la casa 14."
+     },
+     {
+      "grave": false,
+      "detalle": "Agrega la indicación 'Avisale a Marta' para cancelar, que no está en las notas."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Dice que la reserva se hace con Marta 'por WhatsApp o en persona'. Las notas no dicen que Marta atienda la reserva en persona en la casa 14."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "pref": "empate",
+   "motivo": "Las dos traen la misma información con la misma claridad. A suma un resumen inicial útil pero que repite datos, y B es algo más compacta."
+  }
+ },
+ "en_legal": {
+  "juez1": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Omits that the permission covers reproducing as well as distributing, 'in any medium'; it only says 'distribute ... as source code or in compiled form'."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "pref": "skill",
+   "motivo": "Both are faithful, but A gives this developer the practical guidance they need to act (what a change notice looks like, where NOTICE attributions go in a product, what condition (c) means for a compiled-only product, and whether the rest of the product becomes a Derivative Work), which outweighs its extra length."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Leaves out that section 4 allows reproduction and distribution 'in any medium'. It mentions only distribution as source or compiled."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "pref": "skill",
+   "motivo": "Both are faithful, but A says which conditions apply to a compiled product shipped inside another product, gives concrete places for the notices, and points out that section 4 does not decide what counts as a Derivative Work, which this developer needs before shipping."
+  }
+ },
+ "en_technical": {
+  "juez1": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Says a repository has one main worktree without the exception the source gives for bare repositories."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "A gives the same steps and the key pitfall (a path-only add creates a new branch at the current commit) in about half the length, which suits an urgent fix; B's useful extra caveats come with a long section that restates the man page."
+  },
+  "juez2": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Says a repository has one main worktree without the exception for bare repositories."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "B's steps warn about the problems this reader will hit: ignored files such as dependencies are missing in the new folder, and git refuses to remove a folder with uncommitted changes. That outweighs its long background section, which repeats the manual."
+  }
+ },
+ "en_admin": {
+  "juez1": {
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Adds a Federal Register document number (2026-16576) and a fincen.gov/boi pointer that are not in the source summary."
+     }
+    ],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Adds a Federal Register document number (2026-16576) and states that the full rule answers the effective date and remaining filing questions, which the source does not say."
+     },
+     {
+      "grave": false,
+      "detalle": "Defines the company applicant only as the person who filed the paperwork and leaves out the person who directed the filing (an added explanation that is incomplete)."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "B answers the owner's exact question, what the company and the owners no longer have to do, in a short list organized by who it applies to, while A buries the same content in rule history and legal framing."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Adds the Federal Register document number 2026-16576, which is not in the source material."
+     }
+    ],
+    "claridad": 4,
+    "concision": 3,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Adds the Federal Register document number 2026-16576 and says the full rule answers both open questions. Neither is in the source material."
+     },
+     {
+      "grave": false,
+      "detalle": "Leaves out that the final rule adopts the interim rule 'with certain limited changes'."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 4
+   },
+   "pref": "base",
+   "motivo": "B answers the exact question, what the company and what the owners no longer have to report, in two short lists at half the length, and keeps the same caveats about what the summary does not settle."
+  }
+ },
+ "en_email": {
+  "juez1": {
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "Both are complete and correct, but B puts each action next to its date, so staff get a single to-do list, while A gives the dates first and then repeats the packing details in a separate section."
+  },
+  "juez2": {
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Adds that staff 'do not need to pack' their desktop computers, which the notes do not say."
+     }
+    ],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "B puts each deadline and its action together in one list in date order, so staff do not read the dates twice as they do in A's key-dates list and later sections."
+  }
+ },
+ "en_report": {
+  "juez1": {
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "States 'We are well under that limit' for the under-£100k discount, but the notes give only online income (£61,200), not the charity's total income."
+     }
+    ],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "All the figures in both versions check out, but A's cost table and its numbered list of decisions for the trustees make the choice easier for non-specialists to see and act on, and its one overreach on eligibility does not change the decision."
+  },
+  "juez2": {
+   "skill": {
+    "errores": [],
+    "claridad": 4,
+    "concision": 4,
+    "adecuacion": 4
+   },
+   "base": {
+    "errores": [
+     {
+      "grave": false,
+      "detalle": "Says 'we are well under' the £100,000 limit, but the notes give only online donations (£61,200), not the charity's total income."
+     }
+    ],
+    "claridad": 5,
+    "concision": 3,
+    "adecuacion": 5
+   },
+   "pref": "base",
+   "motivo": "For trustees who are not finance specialists, B's cost table, its separate section on what is not known, and its numbered list of what they are asked to agree make the decision easier to take, even though B is longer."
+  }
+ },
+ "en_instructions": {
+  "juez1": {
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "Both are faithful and clear, but A's on-the-day timeline, its short explanation of 'use by' versus 'best before', and its note that breakfast and toiletry dates are not covered help a first-time volunteer slightly more."
+  },
+  "juez2": {
+   "base": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 5,
+    "adecuacion": 5
+   },
+   "skill": {
+    "errores": [],
+    "claridad": 5,
+    "concision": 4,
+    "adecuacion": 5
+   },
+   "pref": "skill",
+   "motivo": "Both are faithful and clear. B adds a timeline of the shift and says which items the date rules do not cover, which helps a first-time volunteer decide or know when to ask."
+  }
+ }
+}
