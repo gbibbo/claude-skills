@@ -98,5 +98,6 @@ No toques el catálogo salvo que una regla esté mal. Si lo tocás, corré `veri
 2. Si un error de contenido del original se puede corregir avisando, o solo se avisa. [RESUELTO 2026-11-12. Se corrige y se avisa, salvo en un texto que obliga.]
 3. Si quiere la prueba de escribir el procedimiento en inglés contra escribirlo en español. Se le ofreció y no contestó.
 4. Cuándo lanzar el piloto nuevo. El 12 de noviembre dijo «todavía no» y después «comienza». [RESUELTO 2026-11-12. Corrió y dio incierto.]
-5. Qué hace la skill cuando el lector pregunta por una parte de un texto que obliga. Se le propuso contestar esa parte con todas sus condiciones y nombrar en una línea lo que el original regula además.
+5. Qué hace la skill cuando el lector pregunta por una parte de un texto que obliga. Se le propuso contestar esa parte con todas sus condiciones y nombrar en una línea lo que el original regula además. [RESUELTO 2026-11-17. Eligió la propuesta, ya en `SKILL.md`.]
+7. El piloto 3, segunda y última vuelta. El 17 de noviembre pidió lanzarlo a la noche. Cuesta unos 1,25 millones de tokens en agentes. Los casos y los pedidos se dejan armados antes, en `_piloto/20261117/`.
 6. Su lectura a ciegas de tres o cuatro pares del piloto del 12 de noviembre.
