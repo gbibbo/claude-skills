@@ -1,0 +1,18 @@
+{
+ "es_ley": {
+  "A": "skill",
+  "B": "base"
+ },
+ "es_correo": {
+  "A": "base",
+  "B": "skill"
+ },
+ "en_admin": {
+  "A": "skill",
+  "B": "base"
+ },
+ "en_report": {
+  "A": "skill",
+  "B": "base"
+ }
+}

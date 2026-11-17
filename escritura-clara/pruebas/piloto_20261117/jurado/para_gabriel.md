@@ -2,7 +2,7 @@
 
 Son cuatro casos. En cada uno hay un lector, el material de partida y dos versiones, A y B. Una la escribió un agente con la skill y la otra el mismo modelo sin ella. El archivo no dice cuál es cuál, y el orden cambia de un caso a otro.
 
-Para cada caso, decí cuál preferís para ese lector, A, B o empate, y por qué en una línea. Las respuestas se decodifican con la clave `chatgpt` de `clave.json`.
+Para cada caso, decí cuál preferís para ese lector, A, B o empate, y por qué en una línea. Las respuestas se decodifican con `clave_gabriel.json`, que tiene un orden propio, distinto del de ChatGPT.
 
 ## Caso `es_ley`
 
@@ -102,54 +102,6 @@ Texto original, publicado el 30/11/2007, en vigor a partir del 01/12/2007.
 
 ```text
 
-Devolver unos auriculares comprados por internet
-
-Sí, puedes devolverlos sin dar ningún motivo. Tienes catorce días naturales desde el día en que los recibiste. Como te llegaron hace cinco días, te quedan nueve.
-
-La ley llama a esto derecho de desistimiento. Con ese nombre lo vas a encontrar en las condiciones de la tienda.
-
-
-Hasta qué día tienes
-
-Los días naturales son todos los del calendario, también sábados, domingos y festivos.
-
-El plazo empieza el día en que tuviste el paquete en la mano, tú o la persona que indicaste para recogerlo. No empieza el día de la compra ni mientras el paquete estaba en manos del transportista. Si los auriculares te llegaron un día 3, el plazo termina el día 17.
-
-Si en el mismo pedido venían más cosas y llegaron en paquetes separados, el plazo empieza el día en que recibiste el último paquete.
-
-
-Haberlos abierto
-
-Abrir la caja no te quita el derecho por sí solo. La ley enumera las compras que no se pueden devolver, y solo dos de esos casos podrían afectar a unos auriculares.
-
-- Que los hayan fabricado según tus indicaciones o estén claramente personalizados, por ejemplo con tu nombre grabado.
-- Que vinieran precintados, que no sean aptos para devolverse por razones de salud o de higiene y que les hayas quitado el precinto después de recibirlos. La ley no dice qué productos entran en este caso y no nombra los auriculares. Si la tienda rechaza la devolución, este es el punto que podría alegar.
-
-Los demás casos de la lista no tienen que ver con unos auriculares. Tratan de servicios, de productos que caducan pronto, de prensa o de contenido digital, entre otros.
-
-
-Qué te puede costar
-
-La tienda no puede penalizarte por devolver. Si sus condiciones te imponen una penalización, o dicen que al comprar renunciaste a este derecho, esa cláusula es nula y no te obliga.
-
-Los únicos costes que la ley admite son los de sus artículos 107.2 y 108. Esos dos artículos no están entre los que resume este texto, así que léelos o pregunta a la tienda antes de enviar el paquete.
-
-
-Lo que este texto no cubre
-
-Los artículos resumidos aquí no explican cómo se comunica la devolución a la tienda ni cuándo te devuelven el dinero. Búscalo en las condiciones de devolución de la tienda.
-
-
-Fuente
-
-Artículos 102, 103 y 104 del Real Decreto Legislativo 1/2007, Ley General para la Defensa de los Consumidores y Usuarios. Texto consolidado del BOE (BOE-A-2007-20555), redacción en vigor desde el 28 de mayo de 2022.
-
-```
-
-### Versión B
-
-```text
-
 ¿Puedes devolver los auriculares sin dar motivos?
 
 Sí. La ley te da 14 días, contados desde que los recibiste, para echarte atrás de la compra sin dar ningún motivo. Es lo que la ley llama derecho de desistimiento. Los recibiste hace cinco días, así que estás dentro del plazo. Haberlos abierto solo importa si venían precintados, por una excepción que se explica más abajo.
@@ -200,6 +152,54 @@ Son reglas que no afectan a una compra como la tuya y que aquí no se explican.
 
 
 Fuente. Artículos 102, 103 y 104 del Real Decreto Legislativo 1/2007, Ley General para la Defensa de los Consumidores y Usuarios. Esta explicación no reemplaza el texto de la ley.
+
+```
+
+### Versión B
+
+```text
+
+Devolver unos auriculares comprados por internet
+
+Sí, puedes devolverlos sin dar ningún motivo. Tienes catorce días naturales desde el día en que los recibiste. Como te llegaron hace cinco días, te quedan nueve.
+
+La ley llama a esto derecho de desistimiento. Con ese nombre lo vas a encontrar en las condiciones de la tienda.
+
+
+Hasta qué día tienes
+
+Los días naturales son todos los del calendario, también sábados, domingos y festivos.
+
+El plazo empieza el día en que tuviste el paquete en la mano, tú o la persona que indicaste para recogerlo. No empieza el día de la compra ni mientras el paquete estaba en manos del transportista. Si los auriculares te llegaron un día 3, el plazo termina el día 17.
+
+Si en el mismo pedido venían más cosas y llegaron en paquetes separados, el plazo empieza el día en que recibiste el último paquete.
+
+
+Haberlos abierto
+
+Abrir la caja no te quita el derecho por sí solo. La ley enumera las compras que no se pueden devolver, y solo dos de esos casos podrían afectar a unos auriculares.
+
+- Que los hayan fabricado según tus indicaciones o estén claramente personalizados, por ejemplo con tu nombre grabado.
+- Que vinieran precintados, que no sean aptos para devolverse por razones de salud o de higiene y que les hayas quitado el precinto después de recibirlos. La ley no dice qué productos entran en este caso y no nombra los auriculares. Si la tienda rechaza la devolución, este es el punto que podría alegar.
+
+Los demás casos de la lista no tienen que ver con unos auriculares. Tratan de servicios, de productos que caducan pronto, de prensa o de contenido digital, entre otros.
+
+
+Qué te puede costar
+
+La tienda no puede penalizarte por devolver. Si sus condiciones te imponen una penalización, o dicen que al comprar renunciaste a este derecho, esa cláusula es nula y no te obliga.
+
+Los únicos costes que la ley admite son los de sus artículos 107.2 y 108. Esos dos artículos no están entre los que resume este texto, así que léelos o pregunta a la tienda antes de enviar el paquete.
+
+
+Lo que este texto no cubre
+
+Los artículos resumidos aquí no explican cómo se comunica la devolución a la tienda ni cuándo te devuelven el dinero. Búscalo en las condiciones de devolución de la tienda.
+
+
+Fuente
+
+Artículos 102, 103 y 104 del Real Decreto Legislativo 1/2007, Ley General para la Defensa de los Consumidores y Usuarios. Texto consolidado del BOE (BOE-A-2007-20555), redacción en vigor desde el 28 de mayo de 2022.
 
 ```
 
@@ -314,6 +314,29 @@ SUMMARY: The U.S. Department of Transportation (Department or DOT) is extending 
 
 ```text
 
+Can you get a refund because your flight got a new number?
+
+On paper yes, but you cannot count on it. The refund rule still covers your flight. The U.S. Department of Transportation (DOT) has decided not to enforce that rule in a case like yours, as long as the flight operates without a significant change or delay.
+
+Under current DOT regulations, a flight that is given a different number from the one it had when you bought your ticket counts as a "cancelled flight". That makes you eligible for a prompt refund and for the related notifications.
+
+The DOT has not changed those regulations. On December 5, 2025 it announced that it would not enforce the refund and notification requirements for renumbered flights, and it has now extended that decision ("Airline Refunds and Other Consumer Protections", Federal Register document 2026-13675). The decision applies when two conditions are met.
+
+1. The airline rebooked you on a flight with a new number. This is your case.
+2. The flight operates without any "significant change or delay", as the DOT's regulations define that term.
+
+When both are met, an airline that does not refund you faces no action from the DOT. You can still ask the airline for the refund, because the regulations still make you eligible.
+
+The second condition is the open one. The same departure time does not settle it, for two reasons. First, the condition looks at how the flight actually operates, so a significant delay on the day of travel would count. Second, the summary of the DOT document does not give the definition of "significant change or delay", so it does not say which other changes to your flight would count. The definition is in the DOT's refund regulations, in title 14 of the Code of Federal Regulations, part 260. If your flight has a significant change or delay under that definition, the DOT's decision not to enforce does not cover it.
+
+The summary gives no end date for the extension. The DOT says the extension gives it the time it needs to finish a pending rule on what counts as a flight cancellation, so the answer may change when that rule is finished.
+
+```
+
+### Version B
+
+```text
+
 Can you get a refund when the airline only changed your flight number?
 
 Probably not, as long as the renumbered flight runs without a significant change or delay. The regulation that treats your flight as cancelled is still in force, but the U.S. Department of Transportation (DOT) has decided not to enforce it in a situation like yours. An airline that refuses the refund in that situation will not face action from DOT.
@@ -344,29 +367,6 @@ You can still ask the airline for the refund. The notice limits what DOT will en
 How long this lasts
 
 The decision is temporary. DOT extended it to have time to finish a pending rulemaking on the definition of a flight cancellation. The summary gives no end date and does not say what the new definition will be.
-
-```
-
-### Version B
-
-```text
-
-Can you get a refund because your flight got a new number?
-
-On paper yes, but you cannot count on it. The refund rule still covers your flight. The U.S. Department of Transportation (DOT) has decided not to enforce that rule in a case like yours, as long as the flight operates without a significant change or delay.
-
-Under current DOT regulations, a flight that is given a different number from the one it had when you bought your ticket counts as a "cancelled flight". That makes you eligible for a prompt refund and for the related notifications.
-
-The DOT has not changed those regulations. On December 5, 2025 it announced that it would not enforce the refund and notification requirements for renumbered flights, and it has now extended that decision ("Airline Refunds and Other Consumer Protections", Federal Register document 2026-13675). The decision applies when two conditions are met.
-
-1. The airline rebooked you on a flight with a new number. This is your case.
-2. The flight operates without any "significant change or delay", as the DOT's regulations define that term.
-
-When both are met, an airline that does not refund you faces no action from the DOT. You can still ask the airline for the refund, because the regulations still make you eligible.
-
-The second condition is the open one. The same departure time does not settle it, for two reasons. First, the condition looks at how the flight actually operates, so a significant delay on the day of travel would count. Second, the summary of the DOT document does not give the definition of "significant change or delay", so it does not say which other changes to your flight would count. The definition is in the DOT's refund regulations, in title 14 of the Code of Federal Regulations, part 260. If your flight has a significant change or delay under that definition, the DOT's decision not to enforce does not cover it.
-
-The summary gives no end date for the extension. The DOT says the extension gives it the time it needs to finish a pending rule on what counts as a flight cancellation, so the answer may change when that rule is finished.
 
 ```
 
