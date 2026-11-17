@@ -1,0 +1,25 @@
+Delivery notes for en_technical
+
+Reader and degree
+- The reader is the one in the request. Degree "adaptar". The text covers the stash, switch and restore path and leaves out the rest of the manual page.
+- The text uses Markdown with code blocks, because the reader is a developer.
+
+Added, from the source
+- That `pop` on the commit you stashed from meets the "working directory must match the index" condition when you come straight back.
+- That a stash entry is not tied to a branch. It follows from "restored (potentially on top of a different commit)" and from `pop` applying "on top of the current working tree state".
+- That conflicts can appear if the branch changed after stashing. It follows from the description of `branch`.
+
+Added, from my own knowledge. Please verify
+- `git switch main` and `git switch <your-feature-branch>`. The source does not show how to change branch. `git checkout` does the same here.
+- "Match the index" explained as "no unstaged changes".
+- That without `-u` the new file stays in the working directory. The source says only that `-u` also stashes untracked files.
+- The example of a conflict caused by merging the fix into the feature branch before running `pop`.
+
+Removed
+- `apply`, `show`, `branch`, `clear`, `create`, `store`, `export`, `import` and the deprecated `save`.
+- The `push` options other than `-u` (`-m`, `-a`, `-p`, `-S`, `-k`, `-q`, pathspec), `--only-untracked`, and the syntax for older entries (`stash@{1}`, `stash@{2.hours.ago}`, `<n>`).
+- That `git stash` with no arguments equals `git stash push`.
+- One closing sentence names all of this.
+
+Mechanical check
+- It flags the commands and options listed under "Removed" as missing, and the commands of the steps as new. Both are expected.

@@ -1,0 +1,21 @@
+Delivery notes for en_notice
+
+Reader and form
+- The reader is the one in the request. British English, plain text for printing, short blocks with headings.
+
+Changes that touch the meaning
+- "This year" became "in 2026". The notice will still be on the board in January 2027. Friday 18 December and Monday 11 January 2027 fix the year as 2026.
+- "Must register" became "you need to register", the plainer form for an administrative requirement.
+
+Added. Please verify
+- "Her office is closed at weekends, so for a Monday appointment book by Friday." It follows from the office hours and the 24 hours of notice. It assumes bookings are taken only in office hours. Delete it if Priya takes calls at weekends.
+- A pointer from the registration step to the contact details at the end.
+
+What the notes do not say and residents may ask. Nothing was invented
+- Who issues the notice. It is written as "we" and has no signature.
+- Whether the porter and the chair are for every resident or only for those who register. The notice does not decide.
+- How to ask for the porter.
+- When the new lift starts running after 29 January, and what happens if the work overruns.
+
+Dates checked
+- 11 January 2027 is a Monday, 29 January 2027 is a Friday and 18 December 2026 is a Friday.

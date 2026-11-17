@@ -1,0 +1,32 @@
+Notas de entrega de es_ley
+
+Lector y grado
+- El lector es el del pedido. Se le habla de tú, en español de España.
+- Grado adaptar. El texto explica el apartado 4 del artículo 48 y no lo reemplaza, y lo dice en su último bloque.
+
+Dudas del original que el texto conserva sin resolver. Conviene que las mire Gabriel
+- El aviso de 15 días. El original dice «el ejercicio de este derecho» dentro del párrafo de las letras b) y c). No decide si el plazo vale también para las 6 semanas obligatorias. El texto pone el aviso en las 13 semanas y dice que el artículo no lo aclara para las 6 primeras.
+- «Previo acuerdo entre la empresa y la persona trabajadora». Puede aplicarse solo a la jornada parcial o a elegir entre completa y parcial. El texto repite la construcción del original.
+- Hospitalización. El original excluye del cómputo desde el alta las 6 semanas obligatorias «de la madre biológica» y no nombra las del otro progenitor, que la letra a) también hace obligatorias. El texto lo dice así y avisa que el artículo no lo aclara.
+- «Por un periodo superior a siete días». Puede aplicarse solo a los demás casos de hospitalización o también al parto prematuro con falta de peso. El texto copia la construcción con sus comas.
+
+Lo que se agregó
+- Cuentas hechas desde la fuente. 13 semanas son las 11 más las 2. Seis semanas desde mediados de marzo llegan a finales de abril. El bebé cumple seis meses a mediados de septiembre.
+- Un ejemplo de reparto de las 11 semanas.
+- La explicación de «suspensión del contrato con reserva de puesto de trabajo», tomada del título del artículo.
+- «Solo la madre biológica puede adelantar las suyas». El «solo» sale de que la letra b) da ese adelanto como excepción y se lo da a ella.
+- No hay datos de conocimiento propio sobre el contenido de la ley.
+
+Lo que la fuente no dice y el lector va a preguntar
+- Cuánto se cobra durante el permiso y cómo se solicita. El texto lo avisa en su última oración.
+- Con qué antelación se avisa de las 6 primeras semanas.
+
+Lo que se sacó
+- La familia con un solo progenitor (32 semanas, 22 y 4).
+- El apartado 5 entero, sobre adopción, guarda con fines de adopción y acogimiento, con la adopción internacional y la regla de que un mismo menor no da derecho a varios periodos.
+- El fallecimiento del hijo y el de uno de los progenitores.
+- La aclaración de que madre biológica incluye a las personas trans gestantes.
+- Todo queda nombrado en una oración del último bloque, salvo la aclaración sobre personas trans gestantes y la regla del mismo menor.
+
+Control mecánico
+- Marca como faltantes «45.1» y «treinta y dos», que son de lo sacado. Los avisos de «salvo» y «en caso de» corresponden a los párrafos de fallecimiento, también sacados.

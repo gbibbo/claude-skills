@@ -1,0 +1,84 @@
+Setting unfinished work aside with git stash
+
+git stash saves your uncommitted changes and resets your working directory to the last commit. You can then switch branches without committing anything, and bring the changes back later with one command.
+
+For your situation the whole sequence is this. Replace my-feature with the name of your branch.
+
+    git stash push -u -m "feature half done"
+    git switch main
+    (fix the bug and commit it as usual)
+    git switch my-feature
+    git stash pop
+
+The steps below explain each command and what to check.
+
+
+1. Stash your work
+
+    git stash push -u -m "feature half done"
+
+This saves the edits to your two files and your new file in a stash entry, then removes them from the working directory.
+
+The -u option (short for --include-untracked) matters in your case. Without it, git stash only takes changes to files git already tracks, and your new file would be left sitting in the working directory. With -u the new file is stashed too and disappears from the working directory until you restore it.
+
+The -m message is optional. It labels the entry so you can recognise it later. Without it the entry is labelled "WIP on my-feature ...".
+
+To check that it worked, run git status, which should show nothing to commit, and then:
+
+    git stash list
+
+You should see one line like this:
+
+    stash@{0}: On my-feature: feature half done
+
+stash@{0} is the name of the most recent entry. If you stash again, the new entry becomes stash@{0} and this one becomes stash@{1}.
+
+
+2. Switch to main and fix the bug
+
+    git switch main
+
+Work and commit as usual. Nothing you do here touches the stash entry.
+
+
+3. Go back and restore your work
+
+    git switch my-feature
+    git stash pop
+
+pop applies the most recent stash entry to your working directory and removes it from the stash list. Your two edited files are back as you left them, and the new file is back as an untracked file.
+
+Switch to your feature branch before you run pop. A stash entry is not tied to the branch it came from, so pop applies it to whichever branch you are on.
+
+If you had staged some of the changes with git add and want them staged again, use this instead:
+
+    git stash pop --index
+
+
+If something does not go as planned
+
+Nothing changes on your feature branch between the stash and the pop, so the pop should apply cleanly. If the branch does change in between, for example because you merge the bug fix into it, these are the cases to know.
+
+pop reports conflicts. Your work is not lost. When pop hits a conflict it leaves the entry in the stash list. Resolve the conflicts by hand, then remove the entry yourself:
+
+    git stash drop
+
+The conflicts are too messy to resolve. Put the stash on a branch of its own:
+
+    git stash branch my-feature-wip
+
+This creates a new branch starting from the commit you were on when you stashed, applies the stash there and drops the entry. Because the starting point is the same commit, it applies without conflicts.
+
+You want to look before you restore. git stash show lists the files changed in the entry. Add -p to see the full diff, and -u to include the untracked file:
+
+    git stash show -p -u
+
+You want a safety net. git stash apply restores the changes like pop but keeps the entry in the list. When you are happy with the result, remove it with git stash drop.
+
+
+Two things to avoid
+
+- git stash clear deletes every stash entry, and you may not be able to recover them. To remove a single entry, use git stash drop.
+- git stash save appears in older tutorials. It is deprecated. Use git stash push.
+
+A shortcut. git stash with no subcommand is the same as git stash push, so git stash -u also works for step 1.

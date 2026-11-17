@@ -1,0 +1,49 @@
+# Set unfinished work aside with git stash and get it back
+
+`git stash` saves your uncommitted changes in a stash entry and reverts your working directory to match the last commit (`HEAD`). With a clean working directory you can switch to `main`, fix the bug, and restore your changes when you come back. You need two stash commands, one before you switch and one after you return.
+
+## 1. Stash your work, including the new file
+
+Run this on your feature branch.
+
+```
+git stash push -u
+```
+
+The `-u` option (short for `--include-untracked`) is what saves your new file. Without it, `git stash` saves only your changes to files that git already tracks, and the new file stays where it is.
+
+After the command, your two edited files are back to their last committed state and the new file is gone from the working directory. All three are in the stash entry. To check, run `git stash list`. It shows the entry as `stash@{0}`, described as "WIP on" followed by your branch name.
+
+## 2. Switch to main and fix the bug
+
+```
+git switch main
+```
+
+Fix the bug and commit it as you normally would.
+
+## 3. Go back and restore your work
+
+```
+git switch <your-feature-branch>
+git stash pop
+```
+
+`git stash pop` applies the latest stash entry to your working directory and removes the entry from the stash list. Your two edits and the new file are back, uncommitted, as you left them.
+
+Two conditions apply.
+
+- Check that you are on the feature branch first. A stash entry is not tied to a branch, and `pop` applies it on top of whatever you have checked out.
+- `pop` requires the working directory to match the index, which means no unstaged changes. If you come straight back after committing the fix, that is already the case.
+
+If you had staged part of the work with `git add` before stashing and want it staged again, run `git stash pop --index`. It tries to restore the index as well as the working directory, and it can fail when there are conflicts.
+
+## If pop reports conflicts
+
+Conflicts can happen if the feature branch changed after you stashed, for example because you merged the fix into it before running `pop`. In that case git does not remove the entry from the stash list. Resolve the conflicts by hand, then remove the entry yourself.
+
+```
+git stash drop
+```
+
+The manual page also describes other subcommands (`apply`, `show`, `branch`, `clear`, `create`, `store`, `export`, `import` and the deprecated `save`), more options for `push`, and how to name older stash entries, none of which this task needs.

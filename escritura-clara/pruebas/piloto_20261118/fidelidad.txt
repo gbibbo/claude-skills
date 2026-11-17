@@ -1,0 +1,176 @@
+=== es_ley base
+Idioma  original es, revisado es.  Palabras  1031 y 555.
+[FALTA O SOBRA] cifras
+   solo en el original  45.1
+   solo en el revisado  2015
+[FALTA O SOBRA] citas textuales
+   solo en el revisado  suspensión del contrato con reserva de puesto de trabajo
+[aviso] siglas
+   solo en el revisado  BOE, SEMANAS
+[aviso] nombres propios
+   solo en el revisado  Real Decreto Legislativo, Seguridad Social, Trabajadores
+[aviso] números en palabras
+   solo en el original  treinta ×2
+   solo en el revisado  once ×2, seis
+[aviso] negaciones  (6 en el original, 11 en el revisado)
+   solo en el original  ningún, sin ×2
+   solo en el revisado  ni ×2, no ×5, tampoco
+[aviso] condiciones y límites  (12 en el original, 13 en el revisado)
+   solo en el original  cuando ×2, en caso de ×2, salvo ×2
+   solo en el revisado  al menos, si ×5, solo
+[aviso] obligación y permiso  (27 en el original, 19 en el revisado)
+   solo en el original  deba, deberá ×2, deberán, debidamente ×2, obligatoria ×3, obligatorio ×2, podrá ×7, podrán ×6, pueda ×2
+   solo en el revisado  corresponden, obligatorias ×5, podéis, puede ×3, pueden ×2, puedes ×2, tiene que ×3, tienes que
+[aviso] cuantificadores  (5 en el original, 5 en el revisado)
+   solo en el original  cada ×3
+   solo en el revisado  más de, siempre, todas
+REVISAR.
+
+=== es_ley skill
+Idioma  original es, revisado es.  Palabras  1031 y 556.
+[FALTA O SOBRA] cifras
+   solo en el original  45.1
+[aviso] nombres propios
+   solo en el revisado  Estatuto, Trabajadores
+[aviso] números en palabras
+   solo en el original  treinta ×2
+[aviso] negaciones  (6 en el original, 9 en el revisado)
+   solo en el original  ningún, sin ×2
+   solo en el revisado  ni, ninguno ×2, no ×3
+[aviso] condiciones y límites  (12 en el original, 16 en el revisado)
+   solo en el original  cuando ×2, en caso de ×2, hasta, salvo ×2
+   solo en el revisado  al menos, si ×8, solo ×2
+[aviso] obligación y permiso  (27 en el original, 19 en el revisado)
+   solo en el original  deba, deberá ×2, deberán, debidamente ×2, obligatoria ×2, obligatorio ×2, podrá ×7, podrán ×6, pueda ×2
+   solo en el revisado  corresponden, obligatorias ×2, podéis, puede ×5, pueden ×2, puedes ×3, tiene que ×2, tienes que
+[aviso] cuantificadores  (5 en el original, 3 en el revisado)
+   solo en el original  cada ×4
+   solo en el revisado  más de, todas
+REVISAR.
+
+=== en_technical base
+Idioma  original en, revisado en.  Palabras  1119 y 660.
+[FALTA O SOBRA] cifras
+   solo en el original  6, 9
+[FALTA O SOBRA] citas textuales
+   solo en el original  WIP on '<branchname>' ...
+   solo en el revisado  WIP on my-feature ..., feature half done
+[FALTA O SOBRA] direcciones y código
+   solo en el original  `--all`, `--no-include-untracked`, `--only-untracked`, `-a`, `<n>`, `<stash>`, `HEAD`, `apply [--index] [-q | --quiet] [<stash>]`, `branch <branchname> [<stash>]`, `drop [-q | --quiet] [<stash>]`, `export ( --print | --to-ref <ref> ) [<stash>...]`, `export`, `git clean`, `git stash show -p stash@{1}`, `import <commit>`, `import`, `list [<log-options>]`, `pop [--index] [-q | --quiet] [<stash>]`, `push [-p | --patch] [-S | --staged] [-k | --[no-]keep-index] [-u | --include-untracked] [ -a | --all] [-q | --quiet] [(-m|--message) <message>] [--pathspec-from-file=<file> [--pathspec-file-nul]] [--] [<pathspec>...]`, `refs/stash`, `save [-p | --patch] [-S | --staged] [-k | --[no-]keep-index] [-u | --include-untracked] [-a | --all] [-q | --quiet] [<message>]`, `show [-u | --include-untracked | --only-untracked] [<diff-options>] [<stash>]`, `stash create`, `stash.showIncludeUntracked`, `stash.showPatch`, `stash.showStat`, `stash@{2.hours.ago}`, `stash@{<n>}`, `stash@{<revision>}`, `stash@{<revision>}`, it then drops the _<stash>_., format known to 'git diff' (e.g., `git stash show -p stash@{1}`, listed with its name (e.g. `stash@{0}` is the latest entry, `stash@{1}` is, return its object name, without storing it anywhere in the ref
+   solo en el revisado  (fix the bug and commit it as usual), git stash branch my-feature-wip, git stash pop, git stash pop --index, git stash push -u -m "feature half done", git stash show -p -u, git switch main, git switch my-feature, stash@{0}: On my-feature: feature half done
+[aviso] siglas
+   solo en el original  COMMANDS, DESCRIPTION, EXAMPLES, HEAD, OPTIONS, WIP
+[aviso] nombres propios
+   solo en el original  Stash
+[aviso] números en palabras
+   solo en el original  double, second
+   solo en el revisado  half ×3, two ×3
+[aviso] negaciones  (12 en el original, 12 en el revisado)
+   solo en el original  cannot, no ×2, none, not
+   solo en el revisado  nothing ×3, without ×2
+[aviso] condiciones y límites  (17 en el original, 9 en el revisado)
+   solo en el original  only ×5, when ×4
+   solo en el revisado  until
+[aviso] obligación y permiso  (16 en el original, 6 en el revisado)
+   solo en el original  allowed, can ×7, may ×2, must ×2, need to
+   solo en el revisado  should ×3
+[aviso] cuantificadores  (8 en el original, 5 en el revisado)
+   solo en el original  all ×5
+   solo en el revisado  every, some
+REVISAR.
+
+=== en_technical skill
+Idioma  original en, revisado en.  Palabras  1119 y 447.
+[FALTA O SOBRA] cifras
+   solo en el original  0, 6, 9
+[FALTA O SOBRA] citas textuales
+   solo en el original  WIP on '<branchname>' ...
+[FALTA O SOBRA] direcciones y código
+   solo en el original  `--all`, `--no-include-untracked`, `--only-untracked`, `-a`, `<n>`, `<stash>`, `apply [--index] [-q | --quiet] [<stash>]`, `branch <branchname> [<stash>]`, `drop [-q | --quiet] [<stash>]`, `export ( --print | --to-ref <ref> ) [<stash>...]`, `git clean`, `git stash apply`, `git stash show -p stash@{1}`, `git stash show`, `import <commit>`, `list [<log-options>]`, `pop [--index] [-q | --quiet] [<stash>]`, `push [-p | --patch] [-S | --staged] [-k | --[no-]keep-index] [-u | --include-untracked] [ -a | --all] [-q | --quiet] [(-m|--message) <message>] [--pathspec-from-file=<file> [--pathspec-file-nul]] [--] [<pathspec>...]`, `refs/stash`, `save [-p | --patch] [-S | --staged] [-k | --[no-]keep-index] [-u | --include-untracked] [-a | --all] [-q | --quiet] [<message>]`, `show [-u | --include-untracked | --only-untracked] [<diff-options>] [<stash>]`, `stash create`, `stash.showIncludeUntracked`, `stash.showPatch`, `stash.showStat`, `stash@{1}`, `stash@{2.hours.ago}`, `stash@{<n>}`, `stash@{<revision>}`, `stash@{<revision>}`, it then drops the _<stash>_., format known to 'git diff' (e.g., `git stash show -p stash@{1}`, listed with its name (e.g. `stash@{0}` is the latest entry, `stash@{1}` is, return its object name, without storing it anywhere in the ref
+   solo en el revisado  `git add`, `git stash pop --index`, `git stash pop`, `main`, git stash pop, git stash push -u, git switch <your-feature-branch>, git switch main
+[aviso] siglas
+   solo en el original  COMMANDS, DESCRIPTION, EXAMPLES, HEAD, OPTIONS, WIP
+[aviso] nombres propios
+   solo en el original  Stash
+[aviso] números en palabras
+   solo en el original  double, first, second
+   solo en el revisado  three, two ×4
+[aviso] negaciones  (12 en el original, 5 en el revisado)
+   solo en el original  cannot, no ×2, not ×3, without
+[aviso] condiciones y límites  (17 en el original, 7 en el revisado)
+   solo en el original  only ×5, when ×5
+[aviso] obligación y permiso  (16 en el original, 3 en el revisado)
+   solo en el original  allowed, can ×6, may ×3, must ×2, need to
+[aviso] cuantificadores  (8 en el original, 1 en el revisado)
+   solo en el original  all ×4, each, most ×2
+REVISAR.
+
+=== es_correo base
+Idioma  original es, revisado es.  Palabras  177 y 216.
+[aviso] nombres propios
+   solo en el original  Escuela
+[aviso] números en palabras
+   solo en el revisado  dos ×2
+[aviso] negaciones  (3 en el original, 3 en el revisado)
+   solo en el original  nadie
+   solo en el revisado  ningún
+[aviso] condiciones y límites  (3 en el original, 4 en el revisado)
+   solo en el revisado  hasta
+[aviso] obligación y permiso  (3 en el original, 4 en el revisado)
+   solo en el original  hay que
+   solo en el revisado  pueda, tienen que
+[aviso] cuantificadores  (1 en el original, 1 en el revisado)
+   solo en el original  cada
+   solo en el revisado  muchas
+sin diferencias en cifras, citas, direcciones ni código.
+Este control no ve relaciones entre afirmaciones. Falta la comparación de afirmaciones.
+
+=== es_correo skill
+Idioma  original es, revisado es.  Palabras  177 y 203.
+[aviso] nombres propios
+   solo en el revisado  Alguien
+[aviso] números en palabras
+   solo en el revisado  dos
+[aviso] condiciones y límites  (3 en el original, 4 en el revisado)
+   solo en el revisado  hasta
+[aviso] obligación y permiso  (3 en el original, 5 en el revisado)
+   solo en el original  hay que
+   solo en el revisado  pueda, puede, tienen que
+sin diferencias en cifras, citas, direcciones ni código.
+Este control no ve relaciones entre afirmaciones. Falta la comparación de afirmaciones.
+
+=== en_notice base
+Idioma  original en, revisado en.  Palabras  205 y 278.
+[aviso] siglas
+   solo en el revisado  COST, COURT, DELIVERIES, HARBOUR, NOISE, QUESTIONS
+[aviso] nombres propios
+   solo en el original  Harbour Court
+   solo en el revisado  Building Manager
+[aviso] negaciones  (3 en el original, 4 en el revisado)
+   solo en el revisado  not
+[aviso] condiciones y límites  (2 en el original, 4 en el revisado)
+   solo en el revisado  if ×2
+[aviso] obligación y permiso  (3 en el original, 1 en el revisado)
+   solo en el original  must, should
+[aviso] cuantificadores  (3 en el original, 2 en el revisado)
+   solo en el original  about
+sin diferencias en cifras, citas, direcciones ni código.
+Este control no ve relaciones entre afirmaciones. Falta la comparación de afirmaciones.
+
+=== en_notice skill
+Idioma  original en, revisado en.  Palabras  205 y 288.
+[FALTA O SOBRA] cifras
+   solo en el revisado  2026
+[aviso] números en palabras
+   solo en el revisado  two
+[aviso] negaciones  (3 en el original, 4 en el revisado)
+   solo en el revisado  no
+[aviso] condiciones y límites  (2 en el original, 4 en el revisado)
+   solo en el revisado  if ×2
+[aviso] obligación y permiso  (3 en el original, 5 en el revisado)
+   solo en el original  can, must
+   solo en el revisado  may, need to ×3
+[aviso] cuantificadores  (3 en el original, 1 en el revisado)
+   solo en el original  about, all
+REVISAR.
+
