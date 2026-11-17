@@ -1,0 +1,32 @@
+[
+ {
+  "id": "es_ley",
+  "idioma": "es",
+  "modo": "revisar",
+  "tipo": "ley",
+  "lector": "un trabajador de una empresa de Valencia que va a ser padre a mediados de marzo. La madre del bebé también trabaja. Quiere saber cuántas semanas de permiso le corresponden a él, cuáles tiene que tomar sí o sí después del nacimiento y si puede guardarse algunas para cuando el bebé tenga unos meses. No es abogado.",
+  "origen": "Real Decreto Legislativo 2/2015 (España), Estatuto de los Trabajadores, artículo 48, apartados 4 y 5, texto consolidado del BOE (BOE-A-2015-11430)."
+ },
+ {
+  "id": "en_technical",
+  "idioma": "en",
+  "modo": "revisar",
+  "tipo": "tecnico",
+  "lector": "a developer who has used git for a year but never git stash. They are halfway through a change on a feature branch that edits two files and adds a new file that git does not track yet. They must switch to main now to fix an urgent bug, without committing the unfinished work, and then get it back.",
+  "origen": "git-stash manual page, DESCRIPTION, COMMANDS and part of OPTIONS (Git for Windows documentation, AsciiDoc source)."
+ },
+ {
+  "id": "es_correo",
+  "idioma": "es",
+  "modo": "redactar",
+  "tipo": "correo",
+  "lector": "las familias de los 28 alumnos de 4.º A de una escuela pública de Montevideo, de todas las edades y niveles de estudio."
+ },
+ {
+  "id": "en_notice",
+  "idioma": "en",
+  "modo": "redactar",
+  "tipo": "aviso",
+  "lector": "all residents of Harbour Court, a block of 40 flats on six floors, some of them elderly, who will find the notice in their letterbox and on the board in the entrance hall."
+ }
+]
