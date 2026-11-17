@@ -1,207 +1,23 @@
 # Lectura a ciegas del piloto 3
 
-Son cuatro casos. En cada uno hay un lector, el material de partida y dos versiones, A y B. Una la escribió un agente con la skill y la otra el mismo modelo sin ella. El archivo no dice cuál es cuál, y el orden cambia de un caso a otro.
+Son cuatro casos. En cada uno hay un lector, un material de partida (unas notas o un texto original) y dos versiones, A y B. Una la escribió un agente con la skill y la otra el mismo modelo sin ella. El archivo no dice cuál es cuál, y el orden cambia de un caso a otro.
 
-Para cada caso, decí cuál preferís para ese lector, A, B o empate, y por qué en una línea. Las respuestas se decodifican con `clave_gabriel.json`, que tiene un orden propio, distinto del de ChatGPT.
+## Cómo leer cada caso
 
-## Caso `es_ley`
+1. Leé primero quién es el lector y qué quiere. Leé las dos versiones como si fueras esa persona.
+2. Después mirá el material de partida, para ver si alguna versión dice algo que el material no dice o calla algo que ese lector necesita.
 
-**Lector.** una persona que compró unos auriculares por internet a una tienda con sede en España, los recibió hace cinco días, los abrió y no le gustan. Quiere saber si los puede devolver sin dar motivos y hasta qué día tiene. No es abogada.
+## Qué valorar, en este orden
 
-### Material de partida (texto original)
+1. Si le contesta lo que vino a buscar y le alcanza para actuar.
+2. Si es correcta. Un dato cambiado o inventado pesa más que cualquier problema de estilo.
+3. Si se entiende en una sola lectura, sin volver atrás.
+4. Si le sobra algo. Un texto no es mejor por ser más corto ni por ser más completo.
+5. Cómo suena. Lo que a vos te molestaría leer cuenta.
 
-```text
+## Qué anotar
 
-Artículo 102. Derecho de desistimiento.
-
-1. Salvo las excepciones previstas en el artículo 103, el consumidor o usuario tendrá derecho a desistir del contrato durante un periodo de catorce días naturales sin indicar el motivo y sin incurrir en ningún coste distinto de los previstos en los artículos 107.2 y 108.
-
-En el caso de los contratos celebrados en el contexto de visitas no solicitadas efectuadas por el empresario en el domicilio del consumidor o usuario o de excursiones organizadas por el empresario con el objetivo o efecto de promocionar o vender bienes o servicios, el plazo de desistimiento se amplía a treinta días naturales.
-
-2. Serán nulas de pleno derecho las cláusulas que impongan al consumidor y usuario una penalización por el ejercicio de su derecho de desistimiento o la renuncia al mismo.
-
-Seleccionar redacción:
-
-Última actualización, publicada el 03/11/2021, en vigor a partir del 28/05/2022.
-
-Modificación publicada el 28/03/2014, en vigor a partir del 29/03/2014.
-
-Texto original, publicado el 30/11/2007, en vigor a partir del 01/12/2007.
-
-Artículo 103. Excepciones al derecho de desistimiento.
-
-El derecho de desistimiento no será aplicable a los contratos que se refieran a:
-
-a) La prestación de servicios, una vez que el servicio haya sido completamente ejecutado, y si el contrato impone al consumidor o usuario una obligación de pago, cuando la ejecución haya comenzado, con previo consentimiento expreso del consumidor o usuario y con el conocimiento por su parte de que, una vez que el empresario haya ejecutado íntegramente el contrato, habrá perdido su derecho de desistimiento.
-
-b) El suministro de bienes o la prestación de servicios cuyo precio dependa de fluctuaciones del mercado financiero que el empresario no pueda controlar y que puedan producirse durante el periodo de desistimiento.
-
-c) El suministro de bienes confeccionados conforme a las especificaciones del consumidor y usuario o claramente personalizados.
-
-d) El suministro de bienes que puedan deteriorarse o caducar con rapidez.
-
-e) El suministro de bienes precintados que no sean aptos para ser devueltos por razones de protección de la salud o de higiene y que hayan sido desprecintados tras la entrega.
-
-f) El suministro de bienes que después de su entrega y teniendo en cuenta su naturaleza se hayan mezclado de forma indisociable con otros bienes.
-
-g) El suministro de bebidas alcohólicas cuyo precio haya sido acordado en el momento de celebrar el contrato de venta y que no puedan ser entregadas antes de 30 días, y cuyo valor real dependa de fluctuaciones del mercado que el empresario no pueda controlar.
-
-h) Los contratos en los que el consumidor y usuario haya solicitado específicamente al empresario que le visite para efectuar operaciones de reparación o mantenimiento urgente; si, en esa visita, el empresario presta servicios adicionales a los solicitados específicamente por el consumidor o suministra bienes distintos de las piezas de recambio utilizadas necesariamente para efectuar las operaciones de mantenimiento o reparación, el derecho de desistimiento debe aplicarse a dichos servicios o bienes adicionales.
-
-i) El suministro de grabaciones sonoras o de vídeo precintadas o de programas informáticos precintados que hayan sido desprecintados por el consumidor y usuario después de la entrega.
-
-j) El suministro de prensa diaria, publicaciones periódicas o revistas, con la excepción de los contratos de suscripción para el suministro de tales publicaciones.
-
-k) Los contratos celebrados mediante subastas públicas.
-
-l) El suministro de servicios de alojamiento para fines distintos del de servir de vivienda, transporte de bienes, alquiler de vehículos, comida o servicios relacionados con actividades de esparcimiento, si los contratos prevén una fecha o un periodo de ejecución específicos.
-
-m) El suministro de contenido digital que no se preste en un soporte material cuando la ejecución haya comenzado y, si el contrato impone al consumidor o usuario una obligación de pago, cuando se den las siguientes condiciones:
-
-1.º El consumidor o usuario haya otorgado su consentimiento previo para iniciar la ejecución durante el plazo del derecho de desistimiento.
-
-2.º El consumidor o usuario haya expresado su conocimiento de que, en consecuencia, pierde su derecho de desistimiento; y
-
-3.º El empresario haya proporcionado una confirmación con arreglo al artículo 98.7 o al artículo 99.2.
-
-Seleccionar redacción:
-
-Última actualización, publicada el 03/11/2021, en vigor a partir del 28/05/2022.
-
-Modificación publicada el 28/03/2014, en vigor a partir del 29/03/2014.
-
-Texto original, publicado el 30/11/2007, en vigor a partir del 01/12/2007.
-
-Artículo 104. Plazo para el ejercicio del derecho de desistimiento.
-
-Sin perjuicio de lo dispuesto en el artículo 105, el plazo de desistimiento concluirá a los catorce días naturales o, en su caso, a los treinta días naturales, contados a partir de:
-
-a) El día de la celebración del contrato, en el caso de los contratos de servicios.
-
-b) El día que el consumidor y usuario o un tercero por él indicado, distinto del transportista, adquiera la posesión material de los bienes solicitados, en el caso de los contratos de venta, o bien:
-
-1.º En caso de entrega de múltiples bienes encargados por el consumidor o usuario en el mismo pedido y entregados por separado, el día que el consumidor o usuario o un tercero por él indicado, distinto del transportista, adquiera la posesión material del último de los bienes.
-
-2.º En caso de entrega de un bien compuesto por múltiples componentes o piezas, el día que el consumidor o usuario o un tercero por él indicado, distinto del transportista, adquiera la posesión material del último componente o pieza.
-
-3.º En caso de contratos para la entrega periódica de bienes durante un plazo determinado, el día que el consumidor o usuario o un tercero por él indicado, distinto del transportista, adquiera la posesión material del primero de esos bienes.
-
-c) En el caso de los contratos para el suministro de agua, gas o electricidad –cuando no estén envasados para la venta en un volumen delimitado o en cantidades determinadas–, o de calefacción mediante sistemas urbanos o de contenido digital que no se preste en un soporte material, el día en que se celebre el contrato.
-
-Seleccionar redacción:
-
-Última actualización, publicada el 03/11/2021, en vigor a partir del 28/05/2022.
-
-Modificación publicada el 28/03/2014, en vigor a partir del 29/03/2014.
-
-Texto original, publicado el 30/11/2007, en vigor a partir del 01/12/2007.
-
-```
-
-### Versión A
-
-```text
-
-¿Puedes devolver los auriculares sin dar motivos?
-
-Sí. La ley te da 14 días, contados desde que los recibiste, para echarte atrás de la compra sin dar ningún motivo. Es lo que la ley llama derecho de desistimiento. Los recibiste hace cinco días, así que estás dentro del plazo. Haberlos abierto solo importa si venían precintados, por una excepción que se explica más abajo.
-
-
-Hasta qué día tienes
-
-Los 14 días son naturales. Cuentan todos los del calendario, también los sábados, los domingos y los festivos. Se cuentan a partir del día en que recibiste los auriculares tú, o la persona que indicaste para recogerlos. El transportista no cuenta como esa persona.
-
-Estos artículos no aclaran si el día de la entrega es ya el primero de los 14 o si se empieza a contar al día siguiente. Por eso hay dos fechas posibles, con un día de diferencia. Si te llegaron un día 3, el plazo acaba el día 16 con la primera cuenta y el día 17 con la segunda. Guíate por la más temprana y no corres riesgo. Como te llegaron hace cinco días, esa fecha segura es dentro de ocho días.
-
-Si en el mismo pedido compraste otros productos y llegaron por separado, el plazo se cuenta desde el día en que recibiste el último. Si un producto llega en varias piezas, se cuenta desde el día en que recibiste la última pieza.
-
-El artículo 104 fija este plazo con una salvedad, lo que dispone el artículo 105 de la misma ley. Ese artículo no está entre los que aquí se explican. Trata el caso en que la tienda no informó del derecho de desistimiento.
-
-
-Cuándo no podrías devolverlos
-
-La ley tiene excepciones. Dos pueden afectar a unos auriculares.
-
-1. Productos precintados. No hay derecho de desistimiento sobre un producto precintado que no se puede devolver por razones de higiene o de protección de la salud, si se le quitó el precinto después de la entrega. Un precinto es un cierre que hay que romper para abrir el producto.
-
-   - Si tus auriculares no traían precinto, esta excepción no te afecta, aunque hayas abierto la caja.
-   - Si lo traían y lo rompiste, la tienda podría negarse a la devolución por este motivo. La ley no dice qué productos no se pueden devolver por higiene, ni nombra los auriculares. En ese caso estos artículos no alcanzan para saber quién tiene razón, y puedes consultarlo en una oficina de consumo.
-
-2. Productos a medida. Tampoco hay derecho de desistimiento sobre un producto hecho según tus indicaciones o claramente personalizado. Sería el caso de unos auriculares con un grabado que encargaste.
-
-
-Qué te puede costar
-
-Los únicos costes que te pueden tocar por desistir son los que prevén los artículos 107.2 y 108 de la misma ley. Esos artículos tampoco están aquí. Tratan de los gastos de envío y de lo que pasa cuando el producto pierde valor por el uso, así que conviene que los leas antes de enviar el paquete.
-
-Si las condiciones de la tienda te imponen una penalización por desistir, o te hacen renunciar a este derecho, esa cláusula es nula. Es como si no estuviera escrita.
-
-
-Lo que estos artículos no dicen
-
-No explican qué hay que hacer exactamente antes de que acabe el plazo, si basta con avisar a la tienda o si el paquete tiene que estar ya enviado. Lo regulan otros artículos de la misma ley. Lo prudente es avisar a la tienda por escrito cuanto antes, sin esperar al último día, y guardar una copia del aviso.
-
-
-Lo que estos artículos regulan además
-
-Son reglas que no afectan a una compra como la tuya y que aquí no se explican.
-
-- Un plazo de 30 días naturales para las ventas hechas en visitas a domicilio que el cliente no pidió o en excursiones organizadas por el vendedor.
-- Desde cuándo se cuenta el plazo en los servicios, en las entregas periódicas, en los suministros de agua, gas, electricidad y calefacción y en el contenido digital.
-- Las demás excepciones. Se refieren a servicios ya prestados, productos con precio ligado a los mercados financieros, productos que caducan pronto o que se mezclaron con otros, ciertas bebidas alcohólicas, reparaciones urgentes a domicilio, grabaciones y programas informáticos precintados, prensa, subastas públicas, servicios de alojamiento, transporte, alquiler de vehículos, comida y ocio con fecha fijada, y contenido digital.
-
-
-Fuente. Artículos 102, 103 y 104 del Real Decreto Legislativo 1/2007, Ley General para la Defensa de los Consumidores y Usuarios. Esta explicación no reemplaza el texto de la ley.
-
-```
-
-### Versión B
-
-```text
-
-Devolver unos auriculares comprados por internet
-
-Sí, puedes devolverlos sin dar ningún motivo. Tienes catorce días naturales desde el día en que los recibiste. Como te llegaron hace cinco días, te quedan nueve.
-
-La ley llama a esto derecho de desistimiento. Con ese nombre lo vas a encontrar en las condiciones de la tienda.
-
-
-Hasta qué día tienes
-
-Los días naturales son todos los del calendario, también sábados, domingos y festivos.
-
-El plazo empieza el día en que tuviste el paquete en la mano, tú o la persona que indicaste para recogerlo. No empieza el día de la compra ni mientras el paquete estaba en manos del transportista. Si los auriculares te llegaron un día 3, el plazo termina el día 17.
-
-Si en el mismo pedido venían más cosas y llegaron en paquetes separados, el plazo empieza el día en que recibiste el último paquete.
-
-
-Haberlos abierto
-
-Abrir la caja no te quita el derecho por sí solo. La ley enumera las compras que no se pueden devolver, y solo dos de esos casos podrían afectar a unos auriculares.
-
-- Que los hayan fabricado según tus indicaciones o estén claramente personalizados, por ejemplo con tu nombre grabado.
-- Que vinieran precintados, que no sean aptos para devolverse por razones de salud o de higiene y que les hayas quitado el precinto después de recibirlos. La ley no dice qué productos entran en este caso y no nombra los auriculares. Si la tienda rechaza la devolución, este es el punto que podría alegar.
-
-Los demás casos de la lista no tienen que ver con unos auriculares. Tratan de servicios, de productos que caducan pronto, de prensa o de contenido digital, entre otros.
-
-
-Qué te puede costar
-
-La tienda no puede penalizarte por devolver. Si sus condiciones te imponen una penalización, o dicen que al comprar renunciaste a este derecho, esa cláusula es nula y no te obliga.
-
-Los únicos costes que la ley admite son los de sus artículos 107.2 y 108. Esos dos artículos no están entre los que resume este texto, así que léelos o pregunta a la tienda antes de enviar el paquete.
-
-
-Lo que este texto no cubre
-
-Los artículos resumidos aquí no explican cómo se comunica la devolución a la tienda ni cuándo te devuelven el dinero. Búscalo en las condiciones de devolución de la tienda.
-
-
-Fuente
-
-Artículos 102, 103 y 104 del Real Decreto Legislativo 1/2007, Ley General para la Defensa de los Consumidores y Usuarios. Texto consolidado del BOE (BOE-A-2007-20555), redacción en vigor desde el 28 de mayo de 2022.
-
-```
+Para cada caso, A, B o empate, y el motivo en una línea. Si ves un error, anotalo con la versión en que está. Las respuestas se decodifican con `clave_gabriel.json`.
 
 ## Caso `es_correo`
 
@@ -225,6 +41,38 @@ Notas para un correo a un propietario (Jorge Pereira, apartamento 302)
 ```
 
 ### Versión A
+
+```text
+
+Asunto: Bomba de agua nueva. Le corresponden $ 8.370 y el martes 2 de diciembre no hay agua
+
+Estimado Jorge:
+
+La asamblea del 4 de noviembre aprobó por mayoría cambiar la bomba de agua del edificio, que tiene 18 años y se rompió 3 veces este año. Al apartamento 302 le corresponde pagar $ 8.370. Le pedimos dos cosas.
+
+1. Que nos diga, antes del 25 de noviembre, cómo va a pagar.
+2. Que le avise a su inquilino que el martes 2 de diciembre, de 9 a 15 horas, no va a haber agua.
+
+Puede pagar de dos formas.
+
+- En una cuota de $ 8.370, con los gastos comunes de diciembre.
+- En 3 cuotas iguales de $ 2.790, en diciembre, enero y febrero, sin recargo.
+
+Para decirnos cuál elige, llame al 2908 4455, de lunes a viernes de 10 a 17 horas. Si no nos avisa antes del 25 de noviembre, le cobraremos los $ 8.370 en una cuota, con los gastos comunes de diciembre.
+
+El corte de agua es para instalar la bomba y alcanza a todo el edificio. No tenemos el contacto de su inquilino, y por eso le pedimos que le avise usted. Puede sugerirle que junte agua el día anterior.
+
+La bomba nueva, de la empresa Hidrotec, cuesta $ 186.000 con la instalación. Ese costo se reparte según el coeficiente de cada apartamento. El del 302 es de 4,5 %, y de ahí salen los $ 8.370. El presupuesto está en la web de la administración. Para verlo necesita la clave del edificio.
+
+Saludos cordiales,
+
+Lucía Rivera
+Administradora
+Administración Rivera
+
+```
+
+### Versión B
 
 ```text
 
@@ -264,49 +112,225 @@ Administración Rivera
 
 ```
 
+## Caso `es_instrucciones`
+
+**Lector.** los pacientes de una policlínica de barrio, de todas las edades, que se van a hacer un análisis de sangre.
+
+### Material de partida (notas)
+
+```text
+
+Notas para las instrucciones del análisis de sangre (policlínica)
+- análisis de sangre de lunes a viernes de 7 a 9:30, por orden de llegada, en el primer piso. los sábados no
+- traer la orden del médico y la cédula. sin orden no se hace
+- ayuno de 8 horas antes de la extracción. solo se puede tomar agua. nada de café, mate ni chicle
+- si la orden pide triglicéridos, el ayuno es de 12 horas
+- los medicamentos de todos los días se toman igual, con agua, salvo que el médico haya dicho otra cosa. quien usa insulina consulta antes con su médico qué hacer esa mañana
+- quien toma anticoagulantes le avisa al enfermero antes de la extracción
+- no hacer ejercicio fuerte el día antes
+- niños menores de 12 años solo los lunes y jueves, con un adulto
+- resultados a los 3 días hábiles en la web, con la cédula y la contraseña que se entrega en el mostrador. el de glucosa sola está el mismo día desde las 14
+
+```
+
+### Versión A
+
+```text
+
+Análisis de sangre. Qué traer y cómo prepararse
+
+
+Cuándo y dónde
+
+Los análisis de sangre se hacen de lunes a viernes, de 7 a 9:30 de la mañana, en el primer piso. Se atiende por orden de llegada. Los sábados no hay análisis.
+
+A los niños menores de 12 años se los atiende solo los lunes y los jueves. Tienen que venir con un adulto.
+
+
+Qué traer
+
+- La orden del médico. Sin la orden no se hace el análisis.
+- La cédula.
+
+
+Cómo prepararse
+
+El día anterior no haga ejercicio fuerte.
+
+Venga en ayuno. Quiere decir pasar sin comer las 8 horas anteriores a que le saquen sangre. En esas horas puede tomar agua y nada más. No tome café ni mate, y no masque chicle.
+
+Si su orden pide triglicéridos, el ayuno es de 12 horas.
+
+Se atiende desde las 7 de la mañana. Para llegar con el ayuno cumplido, termine de comer a esta hora.
+
+Su orden                   Ayuno       Termine de comer
+No pide triglicéridos      8 horas     antes de las 11 de la noche
+Pide triglicéridos         12 horas    antes de las 7 de la tarde
+
+
+Si toma medicamentos
+
+- Tome como siempre sus medicamentos de todos los días, con agua, salvo que su médico le haya dicho otra cosa.
+- Si usa insulina, pregúntele antes a su médico qué hacer la mañana del análisis.
+- Si toma anticoagulantes, que son los medicamentos para que la sangre no forme coágulos, avísele al enfermero antes de que le saquen sangre.
+
+
+Los resultados
+
+Los resultados están en la web a los 3 días hábiles. Los sábados, los domingos y los feriados no cuentan. Por ejemplo, si le sacan sangre un jueves, están el martes siguiente.
+
+Si su orden pide solo glucosa, que es el azúcar en la sangre, el resultado está el mismo día desde las 2 de la tarde.
+
+Para ver los resultados necesita su cédula y una contraseña que le entregan en el mostrador. Pida ahí también la dirección de la página web.
+
+```
+
 ### Versión B
 
 ```text
 
-Asunto: Bomba de agua nueva. Le corresponden $ 8.370 y el martes 2 de diciembre no hay agua
+ANÁLISIS DE SANGRE
+Cómo prepararse y qué traer
 
-Estimado Jorge:
+CUÁNDO Y DÓNDE
 
-La asamblea del 4 de noviembre aprobó por mayoría cambiar la bomba de agua del edificio, que tiene 18 años y se rompió 3 veces este año. Al apartamento 302 le corresponde pagar $ 8.370. Le pedimos dos cosas.
+- De lunes a viernes, de 7 a 9:30 de la mañana. Los sábados no se hacen análisis.
+- En el primer piso de la policlínica.
+- No se pide hora. Se atiende por orden de llegada.
+- Los niños menores de 12 años se atienden solo los lunes y los jueves, y tienen que venir con un adulto.
 
-1. Que nos diga, antes del 25 de noviembre, cómo va a pagar.
-2. Que le avise a su inquilino que el martes 2 de diciembre, de 9 a 15 horas, no va a haber agua.
+QUÉ TRAER
 
-Puede pagar de dos formas.
+- La orden del médico. Sin la orden no se hace el análisis.
+- La cédula de identidad.
 
-- En una cuota de $ 8.370, con los gastos comunes de diciembre.
-- En 3 cuotas iguales de $ 2.790, en diciembre, enero y febrero, sin recargo.
+EL DÍA ANTES
 
-Para decirnos cuál elige, llame al 2908 4455, de lunes a viernes de 10 a 17 horas. Si no nos avisa antes del 25 de noviembre, le cobraremos los $ 8.370 en una cuota, con los gastos comunes de diciembre.
+No haga ejercicio fuerte.
 
-El corte de agua es para instalar la bomba y alcanza a todo el edificio. No tenemos el contacto de su inquilino, y por eso le pedimos que le avise usted. Puede sugerirle que junte agua el día anterior.
+EL AYUNO
 
-La bomba nueva, de la empresa Hidrotec, cuesta $ 186.000 con la instalación. Ese costo se reparte según el coeficiente de cada apartamento. El del 302 es de 4,5 %, y de ahí salen los $ 8.370. El presupuesto está en la web de la administración. Para verlo necesita la clave del edificio.
+Venga con 8 horas de ayuno. Quiere decir que en las 8 horas anteriores a la extracción no puede comer ni tomar nada, salvo agua.
 
-Saludos cordiales,
+- Agua sí puede tomar.
+- No tome café ni mate.
+- No mastique chicle.
 
-Lucía Rivera
-Administradora
-Administración Rivera
+Mire su orden. Si pide triglicéridos, el ayuno es de 12 horas.
+
+Un ejemplo. Si piensa venir a las 7 de la mañana, termine de cenar antes de las 11 de la noche. Si su orden pide triglicéridos, termine de cenar antes de las 7 de la tarde.
+
+LOS MEDICAMENTOS
+
+- Tome sus medicamentos de todos los días como siempre, con agua, salvo que su médico le haya indicado otra cosa.
+- Si usa insulina, consulte antes con su médico qué hacer esa mañana.
+- Si toma anticoagulantes, avísele al enfermero antes de la extracción.
+
+LOS RESULTADOS
+
+- Están a los 3 días hábiles en la web. Para verlos necesita su cédula y la contraseña que le entregan en el mostrador.
+- Si el análisis es solo de glucosa, el resultado está el mismo día a partir de las 14.
 
 ```
 
-## Case `en_admin`
+## Case `en_technical`
 
-**Reader.** a traveller who booked a flight with a U.S. airline. The airline later gave the flight a new number and rebooked them on it, with the same departure time. They want to know whether they can still get a refund as if the flight had been cancelled.
+**Reader.** a developer who uses git every day but has never used git bisect, and needs to find which of the last 200 commits broke a unit test.
 
 ### Source material (original text)
 
 ```text
 
-Airline Refunds and Other Consumer Protections
+DESCRIPTION
+-----------
+This command uses a binary search algorithm to find which commit in
+your project's history introduced a bug. You use it by first telling
+it a "bad" commit that is known to contain the bug, and a "good"
+commit that is known to be before the bug was introduced. Then `git
+bisect` picks a commit between those two endpoints and asks you
+whether the selected commit is "good" or "bad". It continues narrowing
+down the range until it finds the exact commit that introduced the
+change.
 
-SUMMARY: The U.S. Department of Transportation (Department or DOT) is extending its current enforcement discretion, announced on December 5, 2025, regarding specific refund regulations. Under current regulations, a flight assigned a different flight number than was active at the time of ticket purchase is considered a "cancelled flight," making the consumer eligible for a prompt refund and related notifications. The Department is extending its discretion to not enforce these requirements for renumbered flights, provided that the passenger is rebooked on a flight with a new number and the flight operates without any "significant change or delay" as defined in its regulations. This extension provides the Department with the necessary time to complete the pending rulemaking addressing the definition of a flight cancellation.
+In fact, `git bisect` can be used to find the commit that changed
+*any* property of your project; e.g., the commit that fixed a bug, or
+the commit that caused a benchmark's performance to improve. To
+support this more general usage, the terms "old" and "new" can be used
+in place of "good" and "bad", or you can choose your own terms. See
+section "Alternate terms" below for more information.
+
+Basic bisect commands: start, bad, good
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+As an example, suppose you are trying to find the commit that broke a
+feature that was known to work in version `v2.6.13-rc2` of your
+project. You start a bisect session as follows:
+
+------------------------------------------------
+$ git bisect start
+$ git bisect bad                 # Current version is bad
+$ git bisect good v2.6.13-rc2    # v2.6.13-rc2 is known to be good
+------------------------------------------------
+
+Once you have specified at least one bad and one good commit, `git
+bisect` selects a commit in the middle of that range of history,
+checks it out, and outputs something similar to the following:
+
+------------------------------------------------
+Bisecting: 675 revisions left to test after this (roughly 10 steps)
+------------------------------------------------
+
+You should now compile the checked-out version and test it. If that
+version works correctly, type
+
+------------------------------------------------
+$ git bisect good
+------------------------------------------------
+
+If that version is broken, type
+
+------------------------------------------------
+$ git bisect bad
+------------------------------------------------
+
+Then `git bisect` will respond with something like
+
+------------------------------------------------
+Bisecting: 337 revisions left to test after this (roughly 9 steps)
+------------------------------------------------
+
+Keep repeating the process: compile the tree, test it, and depending
+on whether it is good or bad run `git bisect good` or `git bisect bad`
+to ask for the next commit that needs testing.
+
+Eventually there will be no more revisions left to inspect, and the
+command will print out a description of the first bad commit. The
+reference `refs/bisect/bad` will be left pointing at that commit.
+
+Bisect reset
+~~~~~~~~~~~~
+
+After a bisect session, to clean up the bisection state and return to
+the original HEAD, issue the following command:
+
+------------------------------------------------
+$ git bisect reset
+------------------------------------------------
+
+By default, this will return your tree to the commit that was checked
+out before `git bisect start`.  (A new `git bisect start` will also do
+that, as it cleans up the old bisection state.)
+
+With an optional argument, you can return to a different commit
+instead:
+
+------------------------------------------------
+$ git bisect reset <commit>
+------------------------------------------------
+
+For example, `git bisect reset bisect/bad` will check out the first
+bad revision, while `git bisect reset HEAD` will leave you on the
+current bisection commit and avoid switching commits at all.
 
 ```
 
@@ -314,22 +338,53 @@ SUMMARY: The U.S. Department of Transportation (Department or DOT) is extending 
 
 ```text
 
-Can you get a refund because your flight got a new number?
+Finding the commit that broke a test with git bisect
 
-On paper yes, but you cannot count on it. The refund rule still covers your flight. The U.S. Department of Transportation (DOT) has decided not to enforce that rule in a case like yours, as long as the flight operates without a significant change or delay.
+git bisect finds the commit that introduced a bug by binary search. You give it one commit where the test fails and one earlier commit where it passed. It checks out a commit in the middle of that range, you run the test and report the result, and it halves the range again. For 200 commits that takes seven or eight test runs.
 
-Under current DOT regulations, a flight that is given a different number from the one it had when you bought your ticket counts as a "cancelled flight". That makes you eligible for a prompt refund and for the related notifications.
 
-The DOT has not changed those regulations. On December 5, 2025 it announced that it would not enforce the refund and notification requirements for renumbered flights, and it has now extended that decision ("Airline Refunds and Other Consumer Protections", Federal Register document 2026-13675). The decision applies when two conditions are met.
+1. Start the session and mark the two ends
 
-1. The airline rebooked you on a flight with a new number. This is your case.
-2. The flight operates without any "significant change or delay", as the DOT's regulations define that term.
+    $ git bisect start
+    $ git bisect bad                 # the commit you are on fails the test
+    $ git bisect good HEAD~200       # the test passed at this commit
 
-When both are met, an airline that does not refund you faces no action from the DOT. You can still ask the airline for the refund, because the regulations still make you eligible.
+Replace HEAD~200 with any commit, tag or hash where you know the test passed. If you are not sure it passed there, check that commit out and run the test before you start.
 
-The second condition is the open one. The same departure time does not settle it, for two reasons. First, the condition looks at how the flight actually operates, so a significant delay on the day of travel would count. Second, the summary of the DOT document does not give the definition of "significant change or delay", so it does not say which other changes to your flight would count. The definition is in the DOT's refund regulations, in title 14 of the Code of Federal Regulations, part 260. If your flight has a significant change or delay under that definition, the DOT's decision not to enforce does not cover it.
+As soon as it has one bad and one good commit, git bisect checks out a commit in the middle of the range and prints something like this.
 
-The summary gives no end date for the extension. The DOT says the extension gives it the time it needs to finish a pending rule on what counts as a flight cancellation, so the answer may change when that rule is finished.
+    Bisecting: 99 revisions left to test after this (roughly 7 steps)
+
+
+2. Test the commit it checked out
+
+Build the project if it needs building, then run the unit test. Report the result.
+
+    $ git bisect good                # the test passes here
+    $ git bisect bad                 # the test fails here
+
+git bisect checks out the next commit to test and prints a smaller count.
+
+    Bisecting: 49 revisions left to test after this (roughly 6 steps)
+
+
+3. Repeat step 2 until it names the commit
+
+Keep testing and answering good or bad. When no revisions are left to inspect, git bisect prints a description of the first bad commit. That is the commit that broke the test. The reference refs/bisect/bad is left pointing at it.
+
+
+4. End the session
+
+    $ git bisect reset
+
+This cleans up the bisect state and returns you to the commit you had checked out before git bisect start. Until you run it, your working tree stays on the last commit git bisect checked out.
+
+You can return to a different commit by passing it as an argument.
+
+    $ git bisect reset bisect/bad    # check out the first bad commit
+    $ git bisect reset HEAD          # stay on the commit checked out now
+
+Running git bisect start again also cleans up the old session.
 
 ```
 
@@ -337,56 +392,91 @@ The summary gives no end date for the extension. The DOT says the extension give
 
 ```text
 
-Can you get a refund when the airline only changed your flight number?
+Find the commit that broke a test with git bisect
 
-Probably not, as long as the renumbered flight runs without a significant change or delay. The regulation that treats your flight as cancelled is still in force, but the U.S. Department of Transportation (DOT) has decided not to enforce it in a situation like yours. An airline that refuses the refund in that situation will not face action from DOT.
-
-
-What the regulation says
-
-Under current DOT regulations, a flight that is given a different flight number from the one it had when you bought your ticket counts as a "cancelled flight". A cancelled flight makes you eligible for a prompt refund and for related notifications.
+`git bisect` finds the commit in about 8 test runs. It is a binary search over the history. You mark the current commit as bad and the commit from 200 back as good. Git checks out a commit in the middle, you run the test there and report the result, and each answer halves the range that can still contain the commit you are looking for.
 
 
-What DOT has decided
+1. Start a session
 
-On December 5, 2025, DOT announced that it would use its discretion not to enforce those requirements for renumbered flights. This notice extends that decision. The decision covers a renumbered flight only when both of these are true.
+Run these commands on the branch where the test fails.
 
-1. The airline rebooked you on the flight with the new number.
-2. That flight operates without a "significant change or delay", as DOT's regulations define that term.
+    $ git bisect start
+    $ git bisect bad                # the commit you are on fails the test
+    $ git bisect good HEAD~200      # the test passed 200 commits back
+
+`HEAD~200` is the commit 200 commits before the current one. You can put any tag or commit hash in its place. It must be a commit where you know the test passed, from before the test broke.
+
+Once git has at least one bad and one good commit, it checks out a commit in the middle of that range and prints something like this.
+
+    Bisecting: 99 revisions left to test after this (roughly 7 steps)
+    [c62cc9fda828c852d04d80dd60c934b236f5e97b] Subject line of the commit
 
 
-What this means for you
+2. Test the commit and report the result
 
-You meet the first condition. An unchanged departure time points toward the second, but it does not settle it. The summary of the notice does not spell out what counts as a significant change or delay. The definition is in DOT's refund regulations, and a flight can change in other ways than its departure time. The condition also depends on how the flight actually operates, which you will only know on the day.
+Build the checked-out version if your project needs it, and run the unit test. Then run one of these two commands.
 
-If your flight does end up with a significant change or delay, DOT's decision not to enforce no longer covers the airline.
+    $ git bisect good     # the test passes
+    $ git bisect bad      # the test fails
 
-You can still ask the airline for the refund. The notice limits what DOT will enforce. It does not tell airlines to refuse.
+Git checks out the next commit to test and prints a new count.
+
+    Bisecting: 49 revisions left to test after this (roughly 6 steps)
+
+Repeat this step until git has no revisions left to test.
 
 
-How long this lasts
+3. Read the answer
 
-The decision is temporary. DOT extended it to have time to finish a pending rulemaking on the definition of a flight cancellation. The summary gives no end date and does not say what the new definition will be.
+When no revisions are left, git prints a description of the first bad commit. That is the commit that broke the test.
+
+    5d4e3c731c4713abbd3a0cd64ed4a37d725d3c92 is the first bad commit
+    commit 5d4e3c731c4713abbd3a0cd64ed4a37d725d3c92
+    Author: ...
+
+The reference `refs/bisect/bad` now points at that commit, so `git show refs/bisect/bad` displays its changes.
+
+
+4. End the session
+
+    $ git bisect reset
+
+This cleans up the bisection state and returns you to the commit that was checked out before `git bisect start`. A new `git bisect start` does the same, because it cleans up the old bisection state.
+
+To return to a different commit, pass it as an argument, as in `git bisect reset <commit>`. Here are two examples.
+
+    $ git bisect reset bisect/bad   # check out the first bad commit
+    $ git bisect reset HEAD         # stay on the commit git checked out last
+
+
+What these steps leave out
+
+- A commit that cannot be tested at all, for example because it does not build. The manual covers that case under `git bisect skip`.
+- `git bisect run <command>`, also in the manual. It runs your test command at each commit and reports the result for you.
+- Other searches. `git bisect` can find the commit that changed any property of the project, such as the commit that fixed a bug or the one that improved a benchmark. For those you can use the terms "old" and "new" in place of "good" and "bad", or choose your own. See the section "Alternate terms" of the manual.
 
 ```
 
-## Case `en_report`
+## Case `en_instructions`
 
-**Reader.** the community services committee of a small town council, which must decide whether to open the public library on Sunday afternoons. Not librarians.
+**Reader.** new members of a community garden who have just been given their first plot.
 
 ### Source material (notes)
 
 ```text
 
-Notes for a report to the committee on Sunday opening at the library
-- the library opens Monday to Saturday. in the last survey 250 of 412 responses (61%) asked for Sunday opening, most for 1pm to 5pm
-- proposal: open Sundays 1pm to 5pm for a one-year trial. 48 Sundays a year (closed on 4 holiday Sundays)
-- each Sunday needs 2 staff for 4 hours, at the Sunday rate of £19.50 an hour (weekday rate £15)
-- heating and lighting about £35 per Sunday
-- self-service issue and return machines work without staff. no security guard needed, the building is alarmed
-- a similar town, Ashby, ran the same trial and had 90 to 140 visits per Sunday, mostly families and students. our weekday average is 210 visits
-- this year's budget line for service improvements has £12,000 unspent
-- the head librarian recommends a 6-month trial first, then a decision on the rest of the year
+Notes for instructions for new members of the community garden
+- each plot is 3 m by 5 m. plot numbers are on the map on the shed door
+- shed code 4719. it changes every 3 months, by email. lock the shed every time you leave, even if other people are in the garden
+- watering: hoses from the two taps only before 9am or after 6pm, May to September (water company rule). watering cans any time. the taps are off November to March because of frost, so use the rainwater butts then
+- grow anything except trees and invasive plants. mint only in pots. no bamboo
+- no chemical pesticides or weedkillers. slug pellets only of the organic iron phosphate kind
+- compost: green waste in the left-hand bays. no cooked food. diseased plants go in a bag and you take them home
+- from April to October at least two thirds of your plot must be cultivated. if a plot looks neglected for 6 weeks the committee writes to you, and if nothing changes in the next 4 weeks the plot goes to the next person on the waiting list
+- work days are the first Saturday of each month, 10 to 12. come to at least 3 a year
+- annual fee £30, due 1 April. plots given out after 1 October pay half for that year
+- questions to Ruth, the plots secretary, on the garden WhatsApp group or at work days
 
 ```
 
@@ -394,52 +484,50 @@ Notes for a report to the committee on Sunday opening at the library
 
 ```text
 
-Sunday afternoon opening at the library
-Report to the Community Services Committee
+Your new plot: what you need to know
 
-The library now opens from Monday to Saturday. The proposal is to open it on Sundays too, from 1pm to 5pm, for a one-year trial. The trial would cost an estimated £9,168. This year's budget line for service improvements has £12,000 unspent, which is more than the trial would cost. The head librarian recommends a six-month trial first, followed by a decision on the rest of the year.
+Welcome to the garden. These are the rules and routines every plot holder follows. If anything is unclear, ask Ruth, the plots secretary, on the garden WhatsApp group or at a work day.
 
-The options
+Finding your plot
+Each plot is 3 m by 5 m. The map on the shed door shows where each plot number is.
 
-Option                   Sundays open   Cost at £191 a Sunday   Left of the £12,000
-One-year trial           48             £9,168                  £2,832
-Six-month trial first    24             £4,584                  £7,416
+The shed
+1. Open the shed with the code 4719.
+2. Lock the shed every time you leave, even if other people are still in the garden.
 
-The one-year trial is the proposal. Its 48 Sundays leave out 4 holiday Sundays, when the library would stay closed.
+The code changes every 3 months. You will get the new one by email.
 
-The six-month trial is the head librarian's recommendation. Its figures assume that half of the 48 Sundays fall in those six months. If the committee then continued for the rest of the year, the total would be the same £9,168.
+Watering
+You can use a watering can at any time of day, all year. Hoses and taps depend on the month.
 
-The six-month trial commits half the money. It would also let the committee take its second decision with the library's own Sunday visit numbers. Today the only numbers come from another town.
+- May to September. Use a hose from the two taps only before 9am or after 6pm. This is a water company rule.
+- April and October. The taps are on and there is no time limit on hoses.
+- November to March. The taps are turned off because of frost. Fill your watering can from the rainwater butts.
 
-The third option is to keep the present opening days, at no cost.
+What you can grow
+Grow anything you like, with these exceptions.
+- No trees.
+- No bamboo or other invasive plants.
+- Mint only in pots, never in the ground.
 
-Where the £191 a Sunday comes from
+Pests and weeds
+Do not use chemical pesticides or weedkillers. The only slug pellets allowed are the organic kind made with iron phosphate, so check the packet before you buy.
 
-Staff, 2 people for 4 hours at £19.50 an hour    £156
-Heating and lighting, about                       £35
-Total for one Sunday                             £191
+Compost
+- Put green waste in the left-hand compost bays.
+- Do not put cooked food in the compost.
+- Put diseased plants in a bag and take them home. They must not go in the compost.
 
-The £19.50 is the Sunday pay rate. The weekday rate is £15.
+Keeping your plot in use
+From April to October, at least two thirds of your plot must be cultivated. On a 15 square metre plot, that is 10 square metres.
 
-No security guard is needed, because the building is alarmed. The self-service machines for borrowing and returning books work without staff.
+If a plot looks neglected for 6 weeks, the committee writes to the plot holder. If nothing changes in the 4 weeks after that, the plot goes to the next person on the waiting list.
 
-What residents asked for
+Work days
+Work days are on the first Saturday of each month, from 10am to 12 noon. Come to at least 3 a year.
 
-In the last survey, 250 of 412 responses (61%) asked for Sunday opening. Most of them asked for 1pm to 5pm, the hours proposed.
-
-How many visits to expect
-
-The library has no Sunday visit numbers of its own. Ashby, a similar town, ran the same trial and had from 90 to 140 visits per Sunday, mostly from families and students. The library here averages 210 visits on a weekday.
-
-If Sundays here drew the same numbers as Ashby's, each visit would cost from £1.36 to £2.12. That is £191 divided by 140 visits and by 90 visits.
-
-What this report does not cover
-
-The information behind this report leaves three questions open.
-
-- When the trial would start. The £12,000 is in this year's budget. If part of the trial fell in the next budget year, the committee would need to confirm how that part is paid for.
-- Whether Ashby kept Sunday opening after its trial.
-- Why the head librarian recommends six months first.
+Annual fee
+The fee is £30 a year, due on 1 April. If you were given your plot after 1 October, you pay half, £15, for that year.
 
 ```
 
@@ -447,53 +535,57 @@ The information behind this report leaves three questions open.
 
 ```text
 
-Opening the library on Sunday afternoons
-Report to the Community Services Committee
+Getting started on your plot
 
-1. The decision
+This sheet covers what you need on your first visits and the garden's rules. Three sections say what the garden asks of you each year. Keep your plot cultivated, come to work days and pay the annual fee.
 
-The committee is asked to decide whether the library should open on Sundays from 1pm to 5pm as a trial. If the answer is yes, there are two ways to run it.
+Find your plot
 
-Option A. A one-year trial, as proposed. The library would open on 48 Sundays at a cost of £9,168.
+Each plot is 3 m by 5 m. The map on the shed door shows every plot with its number.
 
-Option B. A six-month trial, followed by a decision on the rest of the year. The head librarian recommends this option. The library would open on about 24 Sundays at a cost of about £4,600.
+Open and lock the shed
 
-This year's budget for service improvements has £12,000 unspent, which is enough for either option.
+The shed code is 4719. The code changes every 3 months, and the new one comes by email.
 
-2. Why Sunday opening is being considered
+Lock the shed every time you leave, even if other people are still in the garden.
 
-The library opens from Monday to Saturday. In the last survey, 250 of the 412 responses (61%) asked for Sunday opening, and most of those asked for 1pm to 5pm.
+Water your plot
 
-3. What it would cost
+You can water with a watering can at any time.
 
-Each Sunday would cost about £191.
+Hoses run from the two taps. From May to September you can use a hose only before 9am or after 6pm. This is a water company rule, and it names only those months. For April and October, ask Ruth, the plots secretary, whether the same hours apply.
 
-  Staff, 2 people for 4 hours at £19.50 an hour      £156
-  Heating and lighting                               about £35
-  Total per Sunday                                   about £191
+From November to March the taps are turned off because of frost. In those months, fill your watering can from the rainwater butts, the containers that collect rainwater.
 
-Staff are paid £19.50 an hour on Sundays, compared with £15 on weekdays. No security guard is included, because the building is alarmed. Visitors would borrow and return books at the self-service machines, which work without staff.
+Choose what to grow
 
-The library would stay closed on the 4 Sundays that fall on holidays, so a full year means 48 Sundays.
+You can grow anything except trees and invasive plants. Invasive plants are ones that spread quickly and are hard to remove. Bamboo is not allowed, and mint is allowed only in pots.
 
-  Option A, 48 Sundays       £9,168      leaves £2,832 of the £12,000
-  Option B, about 24 Sundays about £4,600  leaves about £7,400 of the £12,000
+Control pests and weeds without chemicals
 
-The exact figure for Option B depends on how many of the 4 holiday Sundays fall within the six months.
+You must not use chemical pesticides or weedkillers. The only slug pellets allowed are the organic kind made with iron phosphate. Check the pack, which may call it ferric phosphate.
 
-One point needs checking before a start date is set. The £12,000 belongs to this year's budget. A one-year trial will run past the end of the budget year, and a six-month trial may do so too, depending on when it starts. The committee should confirm that the money can be carried forward.
+Compost your waste
 
-4. How many people might come
+Put green waste, meaning plant material from your plot, in the left-hand compost bays. Do not put cooked food in them. Put diseased plants in a bag and take them home.
 
-We have no Sunday figures of our own. The best guide is Ashby, a similar town that ran the same trial. Ashby had between 90 and 140 visits each Sunday, mostly from families and students. For comparison, our library averages 210 visits on a weekday.
+Keep your plot cultivated
 
-If our Sundays matched Ashby's, each visit would cost the council between about £1.40 and £2.10.
+From April to October, at least two thirds of your plot must be cultivated. That is 10 of its 15 square metres.
 
-5. Comparing the two options
+If your plot looks neglected for 6 weeks, the committee writes to you. If nothing changes in the 4 weeks after that, your plot goes to the next person on the waiting list.
 
-Option A commits £9,168 now and gives a full year of visit figures, covering every season, before the committee looks at the question again.
+Come to work days
 
-Option B commits about half that sum. After six months the committee would have the library's own visit figures and could decide on the second half of the year using them, with about £7,400 still unspent. If the committee then chose to continue, the total cost over the year would be the same as Option A.
+Work days are on the first Saturday of each month, from 10am to 12 noon. On a work day, members look after the garden together. Come to at least 3 a year.
+
+Pay the annual fee
+
+The annual fee is £30 and is due on 1 April. If you were given your plot after 1 October, you pay half, £15, for that year.
+
+Ask Ruth
+
+Take your questions to Ruth on the garden WhatsApp group or at a work day.
 
 ```
 

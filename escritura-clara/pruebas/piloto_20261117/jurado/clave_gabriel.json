@@ -1,18 +1,18 @@
 {
- "es_ley": {
+ "es_correo": {
   "A": "skill",
   "B": "base"
  },
- "es_correo": {
+ "es_instrucciones": {
+  "A": "skill",
+  "B": "base"
+ },
+ "en_technical": {
   "A": "base",
   "B": "skill"
  },
- "en_admin": {
-  "A": "skill",
-  "B": "base"
- },
- "en_report": {
-  "A": "skill",
-  "B": "base"
+ "en_instructions": {
+  "A": "base",
+  "B": "skill"
  }
 }
