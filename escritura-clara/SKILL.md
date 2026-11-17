@@ -31,7 +31,7 @@ El catálogo de `referencias/` sirve para ese «entender por qué». Le pone nom
 
 ## El tamaño del trabajo
 
-El procedimiento se achica con el texto. Para un mensaje de pocas líneas, la ficha se piensa y no se escribe, hay un solo borrador y una sola lectura como el lector. Para un documento de varias páginas, cada paso deja sus notas en un archivo de trabajo. Las notas sirven para controlar después y no para mostrar el razonamiento, así que van en pocas líneas. Lo que no se saltea nunca es fijar el lector y su pregunta antes de escribir, leer el texto entero como ese lector antes de entregar y, si se revisó un texto ajeno, el control de fidelidad.
+El procedimiento se achica con el texto. Para un mensaje de pocas líneas, la ficha se piensa y no se escribe, hay un solo borrador y una sola lectura como el lector. Para un documento de varias páginas, los pasos se siguen enteros. Lo que se entrega es el texto y las notas de entrega, y el proceso no se guarda en archivos aparte. Por qué. El 17 de noviembre de 2026 el filtro de seguridad de Fable 5.2 cortó a los cuatro escritores del piloto 3 a los que se les pedía guardar sus notas de trabajo, con el detalle `reasoning_extraction`, y a ninguno de los que no las guardaban. Lo que no se saltea nunca es fijar el lector y su pregunta antes de escribir, leer el texto entero como ese lector antes de entregar y, si se revisó un texto ajeno, el control de fidelidad.
 
 El control de fidelidad cuida que el texto no cambie lo que dice la fuente. No es el objetivo. Un texto fiel que no contesta lo que el lector vino a buscar está mal.
 
@@ -72,7 +72,7 @@ Las reglas de este nivel están en `referencias/reglas_comunes.md`, secciones «
 
 Se escribe o se reescribe siguiendo el esquema, y después se lee.
 
-1. **Leer de a un párrafo, como el lector de la ficha, sin mirar lo que sigue.** Un modelo ve el texto entero de golpe y no nota lo que a una persona le falta. Después de cada párrafo se anota qué sabe el lector ahora y dónde se trabó. Estos son los tropiezos que cuentan.
+1. **Leer de a un párrafo, como el lector de la ficha, sin mirar lo que sigue.** Un modelo ve el texto entero de golpe y no nota lo que a una persona le falta. Después de cada párrafo se mira qué sabe el lector ahora y dónde se trabó. Estos son los tropiezos que cuentan.
    - Tuvo que releer una oración.
    - Encontró una palabra, una sigla o una referencia que no tiene.
    - No sabe quién hace la acción, o a qué se refiere un «esto», un «lo anterior» o un «dicho».
@@ -81,7 +81,7 @@ Se escribe o se reescribe siguiendo el esquema, y después se lee.
    - Le falta algo para entender o para hacer lo que vino a hacer (una explicación, un ejemplo, un dato que tendría que calcular él).
    - Lee otra vez algo que ya leyó.
 
-   Un tropiezo se anota siempre, aunque parezca que no se puede arreglar. Si de verdad no se puede, se avisa en la entrega. Por qué. En el piloto del 11 de noviembre una lectura final dio «sin tropiezos» y en la misma línea anotó dos términos que el lector no tenía.
+   Un tropiezo no se descarta nunca, aunque parezca que no se puede arreglar. Si de verdad no se puede, se avisa en la entrega. Por qué. En el piloto del 11 de noviembre una lectura final dio «sin tropiezos» y en la misma línea anotó dos términos que el lector no tenía.
 2. **Nombrar la causa antes de tocar.** Para cada tropiezo se busca por qué pasó, con el catálogo a mano (`reglas_comunes.md`, y `reglas_es.md` o `reglas_en.md` según el idioma del texto, solo la que corresponde). Si varios tropiezos tienen la misma causa, se arregla la causa. Si la causa está en el orden, se vuelve al paso 2. Una regla del catálogo o una indicación de Gabriel se aplica mirando su efecto. Si cumplirla produce otro tropiezo, como repetir lo que el lector acaba de leer, se busca la forma que evita los dos (nombrar el concepto con un nombre corto que el lector ya tiene, o acercar la definición al lugar donde se usa).
 3. **Reescribir** lo que tropezó, y volver a leer ese tramo.
 4. **Cada oración, sola.** Una segunda lectura, oración por oración. ¿Se ve quién hace qué? ¿Tiene una idea principal? ¿Cada palabra sobrevive a la prueba de borrarla? ¿El mismo concepto lleva siempre el mismo nombre?
