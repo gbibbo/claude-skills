@@ -42,7 +42,7 @@ Antes de escribir o de tocar un texto se responden cinco preguntas.
 1. **Quién lee** y qué sabe ya del tema. Si hay varios lectores, cuál decide o actúa. Lo que ya sabe es de donde arranca el texto.
 2. **Para qué lee.** La pregunta con que llega, en sus palabras («¿esto afecta a mi empresa?», «¿cuándo me llega el pedido?»), y lo que tiene que poder hacer, decidir o saber al terminar, escrito como una acción («decidir si acepta la entrega parcial», «configurar la cola sin ayuda»).
 3. **Cómo lee.** De corrido una vez, de apuro en el teléfono, o como consulta a la que vuelve.
-4. **Idioma, registro y trato.** Español o inglés, la variedad, y cómo se le habla (vos, tú, usted, you).
+4. **Idioma, registro y trato.** Español o inglés, la variedad, y cómo se le habla (vos, tú, usted, you). Si el texto le pide algo, qué relación tiene con quien escribe. A un cliente no se le exige, se le recuerda lo que ofreció (`referencias/indicaciones_gabriel.md`, 2026-11-16).
 5. **El modo y su límite.**
    - `redactar`. El texto se escribe desde notas, datos o una conversación. La fuente de verdad son esas notas.
    - `revisar`. Hay un texto y se mejora. La fuente de verdad es ese texto, y el grado de intervención es uno de tres.
