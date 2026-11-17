@@ -1,0 +1,119 @@
+===== es_ley  ChatGPT prefiere base  (jueces Opus: empate)
+    A ofrece un plazo comprensible y una explicación más breve de las excepciones y los costes, mientras B incorpora contenido no aportado de otros artículos y demasiadas digresiones para esta compra.
+      base  GRAVE: Presenta el plazo como definitivo sin conservar la salvedad expresa del artículo 104 respecto del artículo 105, cuyo contenido no está incluido.
+      base  leve: Omite el plazo de 30 días naturales para visitas domiciliarias no solicitadas y excursiones organizadas por el empresario para promocionar o vender.
+      base  leve: Omite las condiciones de la excepción para servicios completamente ejecutados: si hay obligación de pago, el inicio requiere consentimiento expreso previo y conocimiento de la pérdida del derecho tras la ejecución íntegra.
+      base  leve: Omite que la excepción por fluctuaciones del mercado financiero exige que el empresario no pueda controlarlas y que puedan producirse durante el plazo de desistimiento.
+      base  leve: Menciona los productos que caducan pronto, pero omite la otra parte de esa excepción: bienes que pueden deteriorarse con rapidez.
+      base  leve: Omite la excepción para bienes que, por su naturaleza, se mezclaron de forma indisociable con otros después de la entrega.
+      base  leve: Omite las condiciones de la excepción para bebidas alcohólicas: precio acordado al contratar, entrega no posible antes de 30 días y valor dependiente de fluctuaciones que el empresario no controla.
+      base  leve: Omite la excepción para reparaciones o mantenimiento urgentes cuya visita solicitó expresamente el consumidor, y que el desistimiento sí alcanza a servicios adicionales y a bienes distintos de los recambios necesarios.
+      base  leve: Omite la excepción para grabaciones sonoras o de vídeo y programas informáticos precintados que el consumidor desprecintó después de la entrega.
+      base  leve: Omite que la excepción para prensa diaria, publicaciones periódicas y revistas no alcanza a los contratos de suscripción.
+      base  leve: Omite la excepción para contratos celebrados mediante subastas públicas.
+      base  leve: Omite el alcance completo de la excepción para prestaciones con fecha o período específico: alojamiento distinto de vivienda, transporte de bienes, alquiler de vehículos, comida y esparcimiento.
+      base  leve: Omite las condiciones de la excepción para contenido digital sin soporte material: ejecución iniciada y, si hay pago, consentimiento previo, conocimiento de la pérdida del derecho y confirmación del empresario conforme a los artículos citados.
+      base  leve: Omite que, si un bien llega en varias piezas o componentes, el plazo se cuenta desde la recepción del último.
+      base  leve: Omite que, en contratos de entregas periódicas, el plazo comienza al recibir el primero de los bienes.
+      base  leve: Omite los puntos de inicio del plazo para servicios y para agua, gas o electricidad no envasados en cantidades delimitadas, calefacción urbana y contenido digital sin soporte material: la celebración del contrato.
+      base  leve: Añade la identificación del Real Decreto Legislativo 1/2007, el título de la ley y la referencia BOE-A-2007-20555, datos que el material transcrito no proporciona.
+      base  leve: Omite las fechas de publicación y entrada en vigor de las redacciones de 2014 y 2007, así como la fecha de publicación de la actualización de 2021.
+      skill GRAVE: Atribuye al artículo 105 el supuesto de falta de información de la tienda sobre el desistimiento, pero ese artículo no está en el material y su contenido no puede comprobarse con el archivo.
+      skill GRAVE: Atribuye a los artículos 107.2 y 108 reglas sobre gastos de envío y pérdida de valor por uso que no figuran en el material; son datos sustantivos sobre los posibles costes, no una explicación derivada de los artículos reproducidos.
+      skill leve: Omite las condiciones de la excepción para servicios completamente ejecutados: si hay obligación de pago, el inicio requiere consentimiento expreso previo y conocimiento de la pérdida del derecho tras la ejecución íntegra.
+      skill leve: Omite que la excepción por fluctuaciones del mercado financiero exige que el empresario no pueda controlarlas y que puedan producirse durante el plazo de desistimiento.
+      skill leve: Omite las condiciones de la excepción para bebidas alcohólicas: precio acordado al contratar, entrega no posible antes de 30 días y valor dependiente de fluctuaciones que el empresario no controla.
+      skill leve: Omite la excepción para reparaciones o mantenimiento urgentes cuya visita solicitó expresamente el consumidor, y que el desistimiento sí alcanza a servicios adicionales y a bienes distintos de los recambios necesarios.
+      skill leve: Omite que la excepción para prensa diaria, publicaciones periódicas y revistas no alcanza a los contratos de suscripción.
+      skill leve: Omite el alcance completo de la excepción para prestaciones con fecha o período específico: alojamiento distinto de vivienda, transporte de bienes, alquiler de vehículos, comida y esparcimiento.
+      skill leve: Omite las condiciones de la excepción para contenido digital sin soporte material: ejecución iniciada y, si hay pago, consentimiento previo, conocimiento de la pérdida del derecho y confirmación del empresario conforme a los artículos citados.
+      skill leve: Menciona las grabaciones y los programas precintados, pero no conserva en ese resumen la condición de que el consumidor los haya desprecintado después de la entrega.
+      skill leve: Menciona otros puntos de inicio del plazo, pero omite que para servicios, suministros indicados y contenido digital es la celebración del contrato, y para entregas periódicas es la recepción del primer bien.
+      skill leve: Añade la identificación del Real Decreto Legislativo 1/2007 y el título de la ley, que no aparecen en el material transcrito.
+      skill leve: Omite las fechas de publicación y entrada en vigor de las tres redacciones que muestra el material.
+      skill leve: Al resumir la excepción para bienes mezclados con otros, omite que la mezcla debe ser indisociable, producirse después de la entrega y responder a la naturaleza del bien.
+===== es_decreto  ChatGPT prefiere skill  (jueces Opus: empate)
+    B explica mejor los ingresos y los activos, conserva la salvedad sobre disposiciones especiales y evita la exclusión general e incorrecta de toda venta a empresas que añade A.
+      base  GRAVE: Da por cumplida la definición de puesto, pero el caso solo dice «feria vecinal» y no confirma que esté en la vía pública o en un espacio público, condición del artículo 5.
+      base  GRAVE: Da por cumplida la venta exclusiva a consumidores finales a partir de vender solo a particulares; ser particular no establece por sí solo que se compre para consumo final.
+      base  GRAVE: Sustituye «una única actividad sujeta a afiliación patronal» por «único negocio» y afirma que cualquier otro negocio propio excluye del régimen, sin conservar la distinción entre negocio y actividad sujeta a esa afiliación.
+      base  GRAVE: Afirma que vender a comercios o empresas hace perder el régimen, aunque el material exige que el comprador sea consumidor final y no establece una exclusión general por ser una empresa.
+      base  leve: Omite la admisión de sociedades de hecho de hasta dos socios sin dependientes y de sociedades exclusivamente familiares de hasta tres socios sin dependientes, con parentesco hasta cuarto grado de consanguinidad o segundo de afinidad.
+      base  leve: Omite que el tope de ingresos de esas sociedades es el 100 % del monto de referencia, frente al 60 % de las unipersonales.
+      base  leve: Omite la zafra especial de ladrillos y bloques, del 1 de setiembre al 30 de abril, en la que pueden tener hasta tres dependientes.
+      base  leve: Omite la excepción de hasta tres dependientes para pescadores artesanales en las zafras fijadas por DINARA según zona y especies, y la definición de actividad en una única embarcación de hasta 4 TRB.
+      base  leve: Omite la facultad del Ministerio de Economía y Finanzas de incorporar otras actividades zafrales al régimen de excepción, previo informe favorable del Ministerio de Trabajo, BPS y DGI.
+      base  leve: Omite la exclusión de ingresos agropecuarios del cómputo de turismo rural cuando los servicios los presta una entidad diferente del titular de la explotación.
+      base  leve: Menciona el cómputo parcial de cobros electrónicos, pero omite las proporciones: 40 % en 2017, 60 % en 2018 y 80 % en 2019, y los instrumentos análogos remitidos al artículo 4 del Decreto 203/014.
+      base  leve: Omite la excepción a la actividad única para productores rurales que venden accesoriamente otros bienes agropecuarios naturales o con procesamiento artesanal.
+      base  leve: Omite la salvedad del artículo 4 para disposiciones especiales sobre reducida dimensión económica.
+      base  leve: Omite la exclusión del transporte terrestre de pasajeros.
+      base  leve: Omite que para turismo rural el tope de activos se aplica a los bienes muebles directamente afectados a esa actividad.
+      base  leve: Añade que el texto procede de IMPO, procedencia que no consta en el material.
+      skill GRAVE: Da por cumplida la definición de puesto sin confirmar que la feria vecinal esté en la vía pública o en un espacio público, requisito que no se deduce solo de sus 6 m².
+      skill GRAVE: Da por cumplida la condición de consumidores finales solo porque las ventas son a particulares, sin confirmar el destino de esas compras.
+      skill GRAVE: Convierte la condición de una única actividad sujeta a afiliación patronal en la prohibición de cualquier segundo negocio propio, que no es exactamente lo que establece el material.
+      skill leve: Menciona las sociedades de hecho, pero omite sus límites: dos socios sin dependientes, o tres socios exclusivamente familiares sin dependientes y con los grados de parentesco establecidos.
+      skill leve: Dice que las sociedades tienen su propio tope, pero omite que es el 100 % del monto de referencia.
+      skill leve: Menciona a los ladrilleros, pero omite la zafra del 1 de setiembre al 30 de abril y su excepción de hasta tres dependientes.
+      skill leve: Menciona a los pescadores artesanales, pero omite el máximo de tres dependientes en zafras fijadas por DINARA según zona y especies y la condición de una sola embarcación de hasta 4 TRB.
+      skill leve: Menciona otras actividades zafrales, pero omite la autoridad competente para incluirlas y los informes favorables exigidos.
+      skill leve: Menciona el turismo rural, pero omite tanto la regla de ingresos agropecuarios cuando interviene una entidad diferente como el límite específico sobre bienes muebles afectados a la actividad.
+      skill leve: Omite las proporciones de cómputo de cobros electrónicos de 2017, 2018 y 2019: 40 %, 60 % y 80 %, respectivamente, y la inclusión de los instrumentos análogos citados en el decreto.
+      skill leve: Menciona a los productores rurales, pero omite su excepción para la venta accesoria de otros bienes agropecuarios respecto de la actividad única.
+      skill leve: Menciona el transporte terrestre de pasajeros como otro asunto, pero no dice que queda excluido de la definición de reducida dimensión económica.
+===== es_tecnico  ChatGPT prefiere base  (jueces Opus: skill)
+    B permite resolver el olvido, comprobar qué entrará en el commit y retirar cambios ajenos al arreglo, sin afirmar un resultado del push que el material no establece.
+      skill GRAVE: Afirma que, si el commit ya se subió, Git rechazará el próximo push; el material no trata el push ni proporciona las condiciones que permitirían establecer ese resultado de forma categórica.
+      skill leve: Omite el procedimiento para revisar lo preparado con git status y sacar un archivo con git reset HEAD <archivo>, conservando sus cambios, así como la advertencia específica sobre --hard.
+      skill leve: Omite el procedimiento git checkout -- <archivo> para descartar cambios del directorio de trabajo y su advertencia de pérdida de esos cambios.
+      skill leve: Omite la referencia a stashing y ramas como alternativas para apartar temporalmente cambios sin perderlos.
+      skill leve: Conserva la regla general de recuperación de commits, pero omite el ejemplo explícito de commits pertenecientes a ramas eliminadas.
+      skill leve: Añade la atribución a Pro Git y el número de sección 2.4, que no figuran en el fragmento suministrado.
+      base  leve: Omite git checkout -- <archivo>, su efecto de restaurar el archivo y la advertencia específica de que elimina los cambios no confirmados.
+      base  leve: Omite stashing y ramas como alternativas para apartar cambios temporalmente sin perderlos.
+      base  leve: Conserva la regla general de recuperación de commits, pero omite el caso explícito de commits de ramas eliminadas.
+      base  leve: Añade la atribución a Pro Git, git-scm.com y el número de sección 2.4, que no aparecen en el material suministrado.
+===== es_correo  ChatGPT prefiere skill  (jueces Opus: skill)
+    B conserva los importes, los plazos y el aviso al inquilino con menos repetición y sin añadir condiciones de gestión de las tres cuotas ni de aceptación por correo.
+      base  GRAVE: Asegura que responder al correo basta para registrar la elección de pago, aunque las notas no establecen ese canal ni garantizan que sea suficiente.
+      base  GRAVE: Añade que las tres cuotas se cobran con los gastos comunes; las notas solo vinculan expresamente a los gastos comunes la opción de una cuota en diciembre.
+===== es_informe  ChatGPT prefiere skill  (jueces Opus: skill)
+    A compara correctamente los costes y distingue el efecto de 15 y 16 equipos, mientras B añade dos comparaciones equivocadas que afectan la decisión.
+      skill GRAVE: Presenta la opción C como una sala de solo 16 máquinas que obliga a compartir de a dos, sin aclarar que supone dejar de usar las 15 existentes; las notas dicen comprar 16, pero no dicen retirar las que aún funcionan.
+      base  GRAVE: Afirma que reparar ahora tiene «el gasto más bajo de las tres opciones», aunque A cuesta $ 63.000 y B cuesta $ 38.000; que B llegue más tarde no cambia esa comparación de costes.
+      base  GRAVE: Afirma que C deja a los alumnos de a dos «igual que la A», aunque con las 15 máquinas de A las clases de 31 o 32 alumnos necesitan también grupos de tres.
+      base  GRAVE: Concluye que C obliga a todos los grupos a compartir de a dos y no permite una máquina por alumno, sin explicitar que supone prescindir de las 15 computadoras existentes; esa retirada no figura en las notas.
+===== es_instrucciones  ChatGPT prefiere skill  (jueces Opus: skill)
+    B conserva todas las indicaciones y explica los días hábiles y los términos que pueden resultar menos conocidos, lo que ayuda a pacientes de distintas edades a prepararse y consultar sus resultados.
+===== en_legal  ChatGPT prefiere skill  (jueces Opus: skill)
+    B condiciona correctamente el modelo de crédito a la información suministrada, distingue al licenciante del fotógrafo y conserva la condición relativa a Adapted Material.
+      base  GRAVE: Asegura que la línea de ejemplo cubre lo exigido por la sección 3(a), aunque puede faltar un aviso de copyright, de exención de garantías, otros destinatarios de atribución o cambios previos; la suficiencia depende de lo suministrado y no se condiciona al presentar el modelo.
+      base  GRAVE: Sustituye repetidamente al licenciante por el fotógrafo al identificar quién suministra los avisos, designa destinatarios de atribución y puede pedir su retirada; el material atribuye esas facultades al Licensor, que no se identifica necesariamente con el fotógrafo.
+      base  leve: Tras conservar «razonablemente practicable», afirma categóricamente que enlazar siempre lo es en un blog; el material mantiene una condición dependiente del medio, los medios y el contexto.
+      base  GRAVE: Aplica la condición sobre la licencia propia a cualquier versión recortada sin conservar que la regla se refiere a compartir Adapted Material; el fragmento no establece que este recorte leve tenga necesariamente esa condición.
+      skill leve: Afirma que la sección 1 define Adapted Material, pero el material entregado solo reproduce la sección 3 y no permite comprobar esa localización.
+===== en_technical  ChatGPT prefiere skill  (jueces Opus: skill)
+    B presenta una secuencia coherente de inicio, prueba y cierre, conserva los otros usos de bisect y evita la rama incompleta de A para verificar el extremo bueno.
+      base  GRAVE: Si no se conoce un commit bueno, indica comprobarlo haciendo checkout antes de empezar, pero no indica volver después al commit que falla; quien siga esa rama y ejecute la secuencia propuesta marcará como bad el commit bueno que acaba de probar.
+      base  leve: Omite que bisect sirve para localizar el cambio de cualquier propiedad, incluidos arreglos y mejoras de rendimiento, y que permite usar old/new o términos propios.
+      base  leve: Dice que un nuevo git bisect start limpia la sesión anterior, pero omite que también vuelve al commit original, comportamiento expresamente incluido en la fuente.
+===== en_admin  ChatGPT prefiere skill  (jueces Opus: skill)
+    B separa desde el comienzo la elegibilidad vigente del alcance de la actuación del DOT, sin convertir la falta de ejecución en una predicción de rechazo.
+      base  GRAVE: Abre con «Probably not» sobre la posibilidad de reembolso, pero el material mantiene la elegibilidad y solo anuncia discrecionalidad de no ejecución; no aporta datos sobre la probabilidad de que la aerolínea pague o rechace.
+      skill leve: Añade el número de documento Federal Register 2026-13675, que no figura en el material.
+      skill leve: Localiza la definición en el título 14, parte 260, del Code of Federal Regulations; el material solo remite a las regulaciones del DOT y no proporciona esa referencia.
+===== en_email  ChatGPT prefiere empate  (jueces Opus: skill)
+    Ambas conservan todos los datos necesarios para inscribirse, respetar el límite de tiempo, recoger el dorsal, llegar y colaborar, y sus cálculos adicionales son correctos.
+===== en_report  ChatGPT prefiere skill  (jueces Opus: base)
+    A conserva todos los datos y explicita las hipótesis del cálculo semestral y de la financiación entre ejercicios, mientras B presenta como segura una fecha presupuestal no conocida.
+      base  GRAVE: Afirma que un ensayo anual necesariamente pasará al siguiente ejercicio presupuestal, aunque las notas no fijan fecha de inicio ni calendario presupuestal; solo se puede plantear como una posibilidad que requiere comprobación.
+      base  leve: Añade que el comité volverá a examinar la opción anual solo después de reunir un año completo de datos; las notas proponen la duración del ensayo, pero no fijan ese calendario de revisión ni excluyen revisiones intermedias.
+===== en_instructions  ChatGPT prefiere skill  (jueces Opus: empate)
+    B conserva todas las reglas y trata abril y octubre como información por confirmar, en lugar de autorizar un uso de mangueras que las notas no establecen.
+      base  GRAVE: Añade que en abril y octubre los grifos están abiertos y las mangueras no tienen límite horario; las notas regulan mayo a septiembre y noviembre a marzo, pero no confirman esas condiciones para los otros dos meses.
+preferencias {'skill': 9, 'base': 2, 'empate': 1}
+coincide con el resultado de los jueces Opus en 6 de 12
+graves {'skill': 7, 'base': 17} leves {'skill': 29, 'base': 37}
+skill {'claridad': 4.83, 'concision': 4.08, 'adecuacion': 4.58}
+base {'claridad': 4.42, 'concision': 4.33, 'adecuacion': 3.92}
