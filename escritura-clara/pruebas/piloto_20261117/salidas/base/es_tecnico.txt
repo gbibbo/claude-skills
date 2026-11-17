@@ -1,0 +1,44 @@
+Agregar un archivo olvidado al último commit
+
+Prepara el archivo con git add y repite el commit con la opción --amend.
+
+    $ git add archivo_olvidado
+    $ git commit --amend
+
+Cambia archivo_olvidado por el nombre de tu archivo. Al terminar tienes un solo commit. El nuevo, que ya incluye el archivo, reemplaza al anterior.
+
+La documentación en español llama confirmación al commit y área de preparación al lugar donde git add deja los cambios.
+
+
+Qué pasa al ejecutar git commit --amend
+
+Git abre el mismo editor de siempre, con el mensaje del commit anterior ya escrito. Si el mensaje está bien, guarda y cierra sin tocarlo. Si quieres corregirlo, edítalo antes de guardar.
+
+Al cerrar el editor, Git rehace el último commit con todo lo que haya en el área de preparación.
+
+Si un día solo te equivocas en el mensaje, ejecuta git commit --amend sin preparar nada antes. El contenido del commit queda igual y solo cambia el mensaje.
+
+
+Si quieres comprobar antes qué va a entrar
+
+--amend incluye todo lo que esté preparado, no solo el archivo olvidado. Después del git add y antes del --amend, mira la lista que aparece bajo "Changes to be committed".
+
+    $ git status
+
+Si en esa lista hay un archivo que no quieres en el commit, sácalo del área de preparación.
+
+    $ git reset HEAD nombre_del_archivo
+
+Este comando solo deshace la preparación. El archivo queda en tu carpeta tal como estaba, con sus cambios. Escríbelo así, sin añadir la opción --hard, que es peligrosa.
+
+
+Si algo sale mal
+
+Lo que ya está en un commit se puede recuperar, también un commit reemplazado con --amend. Pro Git lo explica en la sección Recuperación de datos. Lo que nunca llegó a un commit puede perderse para siempre.
+
+Esta sección de Pro Git no trata el caso de un commit que ya subiste con git push. Si ya lo subiste, pregunta antes de enmendar.
+
+
+Fuente
+
+Pro Git en español (git-scm.com), sección 2.4, Fundamentos de Git, Deshacer cosas.

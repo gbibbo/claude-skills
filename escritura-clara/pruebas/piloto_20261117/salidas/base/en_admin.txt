@@ -1,0 +1,30 @@
+Can you get a refund when the airline only changed your flight number?
+
+Probably not, as long as the renumbered flight runs without a significant change or delay. The regulation that treats your flight as cancelled is still in force, but the U.S. Department of Transportation (DOT) has decided not to enforce it in a situation like yours. An airline that refuses the refund in that situation will not face action from DOT.
+
+
+What the regulation says
+
+Under current DOT regulations, a flight that is given a different flight number from the one it had when you bought your ticket counts as a "cancelled flight". A cancelled flight makes you eligible for a prompt refund and for related notifications.
+
+
+What DOT has decided
+
+On December 5, 2025, DOT announced that it would use its discretion not to enforce those requirements for renumbered flights. This notice extends that decision. The decision covers a renumbered flight only when both of these are true.
+
+1. The airline rebooked you on the flight with the new number.
+2. That flight operates without a "significant change or delay", as DOT's regulations define that term.
+
+
+What this means for you
+
+You meet the first condition. An unchanged departure time points toward the second, but it does not settle it. The summary of the notice does not spell out what counts as a significant change or delay. The definition is in DOT's refund regulations, and a flight can change in other ways than its departure time. The condition also depends on how the flight actually operates, which you will only know on the day.
+
+If your flight does end up with a significant change or delay, DOT's decision not to enforce no longer covers the airline.
+
+You can still ask the airline for the refund. The notice limits what DOT will enforce. It does not tell airlines to refuse.
+
+
+How long this lasts
+
+The decision is temporary. DOT extended it to have time to finish a pending rulemaking on the definition of a flight cancellation. The summary gives no end date and does not say what the new definition will be.

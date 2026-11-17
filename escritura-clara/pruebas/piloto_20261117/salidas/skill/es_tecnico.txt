@@ -1,0 +1,40 @@
+Cómo agregar un archivo olvidado al último commit
+
+Agrega el archivo con git add y repite el commit con la opción --amend. El commit nuevo reemplaza al anterior, así que terminas con uno solo.
+
+
+Los pasos
+
+1. Agrega el archivo que olvidaste. En lugar de forgotten_file va su nombre.
+
+    $ git add forgotten_file
+
+2. Repite el commit. Si quieres revisar o corregir el mensaje, usa este comando.
+
+    $ git commit --amend
+
+   Se abre el editor de mensajes de commit, el mismo que aparece cuando ejecutas git commit sin -m. Ya trae el mensaje de tu commit anterior. Déjalo como está o corrígelo, guarda y cierra el editor.
+
+   Si no quieres tocar el mensaje, usa este otro comando, que no abre el editor.
+
+    $ git commit --amend --no-edit
+
+3. Comprueba el resultado con git show --stat. Muestra el último commit con la lista de sus archivos, y el que olvidaste tiene que figurar.
+
+
+Por qué funciona
+
+git commit --amend rehace el último commit con lo que haya en ese momento en el área de preparación, que es donde git add deja los cambios. Por eso el archivo se agrega primero. Si no hubieras agregado nada nuevo, el contenido del commit quedaría igual y solo cambiaría el mensaje. La misma opción sirve entonces para corregir un mensaje mal escrito.
+
+
+Si algo sale mal
+
+El commit que --amend sobrescribe se puede recuperar, como todo lo que alguna vez estuvo en un commit. Pro Git lo explica en la sección «Recuperación de datos». En cambio, lo que pierdas sin haberlo puesto nunca en un commit puede que no vuelvas a verlo.
+
+
+Si ya subiste el commit con git push
+
+El texto original no trata este caso. El commit corregido es un commit distinto del que subiste, y Git va a rechazar tu próximo git push. Antes de forzar la subida, consulta con quien comparta el repositorio contigo.
+
+
+Fuente. Pro Git en español, sección 2.4, «Deshacer Cosas». Esa sección llama confirmación al commit. Explica además cómo sacar un archivo del área de preparación y cómo descartar los cambios de un archivo, que no hacen falta para este arreglo.

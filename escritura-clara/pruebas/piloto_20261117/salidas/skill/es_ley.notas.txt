@@ -1,0 +1,36 @@
+Notas de entrega de es_ley
+
+Modo revisar, grado adaptar. La lectora pregunta por una parte de los tres artículos. Se le habla de tú porque la tienda y la ley son españolas. Se supuso que compró como consumidora y no para un negocio. La versión explica la ley y no la reemplaza, y lo dice en su última línea.
+
+Duda del original que el texto no resuelve
+- El artículo 104 dice que los 14 días son «contados a partir de» el día de la entrega y no aclara si ese día ya es el primero. El texto da las dos fechas posibles (recibido un día 3, acaba el 16 o el 17) y aconseja guiarse por la más temprana. Por conocimiento propio, el día de la entrega no se cuenta (artículo 5.1 del Código Civil y regla europea de cómputo de plazos) y la fecha correcta sería la más tardía. A verificar. Si se confirma, el texto puede decir directamente «tienes hasta el día 17» y «te quedan nueve días».
+- «Dentro de ocho días» sale de esta cuenta. Recibidos el día 3, hoy es el día 8 y la fecha segura es el 16.
+
+Lo que se agregó desde la fuente
+- La respuesta directa y la cuenta de fechas.
+- Que abrir la caja solo importa para la excepción de productos precintados (artículo 103 e). Sale de que las únicas excepciones son las del artículo 103.
+- El ejemplo de los auriculares con grabado para la excepción de productos personalizados (artículo 103 c).
+
+Lo que se agregó por conocimiento propio, a verificar
+- Qué son los días naturales y qué es un precinto.
+- De qué tratan los artículos que la fuente cita y no incluye. El 105, la falta de información de la tienda sobre el derecho. El 107.2 y el 108, gastos de envío y pérdida de valor del producto por el uso.
+- El consejo de avisar por escrito cuanto antes y guardar copia, y la consulta en una oficina de consumo. Son consejos y no obligaciones de la ley.
+
+Lo que la fuente no dice y la lectora va a preguntar
+- Cómo se comunica el desistimiento y cuánto tiempo hay después para enviar el paquete (por conocimiento propio, artículos 106 y 108).
+- Quién paga el envío de vuelta y si el uso reduce el reembolso.
+- Si unos auriculares entran en la excepción de higiene. La ley no lo dice. Por conocimiento propio, algunas tiendas la alegan para auriculares que van dentro del oído, y es discutido.
+
+Lo que se sacó y quedó nombrado en una línea
+- El plazo de 30 días para visitas a domicilio no solicitadas y excursiones.
+- Las excepciones a, b, d, f, g, h, i, j, k, l y m del artículo 103, sin sus condiciones.
+- El cómputo del plazo en servicios, entregas periódicas, suministros y contenido digital.
+- Las fechas de las redacciones del BOE (la vigente rige desde el 28/05/2022) y las remisiones a los artículos 98.7 y 99.2. Estas no se nombran.
+
+Control mecánico
+- Marca como faltantes solo cifras de lo que se sacó (fechas de redacción, 98.7 y 99.2) y como sobrantes 16 y 17, que son el ejemplo calculado.
+
+Conviene que Gabriel mire
+- El cómputo del día inicial y la fecha segura.
+- La descripción de los artículos 105, 107.2 y 108.
+- Que la respuesta abre con «Sí» y deja la excepción de higiene como salvedad.

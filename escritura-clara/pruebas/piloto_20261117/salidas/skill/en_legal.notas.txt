@@ -1,0 +1,31 @@
+Delivery notes for en_legal.txt
+
+Mode. Revision of an existing text, grade "adaptar". The text explains section 3(a) of the license and does not replace it.
+
+Changes that touch the meaning
+- "Your exercise of the Licensed Rights is expressly made subject to the following conditions" became "your permission to use the photo depends on meeting them".
+- "URI or hyperlink" became "web address or link". "To the extent reasonably practicable" became "as far as that is reasonably practicable".
+- The requirements are split in two groups. Items (b) and (c) are given as required in every case. The five items of (a) are given as required only if the licensor supplied them. That is how I read the indentation of the original.
+
+Added, from the source
+- The opening answer and the split above.
+
+Added, from my own knowledge, to verify
+- The example caption and the claim that it is enough when the source page names only the creator and the license. The license only asks for "any reasonable manner", so this is a judgment.
+- The names in the example ("Ana Pérez", "© 2024 Ana Pérez") are invented.
+- The license address https://creativecommons.org/licenses/by/4.0/.
+- That the word "cropped" is enough to indicate the modification.
+- The definition of licensor and "often the photographer".
+- That the disclaimer of warranties is the part of the license that says the material comes with no guarantees.
+- That a caption under the photo or a credit line at the end of the post are common placements on a blog.
+- That "Adapted Material" is defined in section 1 of the license.
+
+What the source does not say and the reader will ask
+- Whether a slight crop makes the photo "Adapted Material". The text says so in its last section.
+- What happens if the conditions are not met.
+
+Removed
+- Nothing. Rule 3(a)(4) is stated in full but not applied to the reader's case, because the terms it depends on are defined outside the text.
+
+Worth checking by hand
+- The first sentence ("is enough") and the split between the two groups of requirements.

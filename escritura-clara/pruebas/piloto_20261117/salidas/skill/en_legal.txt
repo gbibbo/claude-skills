@@ -1,0 +1,44 @@
+How to credit a cropped CC BY 4.0 photo on your blog
+
+If the page where you found the photo names the creator and the license and nothing more, a caption like this one directly under the photo is enough.
+
+    Photo by Ana Pérez, cropped. Licensed under CC BY 4.0.
+
+Put the creator's name in place of "Ana Pérez". Make "Photo" a link to the original photo and "CC BY 4.0" a link to https://creativecommons.org/licenses/by/4.0/.
+
+If the page gives more, such as a copyright notice, your credit must keep that too.
+
+
+What the credit must contain
+
+The requirements come from section 3(a) of the license. They are conditions, so your permission to use the photo depends on meeting them.
+
+Two things are required in every case.
+
+1. Say that the photo is licensed under CC BY 4.0, and link to the license. You may include the full text of the license in place of the link.
+2. Say that you modified the photo. The word "cropped" does this. If the photo came with a note about earlier changes made by someone else, keep that note.
+
+Five more things are required only if the licensor supplied them with the photo. The licensor is the person or organization that offers the photo under the license, often the photographer. Look at the page where you found the photo and keep each of these that appears there.
+
+- The name of the creator, and of anyone else the licensor designated to receive credit. Give the names in the way the licensor asked, as long as that way is reasonable. If the licensor designated a pseudonym, use the pseudonym.
+- A copyright notice, for example "© 2024 Ana Pérez".
+- A notice that refers to the CC BY 4.0 license.
+- A notice that refers to the disclaimer of warranties. The disclaimer is the part of the license that says the photo comes with no guarantees.
+- A web address or link to the original photo. You must keep it as far as that is reasonably practicable.
+
+
+Where to put the credit
+
+The license names no place. You may meet the requirements above in any reasonable manner, given the medium, the means and the context in which you share the photo. The license gives one example. A link to a page that contains the required information may be a reasonable way to provide it.
+
+On a blog, a caption under the photo is the common choice. A credit line at the end of the post is another.
+
+
+If the licensor asks you to remove something
+
+The licensor can ask you to remove any of the five items that came with the photo, such as the creator's name. You must then remove it, as far as that is reasonably practicable.
+
+
+If you put a license of your own on the cropped photo
+
+Section 3 has one more rule. If you share "Adapted Material" that you produced, the license you apply to it must not prevent the people who receive it from complying with CC BY 4.0. Section 3 does not say whether a slightly cropped photo counts as Adapted Material. The license defines that term in its section 1.

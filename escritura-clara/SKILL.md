@@ -5,7 +5,7 @@ description: Procedimiento para redactar o revisar, en español o en inglés, te
 
 # Escritura clara
 
-**Estado. En desarrollo, sin validar.** El piloto del 11 de noviembre de 2026 dio que la primera versión no mejora los textos frente a pedirlos sin skill (ganó 3 casos, perdió 7 y empató 2, `referencias/piloto_20261111.md`). El 12 de noviembre se corrigió el procedimiento con las causas que mostró ese piloto, y un segundo piloto con casos nuevos dio incierto (ganó 6, perdió 4 y empató 2, `referencias/piloto_20261112.md`). No se instala ni se usa como skill aprobada hasta que una prueba nueva pase y Gabriel la apruebe. Lo que falta hacer está en `CONTINUAR.md`.
+**Estado. Pasó la prueba de los jueces automáticos y falta la aprobación de Gabriel.** El piloto del 11 de noviembre de 2026 dio que la primera versión no mejora los textos frente a pedirlos sin skill (ganó 3 casos, perdió 7 y empató 2, `referencias/piloto_20261111.md`). El 12 de noviembre se corrigió el procedimiento con las causas que mostró ese piloto, y un segundo piloto con casos nuevos dio incierto (ganó 6, perdió 4 y empató 2, `referencias/piloto_20261112.md`). El 17 de noviembre, con dos correcciones más, un tercer piloto dio que la skill mejora (ganó 8, perdió 1 y empató 3, `referencias/piloto_20261117.md`). No se instala ni se usa como skill aprobada hasta que Gabriel la apruebe. Lo que falta hacer está en `CONTINUAR.md`.
 
 Creada el 11 de noviembre de 2026 a pedido de Gabriel, a partir de las guías de lenguaje claro que cita el proyecto de ley uruguayo de Lenguaje Claro (Carpeta 544/2026) y de las que se sumaron al buscarlas. Es independiente de `redactar-articulo`. La copia canónica está en el repo privado `gbibbo/claude-skills`, carpeta `escritura-clara`.
 
@@ -130,11 +130,11 @@ Para cada corrección se piensa qué vio Gabriel que las lecturas no vieron y po
 - `referencias/indicaciones_gabriel.md`. Las preferencias de Gabriel, fechadas, y su alcance.
 - `referencias/fuentes.md`. El inventario de las fuentes, cómo se cita cada una y qué quedó afuera.
 - `referencias/citas.jsonl`. La cita textual que respalda cada regla, con su localizador en la fuente.
-- `referencias/piloto_20261111.md` y `referencias/piloto_20261112.md`. Las dos pruebas con que se evaluó la skill y lo que mostró cada una.
+- `referencias/piloto_20261111.md`, `referencias/piloto_20261112.md` y `referencias/piloto_20261117.md`. Las tres pruebas con que se evaluó la skill y lo que mostró cada una.
 - `scripts/fidelidad.py`. El control mecánico del paso 4.
 - `scripts/verificar_citas.py`. Controla que cada regla tenga cita y que cada cita exista en su fuente. Se corre al cambiar el catálogo.
 - `scripts/bajar_fuentes.py`. Vuelve a bajar las fuentes y las pasa a texto, para que el control de citas pueda correr. Necesita `pypdf`.
 - `tests/`. Las pruebas de los scripts.
 - `CONTINUAR.md`. El traspaso con lo que falta para que la skill quede validada.
-- `pruebas/piloto_20261111/` y `pruebas/piloto_20261112/`. Los casos, las salidas, los archivos ciegos, los veredictos y la regla de cada piloto.
+- `pruebas/piloto_20261111/`, `pruebas/piloto_20261112/` y `pruebas/piloto_20261117/`. Los casos, las salidas, los archivos ciegos, los veredictos y la regla de cada piloto.
 - `construccion/`. Las extracciones por fuente y los scripts con que se armó el catálogo.

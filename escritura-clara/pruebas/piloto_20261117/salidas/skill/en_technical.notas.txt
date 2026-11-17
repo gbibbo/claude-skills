@@ -1,0 +1,25 @@
+Delivery notes for en_technical.txt
+
+Mode. Revision of an existing text, grade "adaptar", ordered as the steps the reader follows.
+
+Changes that touch the meaning
+- The manual's example (v2.6.13-rc2, 675 and 337 revisions, 10 and 9 steps) is replaced by the reader's case, with `HEAD~200` as the good commit. The mechanical check reports those figures as missing for that reason.
+- "Compile the checked-out version and test it" became "build the checked-out version if your project needs it, and run the unit test".
+
+Added, calculated or checked
+- "About 8 test runs". I ran the session on a linear history of 200 commits with git 2.54.0.windows.1. One search took 8 tests and another took 7.
+- The output lines (99 and 49 revisions, roughly 7 and 6 steps, the line with the hash, "is the first bad commit") are copied from that run. The hashes belong to the scratch repository.
+- `git bisect reset bisect/bad` and `git bisect run <command>` worked as described in that run.
+
+Added, from my own knowledge, to verify
+- The explanation of `HEAD~200`. With merge commits the range holds more than 200 commits, and git prints other counts.
+- `git show refs/bisect/bad` to see the changes. I confirmed that the reference exists but did not run this command.
+- `git bisect skip` for a commit that cannot be tested. Not run.
+- `git bisect run` and `git bisect skip` are outside the sections I was given. The text only points to them.
+
+What the source does not say and the reader will ask
+- What to do with uncommitted changes before starting.
+- How to tell the test result apart from a build failure. The text points to `git bisect skip`.
+
+Removed
+- Nothing. The paragraph about other uses and the terms "old" and "new" is the last item of the text.

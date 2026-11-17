@@ -1,0 +1,63 @@
+Find the commit that broke a test with git bisect
+
+`git bisect` finds the commit in about 8 test runs. It is a binary search over the history. You mark the current commit as bad and the commit from 200 back as good. Git checks out a commit in the middle, you run the test there and report the result, and each answer halves the range that can still contain the commit you are looking for.
+
+
+1. Start a session
+
+Run these commands on the branch where the test fails.
+
+    $ git bisect start
+    $ git bisect bad                # the commit you are on fails the test
+    $ git bisect good HEAD~200      # the test passed 200 commits back
+
+`HEAD~200` is the commit 200 commits before the current one. You can put any tag or commit hash in its place. It must be a commit where you know the test passed, from before the test broke.
+
+Once git has at least one bad and one good commit, it checks out a commit in the middle of that range and prints something like this.
+
+    Bisecting: 99 revisions left to test after this (roughly 7 steps)
+    [c62cc9fda828c852d04d80dd60c934b236f5e97b] Subject line of the commit
+
+
+2. Test the commit and report the result
+
+Build the checked-out version if your project needs it, and run the unit test. Then run one of these two commands.
+
+    $ git bisect good     # the test passes
+    $ git bisect bad      # the test fails
+
+Git checks out the next commit to test and prints a new count.
+
+    Bisecting: 49 revisions left to test after this (roughly 6 steps)
+
+Repeat this step until git has no revisions left to test.
+
+
+3. Read the answer
+
+When no revisions are left, git prints a description of the first bad commit. That is the commit that broke the test.
+
+    5d4e3c731c4713abbd3a0cd64ed4a37d725d3c92 is the first bad commit
+    commit 5d4e3c731c4713abbd3a0cd64ed4a37d725d3c92
+    Author: ...
+
+The reference `refs/bisect/bad` now points at that commit, so `git show refs/bisect/bad` displays its changes.
+
+
+4. End the session
+
+    $ git bisect reset
+
+This cleans up the bisection state and returns you to the commit that was checked out before `git bisect start`. A new `git bisect start` does the same, because it cleans up the old bisection state.
+
+To return to a different commit, pass it as an argument, as in `git bisect reset <commit>`. Here are two examples.
+
+    $ git bisect reset bisect/bad   # check out the first bad commit
+    $ git bisect reset HEAD         # stay on the commit git checked out last
+
+
+What these steps leave out
+
+- A commit that cannot be tested at all, for example because it does not build. The manual covers that case under `git bisect skip`.
+- `git bisect run <command>`, also in the manual. It runs your test command at each commit and reports the result for you.
+- Other searches. `git bisect` can find the commit that changed any property of the project, such as the commit that fixed a bug or the one that improved a benchmark. For those you can use the terms "old" and "new" in place of "good" and "bad", or choose your own. See the section "Alternate terms" of the manual.

@@ -1,0 +1,59 @@
+INFORME PARA EL CONSEJO DE DIRECCIÓN
+Qué hacer con las computadoras de la sala de informática
+
+RESUMEN
+
+De las 24 computadoras de la sala funcionan 15, y funcionan mal. Las clases tienen entre 28 y 32 alumnos. El consejo tiene que elegir entre tres caminos, que son reparar esas 15, pedir las notebooks del plan del Ministerio o comprar computadoras reacondicionadas.
+
+El profesor de informática recomienda reparar las 15 ahora y pedir las notebooks del Ministerio, que llegarían en julio del año que viene. Las dos cosas juntas le cuestan al liceo $ 101.000. La comisión de fomento tiene $ 120.000 disponibles para este año.
+
+CÓMO ESTÁ LA SALA HOY
+
+La sala tiene 24 computadoras de escritorio de 2015.
+
+- 9 no encienden. Tienen dañada la placa madre, que es la pieza principal, y no tienen arreglo.
+- 15 encienden, pero tardan unos 6 minutos en arrancar y no admiten la versión actual del navegador, el programa con el que se entra a internet.
+
+En cada clase de informática hay entre 28 y 32 alumnos. Hoy trabajan de a dos por máquina y algunos de a tres.
+
+LAS TRES OPCIONES
+
+Opción A. Reparar las 15 computadoras que encienden
+
+A cada una se le cambia el disco por uno más rápido, de tipo SSD, y se le agrega memoria. Quedan rápidas y con el navegador actual.
+
+- Costo. $ 4.200 por máquina, $ 63.000 en total.
+- Plazo. 2 semanas.
+- Qué no resuelve. Siguen siendo 15 máquinas. Los alumnos seguirían trabajando de a dos, y en los grupos de más de 30 algunos de a tres.
+
+Opción B. Recibir 30 notebooks nuevas del plan del Ministerio
+
+Las notebooks no le cuestan nada al liceo. Lo que el liceo tiene que comprar es un armario con cargadores.
+
+- Costo. $ 38.000, el precio del armario.
+- Plazo. Llegan recién en julio del año que viene.
+- Qué no resuelve. Hasta julio la sala seguiría como está hoy. Después, en los grupos de 31 o 32 alumnos faltarían una o dos notebooks.
+
+Opción C. Comprar 16 computadoras reacondicionadas
+
+Son equipos usados que se revisan y se venden con garantía. En este caso la garantía es de 1 año.
+
+- Costo. $ 9.500 cada una, $ 152.000 en total.
+- Plazo. 3 semanas.
+- Qué no resuelve. Cuesta $ 32.000 más de lo que tiene la comisión de fomento. Con 16 máquinas todos los grupos trabajarían de a dos, pero ninguno con una máquina por alumno.
+
+LA RECOMENDACIÓN DEL PROFESOR DE INFORMÁTICA
+
+El profesor recomienda hacer la opción A ahora y pedir la opción B para julio.
+
+Los números de arriba muestran lo siguiente.
+
+- La sala queda rápida en 2 semanas, con el gasto más bajo de las tres opciones.
+- Desde julio el liceo tendría 30 notebooks y 15 computadoras reparadas. Son 45 equipos, que alcanzan para una máquina por alumno también en los grupos de 32.
+- A y B juntas cuestan $ 63.000 más $ 38.000, es decir $ 101.000. Si las dos se pagan con el dinero de este año, a la comisión de fomento le quedan $ 19.000.
+- La opción C cuesta más del doble que la A, no entra en el dinero disponible y deja a los alumnos trabajando de a dos, igual que la A.
+
+QUÉ TIENE QUE DECIDIR EL CONSEJO
+
+1. Si aprueba reparar las 15 computadoras por $ 63.000.
+2. Si pide las 30 notebooks al Ministerio y aprueba la compra del armario con cargadores por $ 38.000.

@@ -1,0 +1,36 @@
+Notas de entrega de es_decreto
+
+Modo revisar, grado adaptar. La lectora pregunta por su caso. Se le habla de vos. Se supuso que trabajar sola equivale a una empresa unipersonal sin empleados y que la feria vecinal está en la vía pública o en un espacio público. La versión explica el decreto y no lo reemplaza, y lo dice en su última línea.
+
+Dudas del original que el texto no resuelve
+- El artículo 4 excluye a quienes venden prendas de vestimenta «en centros comerciales, expo ferias y similares». No dice si una feria vecinal es uno de esos «similares». El texto lo deja abierto y manda a consultar si las piezas son ropa.
+- La escala para ventas con tarjeta y dinero electrónico solo cubre operaciones de 2017, 2018 y 2019. El decreto no dice qué pasa después. La lectura natural es que desde 2020 esas ventas cuentan enteras, y el texto no lo afirma.
+- Los (*) del texto de IMPO marcan incisos modificados. La fuente no permite saber si esta redacción es la vigente hoy.
+
+Lo que se agregó desde la fuente
+- La respuesta directa y el cruce de cada dato de la lectora con su condición (sola, un puesto, 6 m² contra 15 m², solo particulares).
+- Lo que puede hacer sin dejar de cumplir (un empleado, hasta tres del 1° de diciembre al 6 de enero, cónyuge o concubino colaborador, rotar de lugar sin simultaneidad).
+
+Lo que se agregó por conocimiento propio, a verificar
+- Las definiciones de empresa unipersonal, ejercicio, activos, consumidor final y afiliación patronal.
+- Que los ingresos son lo cobrado por las ventas y no la ganancia.
+- Que el monto en pesos se pregunta en el BPS o en la DGI.
+- El ejemplo del comercio que revende las piezas.
+
+Lo que la fuente no dice y la lectora va a preguntar
+- Cuánto es el límite del literal E. Por conocimiento propio es de 305.000 unidades indexadas, lo que daría 183.000 para los ingresos y 152.500 para los activos. No se puso en el texto porque no está en la fuente y puede haber cambiado.
+- Cuánto se paga y cómo se hace la inscripción.
+- Si un empleo en relación de dependencia cuenta como otra actividad. Por conocimiento propio no es afiliación patronal. El texto no lo afirma.
+
+Lo que se sacó y quedó nombrado en una línea
+- Las sociedades de hecho y su tope del 100%.
+- Las zafras de ladrilleros, pescadores artesanales y otras actividades, con sus fechas y la definición de pescador artesanal.
+- El turismo rural, la salvedad de los productores rurales y la exclusión del transporte terrestre de pasajeros.
+- Los porcentajes de la escala de tarjetas (40%, 60% y 80%). Del artículo 3 a) queda solo que la rebaja existió para esos tres años.
+
+Control mecánico
+- Marca como faltantes solo cifras de lo que se sacó (100%, 40%, 80%, las fechas de zafra, el Decreto 203/014 y la Ley 18.083). No sobra ninguna.
+
+Conviene que Gabriel mire
+- La frase «Sí, si además de lo que contás se cumplen tres cosas», que depende de los dos supuestos de arriba.
+- La definición de afiliación patronal y la de ingresos.
