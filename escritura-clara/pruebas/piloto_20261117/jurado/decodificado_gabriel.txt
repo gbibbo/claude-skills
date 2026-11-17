@@ -1,0 +1,5 @@
+es_correo          Gabriel B      = base   (A es skill, B es base)
+es_instrucciones   Gabriel A      = skill   (A es skill, B es base)
+en_technical       Gabriel A      = base   (A es base, B es skill)
+en_instructions    Gabriel empate = empate   (A es base, B es skill)
+Gabriel {'skill': 1, 'base': 2, 'empate': 1}
