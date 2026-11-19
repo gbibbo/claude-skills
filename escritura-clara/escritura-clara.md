@@ -1,8 +1,3 @@
----
-name: escritura-clara
-description: Guía autocontenida para redactar o revisar, en español o en inglés, textos que no son artículos científicos (correos, informes, instrucciones, documentación, comunicados, resúmenes, textos legales o técnicos explicados a quien no es del área), de modo que el lector encuentre lo que necesita, lo entienda en la primera lectura y pueda usarlo. Trae el procedimiento, las preferencias de estilo y el catálogo completo de reglas de seis guías públicas de lenguaje claro (RAE y ASALE, Agesic, Comisión Europea, SEC, guías federales de Estados Unidos y GOV.UK). Cargar cuando se pida escribir, reescribir, aclarar, simplificar o revisar la claridad de un texto.
----
-
 # Escritura clara
 
 Esta guía sirve para redactar o revisar textos claros en español o en inglés. Correos, informes, instrucciones, documentación, comunicados, resúmenes y textos legales o técnicos explicados a quien no es del área. No sirve para artículos científicos.
