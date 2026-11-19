@@ -25,7 +25,7 @@ Las preferencias de Gabriel (`indicaciones_gabriel.md`) mandan sobre los tres ni
 
 ### P-02 · Fijar qué tiene que poder hacer el lector
 
-**Recomendación.** Antes de escribir se define qué se espera que el lector haga, decida o sepa al terminar. El texto se juzga por eso. Tiene que alcanzarle para actuar, no solo para entender.
+**Recomendación.** Antes de escribir se define qué se espera que el lector haga, decida o sepa al terminar. El texto se juzga por eso. Tiene que alcanzarle para actuar, no solo para entender. Para no dejar huecos sirve recorrer siete preguntas, qué, quién, cuándo, dónde, cómo, por qué y cuánto.
 
 - **Fuentes.** Agesic (comunicar-lenguaje-claro, principios-del-lenguaje, elementos-tener-cuenta). CE p. 3. SEC p. 5. Federal PLG (audience).
 
@@ -125,12 +125,12 @@ Las preferencias de Gabriel (`indicaciones_gabriel.md`) mandan sobre los tres ni
 
 ### D-07 · Secciones cortas con títulos que informan
 
-**Recomendación.** El documento se divide en secciones que tratan un solo tema, cada una con un título que dice qué hay debajo y que se entiende sin leer el resto. Un título genérico como «Información general» o «Antecedentes» no dice nada.
+**Recomendación.** El documento se divide en secciones que tratan un solo tema, cada una con un título que dice qué hay debajo y que se entiende sin leer el resto. Un título genérico como «Información general» o «Antecedentes» no dice nada. Cada sección se entiende sola, sin haber leído las anteriores, porque muchos lectores llegan directo a ella. Un documento largo lleva un índice.
 
 - **Límite.** Un texto corto no necesita títulos.
 - **Ejemplo.** «Información general» pasa a «Cómo solicitar la cédula por primera vez» (Agesic)
 - **Ejemplo.** «Vigilancia de las fusiones» pasa a «Hay que vigilar más atentamente las fusiones» (Comisión Europea)
-- **Fuentes.** RAE p. 177. Agesic (leen-buscan-personas-entorno, dividir-texto-bloques, mobile-first). CE p. 5. SEC p. 15. Federal PLG (add-useful-headings, write-short-sections). GOV.UK (clear-structure, clear-titles).
+- **Fuentes.** RAE p. 177. Agesic (leen-buscan-personas-entorno, dividir-texto-bloques, mobile-first, tecnica-decir-decir). CE p. 5. SEC p. 15. Federal PLG (add-useful-headings, write-short-sections, make-it-easy-to-follow). GOV.UK (clear-structure, clear-titles).
 
 ### D-08 · Títulos con verbo y con la misma forma
 
@@ -148,11 +148,11 @@ Las preferencias de Gabriel (`indicaciones_gabriel.md`) mandan sobre los tres ni
 
 ### D-10 · Pocas remisiones, y precisas
 
-**Recomendación.** Mandar al lector a otra parte interrumpe la lectura. Lo que va junto se pone junto, y un material breve se repite en lugar de remitir a él. Cuando la remisión es inevitable, dice exactamente adónde y qué hay ahí, y va al final del pasaje y no en el medio de la oración.
+**Recomendación.** Mandar al lector a otra parte interrumpe la lectura. Lo que va junto se pone junto, y un material breve se repite en lugar de remitir a él. Cuando la remisión es inevitable, dice exactamente adónde y qué hay ahí, y va al final del pasaje y no en el medio de la oración. Tampoco van notas al pie. Lo que importa va en el texto y lo que no importa se saca.
 
 - **Límite.** Repetir un material extenso molesta tanto como la remisión. En ese caso la remisión se queda. No hay regla fija.
 - **Ejemplo.** «…if the park has declared one of the animal danger levels described in paragraphs (c) through (h) of Section 51, and the campsite is not covered…» pasa a «…if the park has declared an animal danger level and the campsite is not covered by an animal emergency plan. See paragraphs (c) through (h) of Section 51 for animal danger levels…» (Federal PLG)
-- **Fuentes.** RAE p. 124. SEC p. 74, 76. Federal PLG (minimize-cross-references).
+- **Fuentes.** RAE p. 124. SEC p. 74, 76. Federal PLG (minimize-cross-references). GOV.UK (clear-structure).
 
 ### D-11 · Definir cada término donde se usa
 
@@ -348,10 +348,10 @@ Las preferencias de Gabriel (`indicaciones_gabriel.md`) mandan sobre los tres ni
 
 ### L-03 · Un concepto, un nombre
 
-**Obligación.** El mismo concepto lleva siempre el mismo término. Cambiarlo para no repetir hace suponer que se habla de otra cosa. Tampoco se usa una misma palabra para dos cosas distintas.
+**Obligación.** El mismo concepto lleva siempre el mismo término. Cambiarlo para no repetir hace suponer que se habla de otra cosa. Tampoco se usa una misma palabra para dos cosas distintas. Un nombre largo se escribe entero la primera vez y después se usa una forma corta que se le parezca.
 
 - **Ejemplo.** «Debe enviar su solicitud antes del martes. El comité puede rechazar su petición.» pasa a «Debe enviar su solicitud antes del martes. El comité la puede rechazar.» (Comisión Europea)
-- **Fuentes.** RAE p. 188. CE p. 7. Federal PLG (use-the-same-terms-consistently).
+- **Fuentes.** RAE p. 188. CE p. 6, 7. SEC p. 31. Federal PLG (use-the-same-terms-consistently).
 
 ### L-04 · El verbo, y no su sustantivo
 
@@ -454,9 +454,9 @@ Las preferencias de Gabriel (`indicaciones_gabriel.md`) mandan sobre los tres ni
 
 ### V-03 · Una tabla o un gráfico cuando explican más rápido
 
-**Recomendación.** Una tabla ordena comparaciones y reduce texto. Un gráfico o un esquema se usa cuando hace entender antes que las palabras, lo más simple posible y junto al texto que lo comenta.
+**Recomendación.** Una tabla ordena comparaciones y reduce texto. Un gráfico o un esquema se usa cuando hace entender antes que las palabras, lo más simple posible y junto al texto que lo comenta. Un gráfico se dibuja a escala y no exagera las diferencias, por ejemplo con un eje que no arranca en cero.
 
-- **Fuentes.** RAE p. 178. CE p. 5. SEC p. 48, 50, 53. Federal PLG (consider-using-visuals).
+- **Fuentes.** RAE p. 178. CE p. 5. SEC p. 48, 50, 51, 53, 67. Federal PLG (consider-using-visuals).
 
 ### V-04 · Texto alineado a la izquierda y con aire
 

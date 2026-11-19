@@ -9,7 +9,7 @@ import catalogo_src as C
 
 EXTRA = {
     "P-01": ["govuk#46", "govuk#2"], "P-03": ["govuk#1"], "P-06": ["govuk#20"],
-    "D-01": ["govuk#22", "govuk#23"], "D-06": ["govuk#47"], "D-07": ["govuk#24", "govuk#33", "govuk#35"],
+    "D-01": ["govuk#22", "govuk#23"], "D-06": ["govuk#47"], "D-07": ["govuk#24", "govuk#33", "govuk#35", "govuk#27"],
     "D-08": ["govuk#26", "govuk#28"], "D-09": ["govuk#58", "govuk#60", "govuk#32"], "D-15": ["govuk#28"],
     "PA-03": ["govuk#18"], "PA-05": ["govuk#30"], "O-01": ["govuk#19"], "O-02": ["govuk#15", "govuk#16"],
     "L-01": ["govuk#3"], "L-02": ["govuk#7", "govuk#4"], "L-07": ["govuk#5"],

@@ -27,9 +27,20 @@ La cita respalda la regla. El **límite** de cada regla resume con nuestras pala
 
 ## El control
 
-`python -I scripts/verificar_citas.py` comprueba que cada regla tenga cita y, si están los textos de las fuentes, que cada cita aparezca palabra por palabra en su tramo. El 11 de noviembre de 2026 pasaron las 510 citas de las 93 reglas.
+`python -I scripts/verificar_citas.py` comprueba que cada regla tenga cita y, si están los textos de las fuentes, que cada cita aparezca palabra por palabra en su tramo. El 11 de noviembre de 2026 pasaron las 510 citas de las 93 reglas, y el 19 de noviembre las 520 que quedaron después de la revisión final.
 
 Los textos de las fuentes no están en el repo, porque varias tienen derechos reservados. `python scripts/bajar_fuentes.py` las baja a `_fuentes/` y las pasa a texto. Necesita `pypdf`. Al cambiar el catálogo se corre el control, y si se agrega una regla se agrega su cita a `citas.jsonl`.
+
+## La revisión final, 19 de noviembre de 2026
+
+Gabriel pidió comprobar, antes de cerrar, que el contenido de las guías esté bien pasado a la skill y que no falte nada. Se hicieron cuatro controles.
+
+- **Las citas.** `verificar_citas.py` encontró palabra por palabra en su guía cada una de las 520 citas.
+- **Lo que entró y lo que no.** De las 612 recomendaciones que se extrajeron de las seis guías, 488 respaldan alguna regla. Las otras 124 se revisaron una por una. Casi todas son de lo que quedó afuera a propósito (la tipografía y el diseño de página, lo propio de una página web como los títulos, los resúmenes y los enlaces de GOV.UK, las pautas de lectura fácil y la gestión de contenidos ya publicados), o repiten con más detalle una regla que ya está, como los pasos de una prueba con lectores que resume P-09.
+- **Lo que faltaba.** Seis puntos de las guías no estaban y se sumaron a la regla que les corresponde, con su cita. Recorrer las siete preguntas para no dejar huecos (P-02, CE). Que cada sección se entienda sola y que un documento largo lleve índice (D-07, Agesic, CE, Federal PLG, GOV.UK). No usar notas al pie (D-10, GOV.UK). Escribir entero un nombre largo la primera vez y después una forma corta (L-03, CE, SEC). Dibujar un gráfico a escala y sin exagerar las diferencias (V-03, SEC).
+- **Una guía leída entera otra vez.** La de la Comisión Europea, la más corta, se releyó de punta a punta y se cruzó consejo por consejo con el catálogo. Lo que da está en una regla, salvo el nombre largo, las siete preguntas y el índice, que se sumaron. Quedaron afuera el tope de 15 páginas por documento, adjuntar una lista de siglas, escribir pensando en la traducción y los consejos internos de la Comisión (sus servicios de revisión, el diccionario de sinónimos de Word). Además se compararon ocho reglas con sus citas (O-06, PA-06, T-02, D-15, O-12, L-09, ES-05 y EN-02), y cada una dice lo mismo que sus fuentes.
+
+Lo que no se hizo es releer enteras las otras cinco guías para buscar recomendaciones que la extracción del 11 de noviembre no haya visto. Costaría unos 500 mil tokens en agentes, uno por guía.
 
 ## Lo que quedó afuera, y por qué
 

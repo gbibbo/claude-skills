@@ -15,6 +15,7 @@
 {"regla": "P-02", "fuente": "agesic", "loc": "sección introduccion-lenguaje-claro/elementos-tener-cuenta", "cita": "deja claro qué debe hacer la persona para alcanzar su objetivo"}
 {"regla": "P-02", "fuente": "sec", "loc": "pdf-pág 11", "cita": "analyzing and deciding what information investors need to make informed decisions, before words, sentences, or paragraphs are considered"}
 {"regla": "P-02", "fuente": "federal", "loc": "archivo audience/index.md", "cita": "Tell your audience why the material is important to them."}
+{"regla": "P-02", "fuente": "ec_es", "loc": "pdf-pág 3", "cita": "que es una forma estructurada de cubrir la información pertinente"}
 {"regla": "P-03", "fuente": "sec", "loc": "pdf-pág 16", "cita": "your least sophisticated investors have the greatest need for a disclosure document they can understand"}
 {"regla": "P-03", "fuente": "federal", "loc": "archivo audience/address-separate-audiences-separately.md", "cita": "By addressing different audiences in the same place, you make it harder for each audience to find the material that applies to them."}
 {"regla": "P-03", "fuente": "sec", "loc": "pdf-pág 16", "cita": "making basic educational information visually distinctive from the rest of the text so that sophisticated investors can easily recognize and scan it"}
@@ -109,9 +110,13 @@
 {"regla": "D-07", "fuente": "agesic", "loc": "sección leen-buscan-personas-entorno-digital/mobile-first", "cita": "Los títulos deben poder entenderse sin contexto. Muchas personas leen solo los títulos mientras hacen scroll."}
 {"regla": "D-07", "fuente": "federal", "loc": "archivo concise/write-short-sections.md", "cita": "When you break up different concepts into short sections, each heading can give the reader a clear picture of what's in that section."}
 {"regla": "D-07", "fuente": "rae", "loc": "pdf-pág 179", "cita": "Cortos y separados por interlineado. 7 títulos. Visibles y jer arquizados."}
+{"regla": "D-07", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/tecnica-decir-decir", "cita": "cada parte del contenido debe tener sentido por sí misma y permitir identificar rápidamente qué información contiene"}
+{"regla": "D-07", "fuente": "ec_es", "loc": "pdf-pág 5", "cita": "Muestre a sus lectores la estructura de los docu- mentos más largos mediante un índice claro."}
+{"regla": "D-07", "fuente": "federal", "loc": "archivo organize/make-it-easy-to-follow.md", "cita": "For regulations and other complex documents, create a comprehensive table of contents."}
 {"regla": "D-07", "fuente": "govuk", "loc": "sección clear-structure", "cita": "Write headings that are: - descriptive – avoid generic headings like ‘Introduction’"}
 {"regla": "D-07", "fuente": "govuk", "loc": "sección clear-titles", "cita": "Titles must be unique and informative so that users know which page they are on."}
 {"regla": "D-07", "fuente": "govuk", "loc": "sección clear-titles", "cita": "by itself – for example ‘Regulations’ does not say much, but ‘Regulations for environmental waste’ does"}
+{"regla": "D-07", "fuente": "govuk", "loc": "sección clear-structure", "cita": "removable – the content should still make sense with the headings removed"}
 {"regla": "D-08", "fuente": "federal", "loc": "archivo organize/add-useful-headings.md", "cita": "Question headings are useful if you know what questions your audience will ask."}
 {"regla": "D-08", "fuente": "federal", "loc": "archivo organize/effective-headings.md", "cita": "Single nouns or noun phrases that have no people and no verbs in them do not do well as headings."}
 {"regla": "D-08", "fuente": "federal", "loc": "archivo organize/effective-headings.md", "cita": "It takes more mental energy to switch back and forth in understanding when the structure of the headings keeps changing."}
@@ -135,6 +140,7 @@
 {"regla": "D-10", "fuente": "sec", "loc": "pdf-pág 80", "cita": "Cross reference to definition disrupts flow of information; meanings of terms in summary must be clear from context."}
 {"regla": "D-10", "fuente": "federal", "loc": "archivo design/minimize-cross-references.md", "cita": "This is the cross-reference that refers the reader to another section containing another cross-reference, which takes the reader to yet another section containing another cross-reference"}
 {"regla": "D-10", "fuente": "rae", "loc": "pdf-pág 126", "cita": "Evitar incisos de r eferencia a disposiciones legales cuando son largos"}
+{"regla": "D-10", "fuente": "govuk", "loc": "sección clear-structure", "cita": "If the information in the footnotes is important, include it in the body text. If it’s not, leave it out."}
 {"regla": "D-11", "fuente": "federal", "loc": "archivo words/minimize-definitions.md", "cita": "Avoid long sections of definitions at the beginning or end of your document. Rewrite to try to eliminate the need for most definitions."}
 {"regla": "D-11", "fuente": "sec", "loc": "pdf-pág 72", "cita": "Avoid frequent reliance on glossaries or defined terms as the primary means of explaining information in the prospectus."}
 {"regla": "D-11", "fuente": "sec", "loc": "pdf-pág 22", "cita": "You may need to explain industry terms or concepts where they first appear."}
@@ -293,6 +299,8 @@
 {"regla": "L-03", "fuente": "rae", "loc": "pdf-pág 190", "cita": "u sa la misma palabra siempre para designar la misma rea lidad."}
 {"regla": "L-03", "fuente": "ec_es", "loc": "pdf-pág 7", "cita": "Tal vez piense que puede hacer menos aburrido su documento usando distintas palabras para referirse a un mismo concepto."}
 {"regla": "L-03", "fuente": "ec_es", "loc": "pdf-pág 7", "cita": "Si usa la misma palabra para referirse a cosas dis- tintas, puede confundir al lector"}
+{"regla": "L-03", "fuente": "ec_es", "loc": "pdf-pág 6", "cita": "Al referirse, por ejemplo, a un comité con un nombre largo, escríbalo completo una sola vez"}
+{"regla": "L-03", "fuente": "sec", "loc": "pdf-pág 37", "cita": "try to choose a word that has an intuitive, logical relationship to the one it’s replacing"}
 {"regla": "L-04", "fuente": "sec", "loc": "pdf-pág 27", "cita": "Find the noun and try to make it the main verb of the sentence."}
 {"regla": "L-04", "fuente": "federal", "loc": "archivo words/avoid-hidden-verbs.md", "cita": "Too often, we hide verbs by turning them into nouns, making them less effective and using more words than we need."}
 {"regla": "L-04", "fuente": "agesic", "loc": "sección pautas-para-redaccion-clara/verbos-precisos-directos", "cita": "una acción se convierte en un sustantivo y se combina con verbos generales como realizar, efectuar, hacer o proceder a, la oración suele hacerse más larga y menos clara"}
@@ -391,6 +399,8 @@
 {"regla": "V-03", "fuente": "federal", "loc": "archivo design/consider-using-visuals.md", "cita": "However, even in these documents, you can use illustrations to good effect."}
 {"regla": "V-03", "fuente": "rae", "loc": "pdf-pág 180", "cita": "Los esquemas gráficos bien diseñados aportan una información gráfica intuitiva en la que se observa en un golpe de vista las relaciones"}
 {"regla": "V-03", "fuente": "sec", "loc": "pdf-pág 59", "cita": "A graphic and its text should be together. You don’t want to break your reader’s concentration by separating the two"}
+{"regla": "V-03", "fuente": "sec", "loc": "pdf-pág 57", "cita": "you should avoid graphics that start at a non-zero baseline, because they distort differences by destroying correct proportions"}
+{"regla": "V-03", "fuente": "sec", "loc": "pdf-pág 73", "cita": "You must draw the graphs and charts to scale. Any information you provide must not be misleading."}
 {"regla": "V-04", "fuente": "sec", "loc": "pdf-pág 50", "cita": "Research shows that the easiest text to read is left justified, ragged right text."}
 {"regla": "V-04", "fuente": "federal", "loc": "archivo design/index.md", "cita": "Use ragged right margins where possible, rather than centering or justifying your text."}
 {"regla": "V-04", "fuente": "rae", "loc": "pdf-pág 179", "cita": "Justificación solo a la izquierda: crea homogeneidad en la distancia de los caracteres."}
