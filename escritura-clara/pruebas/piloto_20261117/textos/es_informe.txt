@@ -1,8 +1,0 @@
-Notas para un informe al consejo de dirección sobre la sala de informática
-- la sala tiene 24 computadoras de escritorio de 2015. 9 no encienden y no tienen arreglo (placa madre). las otras 15 tardan unos 6 minutos en arrancar y no aceptan la versión actual del navegador
-- en cada clase de informática hay entre 28 y 32 alumnos. hoy trabajan de a 2 por máquina y algunos de a 3
-- opción A, reparar las 15 que andan. disco SSD y más memoria, $ 4.200 por máquina. quedan rápidas y con el navegador actual. se hace en 2 semanas
-- opción B, 30 notebooks nuevas del plan del Ministerio. no le cuestan nada al liceo, pero llegan recién en julio del año que viene, y hace falta un armario con cargadores que cuesta $ 38.000
-- opción C, comprar 16 computadoras reacondicionadas a $ 9.500 cada una. se entregan en 3 semanas, con garantía de 1 año
-- la comisión de fomento tiene $ 120.000 disponibles para este año
-- el profesor de informática recomienda A ahora y pedir B para julio
